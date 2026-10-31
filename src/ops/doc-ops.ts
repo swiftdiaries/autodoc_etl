@@ -5,6 +5,7 @@ import { Type } from "@earendil-works/pi-ai";
 import { defineTool, type ToolExecutionApi, type ToolRegistration } from "@earendil-works/pi-durable";
 import { DocProfile, Job, Ref } from "../domain.ts";
 import { GUEST_OPS_DIR, GUEST_PYTHON, type Sandbox, type SandboxRegistry } from "../sandbox/provider.ts";
+import { withSpan } from "../telemetry.ts";
 import { parseRef, Workspace } from "./workspace.ts";
 
 export interface DocOpDeps {
@@ -20,7 +21,11 @@ export async function jobSandbox(api: ToolExecutionApi, sandboxes: SandboxRegist
 
 /** Run `/opt/autodoc/<op>.py <json args>` and parse its stdout JSON. A non-zero exit throws with the stderr tail. */
 export async function runOp(sandbox: Sandbox, op: string, args: JsonValue, context: Context, timeoutMs = 120_000): Promise<unknown> {
-	const run = await sandbox.exec([GUEST_PYTHON, `${GUEST_OPS_DIR}/${op}.py`, JSON.stringify(args)], { timeoutMs }, context);
+	const run = await withSpan(`sandbox ${op}`, "tool", { "autodoc.op": op, "autodoc.sandbox.provider": sandbox.spec.provider }, async (span) => {
+		const exec = await sandbox.exec([GUEST_PYTHON, `${GUEST_OPS_DIR}/${op}.py`, JSON.stringify(args)], { timeoutMs }, context);
+		span.setAttributes({ "autodoc.exit_code": exec.exitCode, "autodoc.stdout.size": exec.stdout.length, "autodoc.stderr.size": exec.stderr.length });
+		return exec;
+	});
 	if (run.exitCode !== 0) throw new Error(`${op} failed (exit ${run.exitCode}): ${run.stderr.trim().split("\n").slice(-8).join("\n")}`);
 	try {
 		return JSON.parse(run.stdout) as unknown;

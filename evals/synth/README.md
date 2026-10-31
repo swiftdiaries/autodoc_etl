@@ -296,3 +296,13 @@ is exact after normalisation, so abbreviations ("Inc." vs "Incorporated") count 
 Anthropic workload identity federation: set `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`,
 `ANTHROPIC_IDENTITY_TOKEN_FILE` (a file holding the issuer's JWT, re-read on each exchange), and optionally
 `ANTHROPIC_SERVICE_ACCOUNT_ID` and `ANTHROPIC_WORKSPACE_ID` (needed when the rule spans several workspaces).
+
+### Tracing to LangSmith
+
+    AUTODOC_ANTHROPIC_API_KEY=... AUTODOC_LANGSMITH_API_KEY=... \
+      node scripts/run-eval.ts --docs synth-01 --trace
+
+Each document is one trace (job, agent turns, codemode scripts, tools, sandbox execs, model calls) in the project
+`AUTODOC_LANGSMITH_PROJECT` (default `autodoc-etl-eval`). Tracing is on whenever `AUTODOC_LANGSMITH_API_KEY` is set;
+`--no-trace` turns it off. Add `AUTODOC_LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com/otel` for the EU region.
+Prompts, model output and scripts are recorded only with `AUTODOC_TRACE_CONTENT=1`. See "Tracing" in `docs/design.md`.

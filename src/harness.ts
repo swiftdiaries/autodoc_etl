@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { copyFile, mkdir } from "node:fs/promises";
 import { constants } from "node:fs";
-import { join, resolve, sep } from "node:path";
+import { basename, join, resolve, sep } from "node:path";
 import type { JsonValue } from "@earendil-works/chord";
 import type { Context } from "@earendil-works/chord/context";
 import type { Models } from "@earendil-works/pi-ai/models";
@@ -16,6 +16,8 @@ import { parseMoney } from "./ops/money.ts";
 import { checkOps } from "./ops/validate.ts";
 import { autodocSection, describeTask } from "./prompt.ts";
 import { SandboxRegistry, type SandboxProvider } from "./sandbox/provider.ts";
+import { closeJobTrace, failSpan, openJobTrace, sha, startSpan } from "./telemetry.ts";
+import { traceHooks, traceTools } from "./trace-hooks.ts";
 
 export interface AutodocOptions {
 	storage: Storage;
@@ -104,7 +106,8 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 		defineExtension({
 			name: "autodoc",
 			// Ops reach their sandbox through `sandboxes` and the Job doc, not the Harness `env`; there is no shell tool.
-			tools: [...createDocOps({ sandboxes }), ...createLlmOps({ sandboxes, extractModel, concurrency: options.concurrency }), ...checkOps],
+			tools: traceTools([...createDocOps({ sandboxes }), ...createLlmOps({ sandboxes, extractModel, concurrency: options.concurrency }), ...checkOps]),
+			hooks: traceHooks(),
 			sections: [autodocSection(options.similarity === undefined ? {} : { similarity: options.similarity })],
 		}),
 	);
@@ -155,7 +158,38 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 				if (error.code !== "EEXIST") throw error;
 			});
 			const conversation = await conversationFor(request, task, scope, hostDir, submitContext);
+			const jobSpan = startSpan(`job ${request.requestId}`, "chain", {
+				"autodoc.doc_id": basename(request.pdfPath, ".pdf"),
+				"autodoc.request_id": request.requestId,
+				"autodoc.scope_hash": sha(scope),
+				"autodoc.target": task.target,
+				...(task.fund === undefined ? {} : { "autodoc.fund": task.fund }),
+				...(task.lookThrough ? { "autodoc.look_through": true } : {}),
+				"autodoc.sandbox.provider": options.defaultSandbox,
+				"gen_ai.system": options.agentModel.provider,
+				"gen_ai.request.model": options.agentModel.modelId,
+				"autodoc.extract_model": `${extractModel.provider}/${extractModel.modelId}`,
+			});
+			const jobTrace = openJobTrace(conversation.id, jobSpan);
 			let submission = await conversation.submit({ type: "input", content: kickoff(task), requestId: request.requestId }, submitContext);
+
+			const settle = async (waitContext: Context): Promise<JsonValue> => {
+				for (;;) {
+					await submission.wait(waitContext);
+					const job = await harness.snapshot(Job, conversation.id, waitContext);
+					const revisions = job?.revisions ?? 0;
+					if (job?.result !== undefined || revisions >= maxRevisions) {
+						await sandboxes.release(hostDir, waitContext);
+						if (job?.result === undefined) throw new Error(`job ${request.requestId}: no accepted result after ${revisions} revisions`);
+						return job.result;
+					}
+					jobTrace.revision = revisions + 1;
+					submission = await conversation.submit({ type: "input", content: REVISION_PROMPT, requestId: `${request.requestId}/rev${revisions + 1}` }, waitContext);
+					await conversation.commit(async (tx) => {
+						(await tx.doc(Job, conversation.id)).revisions = revisions + 1;
+					}, waitContext);
+				}
+			};
 
 			return {
 				conversationId: conversation.id,
@@ -163,19 +197,20 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 				// so a hook memo cannot count answers, and hooks cannot write the Job doc. Each revision is its own
 				// idempotent submission, so a reopened Harness resumes the count from the doc.
 				async wait(waitContext) {
-					for (;;) {
-						await submission.wait(waitContext);
-						const job = await harness.snapshot(Job, conversation.id, waitContext);
-						const revisions = job?.revisions ?? 0;
-						if (job?.result !== undefined || revisions >= maxRevisions) {
-							await sandboxes.release(hostDir, waitContext);
-							if (job?.result === undefined) throw new Error(`job ${request.requestId}: no accepted result after ${revisions} revisions`);
-							return job.result;
-						}
-						submission = await conversation.submit({ type: "input", content: REVISION_PROMPT, requestId: `${request.requestId}/rev${revisions + 1}` }, waitContext);
-						await conversation.commit(async (tx) => {
-							(await tx.doc(Job, conversation.id)).revisions = revisions + 1;
-						}, waitContext);
+					try {
+						const result = await settle(waitContext);
+						jobSpan.setAttribute("autodoc.accepted", true);
+						return result;
+					} catch (error) {
+						jobSpan.setAttribute("autodoc.accepted", false);
+						failSpan(jobSpan, error);
+						throw error;
+					} finally {
+						const usage = await harness.snapshot(UsageDoc, conversation.id, waitContext).catch(() => undefined);
+						const usdCost = [...Object.values(usage?.models ?? {}), ...Object.values(usage?.tools ?? {})].reduce((total, entry) => total + entry.cost.total, 0);
+						jobSpan.setAttributes({ "autodoc.revisions": jobTrace.revision, "autodoc.usd_cost": usdCost });
+						closeJobTrace(conversation.id);
+						jobSpan.end();
 					}
 				},
 				async stats(statsContext) {

@@ -8,6 +8,7 @@ import { OutputSchemas, type OutputSchemaName } from "../domain.ts";
 import type { SandboxRegistry } from "../sandbox/provider.ts";
 import { jobSandbox } from "./doc-ops.ts";
 import { type CellKind, parseCell, parseMoney } from "./money.ts";
+import { contentAttrs, usageAttrs, withSpan } from "../telemetry.ts";
 import { parseRef, Workspace } from "./workspace.ts";
 
 /** A ref (resolved to content on the host) or a small JSON value built by the script. */
@@ -147,7 +148,20 @@ function finish(schema: OutputSchemaName, output: JsonValue, item: unknown, unit
  * the cache doc, not a nested task, is what makes a repeat free. At-least-once: a crash after the response and
  * before its commit pays twice.
  */
-export async function callModel(api: ToolExecutionApi, workspace: Workspace, deps: LlmOpDeps, call: ModelCall, context: Context, unitOf: UnitOf = () => 1): Promise<ModelResult> {
+export function callModel(api: ToolExecutionApi, workspace: Workspace, deps: LlmOpDeps, call: ModelCall, context: Context, unitOf: UnitOf = () => 1): Promise<ModelResult> {
+	const provider = deps.extractModel.provider;
+	const modelId = call.model ?? deps.extractModel.modelId;
+	const ref = parseRef(call.item);
+	const attributes = { "gen_ai.operation.name": "chat", "gen_ai.system": provider, "gen_ai.request.model": modelId, "autodoc.op": call.op, "autodoc.schema": call.schema ?? "any", ...(ref === undefined ? {} : { "autodoc.item_ref": call.item as string }), ...contentAttrs("autodoc.prompt", call.prompt, "gen_ai.prompt") };
+	return withSpan(`llm ${call.op}`, "llm", attributes, async (span) => {
+		const result = await callModelUntraced(api, workspace, deps, call, context, unitOf);
+		span.setAttributes({ "autodoc.cache.hit": result.cached, ...usageAttrs(result.usage), ...contentAttrs("autodoc.output", result.output, "gen_ai.completion") });
+		if (result.cached) span.setAttribute("autodoc.usd_cost", 0);
+		return result;
+	});
+}
+
+async function callModelUntraced(api: ToolExecutionApi, workspace: Workspace, deps: LlmOpDeps, call: ModelCall, context: Context, unitOf: UnitOf): Promise<ModelResult> {
 	const schemaName = call.schema ?? "any";
 	const schema = OutputSchemas[schemaName];
 	const modelRef = { provider: deps.extractModel.provider, modelId: call.model ?? deps.extractModel.modelId };

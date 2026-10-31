@@ -1,0 +1,101 @@
+import type { Span } from "@opentelemetry/api";
+import { GenerationTask, hook, type HookRegistration, ToolTask, type ToolRegistration, type ToolTaskInput } from "@earendil-works/pi-durable";
+import { contentAttrs, failSpan, jobTrace, setTaskSpan, startSpan, taskSpan, usageAttrs, withSpan } from "./telemetry.ts";
+
+/**
+ * The agent's own turns and its codemode scripts, from the durable Harness hooks. A turn runs from the request to the
+ * last tool result of that round (or to the final answer); the model call and each script are its children.
+ */
+export function traceHooks(): HookRegistration[] {
+	return [
+		hook(GenerationTask, {
+			beforeRequest(_request, api) {
+				const entry = jobTrace(api.conversationId);
+				if (entry === undefined) return undefined;
+				entry.chat?.end();
+				if (entry.turn === undefined) {
+					entry.turns++;
+					entry.turn = startSpan(`agent turn ${entry.turns}`, "chain", { "autodoc.turn": entry.turns, "autodoc.revision": entry.revision }, entry.job);
+				}
+				entry.chat = startSpan("agent model call", "llm", { "gen_ai.operation.name": "chat", "autodoc.revision": entry.revision }, entry.turn);
+				return undefined;
+			},
+			afterResponse(message, api) {
+				const entry = jobTrace(api.conversationId);
+				if (entry === undefined) return undefined;
+				const chat = entry.chat;
+				entry.chat = undefined;
+				if (chat !== undefined) {
+					chat.setAttributes({
+						"gen_ai.system": message.provider,
+						"gen_ai.request.model": message.model,
+						"gen_ai.response.model": message.responseModel ?? message.model,
+						"gen_ai.response.finish_reasons": [message.stopReason],
+						...usageAttrs(message.usage),
+					});
+					if (message.stopReason === "error" || message.stopReason === "aborted") failSpan(chat, new Error(message.errorMessage ?? message.stopReason));
+					chat.end();
+				}
+				if (!message.content.some((block) => block.type === "toolCall")) {
+					entry.turn?.end();
+					entry.turn = undefined;
+				}
+				return undefined;
+			},
+			afterTools(_assistant, _results, api) {
+				const entry = jobTrace(api.conversationId);
+				entry?.turn?.end();
+				if (entry !== undefined) entry.turn = undefined;
+			},
+		}),
+		hook(ToolTask, {
+			beforeTool(call, api) {
+				if (call.name !== "codemode" || call.parent !== undefined) return undefined;
+				const entry = jobTrace(api.conversationId);
+				if (entry === undefined) return undefined;
+				setTaskSpan(api.taskId, startSpan("codemode script", "tool", { "gen_ai.tool.name": "codemode", ...contentAttrs("autodoc.script", call.arguments.code) }, entry.turn ?? entry.job));
+				return undefined;
+			},
+			afterTool(call, result, api) {
+				const span = taskSpan(api.taskId);
+				if (span === undefined || call.name !== "codemode") return undefined;
+				setTaskSpan(api.taskId, undefined);
+				if (result.isError === true) failSpan(span, new Error("codemode script failed"));
+				span.end();
+				return undefined;
+			},
+		}),
+	];
+}
+
+/** Wraps each op so it runs as a tool span under the codemode script that called it, with that span active inside. */
+export function traceTools<T extends ToolRegistration>(tools: readonly T[]): T[] {
+	return tools.map((tool) => {
+		const inner = tool.execute as (args: unknown, api: Parameters<T["execute"]>[1], context: Parameters<T["execute"]>[2]) => ReturnType<T["execute"]>;
+		const execute = async (args: unknown, api: Parameters<T["execute"]>[1], context: Parameters<T["execute"]>[2]) => {
+			const task = await api.getTask(api.taskId, context);
+			const input = task?.input as ToolTaskInput | undefined;
+			const parent: Span | undefined = input?.kind === "nested" ? taskSpan(input.parent) : undefined;
+			return withSpan(
+				`tool ${tool.name}`,
+				"tool",
+				{ "gen_ai.operation.name": "execute_tool", "gen_ai.tool.name": tool.name, "autodoc.op": tool.name },
+				async (span) => {
+					setTaskSpan(api.taskId, span);
+					try {
+						const result = await inner(args, api, context);
+						const { isError, usage } = result as { isError?: boolean; usage?: Parameters<typeof usageAttrs>[0] };
+						if (isError === true) failSpan(span, new Error(`${tool.name} returned an error`));
+						// Token counts live on the model-call spans; the tool span carries only its summed spend so a backend does not count tokens twice.
+						if (usage !== undefined) span.setAttribute("autodoc.usd_cost", usage.cost.total);
+						return result;
+					} finally {
+						setTaskSpan(api.taskId, undefined);
+					}
+				},
+				parent ?? jobTrace(api.conversationId)?.turn,
+			);
+		};
+		return { ...tool, execute } as T;
+	});
+}

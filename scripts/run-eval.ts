@@ -18,6 +18,9 @@
  *   --max-revisions <n>      [3]
  *   --concurrency <n>        model requests in flight per LLM op [4]
  *   --parallel <n>           documents in flight [1]
+ *   --trace / --no-trace     OpenTelemetry spans to LangSmith. Default: on when AUTODOC_LANGSMITH_API_KEY (or OTEL_EXPORTER_OTLP_ENDPOINT) is set.
+ *                            AUTODOC_LANGSMITH_PROJECT [autodoc-etl-eval], AUTODOC_LANGSMITH_ENDPOINT, and AUTODOC_TRACE_CONTENT=1
+ *                            (record prompts, outputs and document text; off by default) tune it.
  *   --no-score               skip score.py
  */
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
@@ -35,6 +38,7 @@ import { type Autodoc, type JobStats, openAutodoc } from "../src/harness.ts";
 import { pool } from "../src/ops/llm-ops.ts";
 import { gondolinProvider } from "../src/sandbox/gondolin.ts";
 import { localProvider } from "../src/sandbox/local.ts";
+import { resolveTraceConfig, startTracing } from "../src/telemetry-setup.ts";
 
 const ROOT = new URL("../", import.meta.url);
 const CORPUS = resolve(ROOT.pathname, "evals/synth/corpus");
@@ -54,6 +58,8 @@ const { values } = parseArgs({
 		concurrency: { type: "string", default: "4" },
 		parallel: { type: "string", default: "1" },
 		"no-score": { type: "boolean", default: false },
+		trace: { type: "boolean" },
+		"no-trace": { type: "boolean" },
 	},
 });
 
@@ -102,6 +108,16 @@ async function runOne(app: Autodoc, doc: Case, pred: string, scope: string): Pro
 }
 
 async function main(): Promise<void> {
+	const traceFlag = values.trace === true ? true : values["no-trace"] === true ? false : undefined;
+	const tracing = startTracing(resolveTraceConfig(process.env, traceFlag));
+	try {
+		await run();
+	} finally {
+		await tracing.shutdown().catch((error: unknown) => console.error(`trace export failed: ${error instanceof Error ? error.message : error}`));
+	}
+}
+
+async function run(): Promise<void> {
 	const agentModel = modelRef(values["agent-model"]);
 	const extractModel = modelRef(values["extract-model"]);
 	if (values.auth !== "env" && values.auth !== "pi" && values.auth !== "wif") throw new Error(`--auth must be env, pi or wif, got ${values.auth}`);

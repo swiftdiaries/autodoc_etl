@@ -156,6 +156,30 @@ the library's `scope` (a job only sees scripts from its own scope) and the fact 
 Stripping comments, refusing scripts with more than a few thousand characters of string literals, and fencing each
 example with a per-render nonce only shrink the payload a document can carry; they are not the defence.
 
+## Tracing
+
+Library code (`src/telemetry.ts`, `src/trace-hooks.ts`, and the spans in `harness.ts`, `ops/llm-ops.ts`, `ops/doc-ops.ts`)
+uses only `@opentelemetry/api`, so it does nothing until a provider is registered. `scripts/run-eval.ts` registers one
+through `src/telemetry-setup.ts` and flushes it before exit, on success and on error.
+
+One trace per job: `job` > `agent turn n` > (`agent model call`, `codemode script` > `tool <op>` > (`llm <op>`,
+`sandbox <op>`)). The seams are `submit`/`wait` (job span, revision count, total cost), the Harness `GenerationTask` and
+`ToolTask` hooks (turns, model calls, scripts), a wrapper over each op's `execute`, `callModel` (cache hit or miss,
+tokens, cost), and `runOp` around `Sandbox.exec` (op, provider, exit code). Spans carry LangSmith's `langsmith.span.kind`
+and `gen_ai.*` attributes plus `autodoc.*` ones (`doc_id`, `request_id`, `scope_hash`, `target`, `revision`, `usd_cost`,
+`cache.hit`). Token counts sit only on model-call spans so a backend does not count them twice. Errors set the span status
+and record the exception.
+
+Content is off by default: prompts, model output and scripts record only `*.size` and `*.sha`. `AUTODOC_TRACE_CONTENT=1`
+adds the text (`gen_ai.prompt`, `gen_ai.completion`, `autodoc.script`). Credentials are never attributes.
+
+Configuration: `AUTODOC_LANGSMITH_API_KEY` enables LangSmith export (OTLP/HTTP protobuf to
+`https://api.smith.langchain.com/otel/v1/traces` with `x-api-key` and `Langsmith-Project`);
+`AUTODOC_LANGSMITH_PROJECT` (default `autodoc-etl-eval`) and `AUTODOC_LANGSMITH_ENDPOINT` (the `/otel` base, for the EU or a
+self-hosted instance) tune it. Without a LangSmith key, the standard `OTEL_EXPORTER_OTLP_*` variables select another backend.
+`--trace` / `--no-trace` override. The LangSmith SDK exporter drops spans unless `LANGSMITH_TRACING=true`, so setup sets
+that for the process; the generic `LANGSMITH_*` variables are not read for the key or project.
+
 ## Evals
 
 The corpus comes first. `evals/synth/` generates synthetic ASC 946 fund statements across house styles, hierarchies,
