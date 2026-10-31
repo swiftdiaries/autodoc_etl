@@ -47,7 +47,11 @@ export class SandboxRegistry {
 	#live = 0;
 
 	/** After a crash, `resume()` restarts every in-flight job at once; this caps how many VMs boot together. */
-	constructor(readonly maxOpen = 4) {}
+	readonly maxOpen: number;
+
+	constructor(maxOpen = 4) {
+		this.maxOpen = maxOpen;
+	}
 
 	register(provider: SandboxProvider): void {
 		this.#providers.set(provider.name, provider);

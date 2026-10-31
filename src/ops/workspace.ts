@@ -41,7 +41,11 @@ export function renderTable(table: TableArtifact): string {
  * the trace) reads and writes here directly, so refs resolve without a VM round trip.
  */
 export class Workspace {
-	constructor(readonly hostDir: string) {}
+	readonly hostDir: string;
+
+	constructor(hostDir: string) {
+		this.hostDir = hostDir;
+	}
 
 	artifact(name: string): string {
 		return join(this.hostDir, "artifacts", name);

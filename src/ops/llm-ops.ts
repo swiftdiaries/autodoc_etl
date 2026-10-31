@@ -201,15 +201,21 @@ class Batch {
 	usage = ZERO_USAGE;
 	cached = 0;
 	failed = 0;
+	readonly api: ToolExecutionApi;
+	readonly workspace: Workspace;
+	readonly deps: LlmOpDeps;
+	readonly op: string;
+	readonly unitOf: UnitOf;
+	readonly context: Context;
 
-	constructor(
-		readonly api: ToolExecutionApi,
-		readonly workspace: Workspace,
-		readonly deps: LlmOpDeps,
-		readonly op: string,
-		readonly unitOf: UnitOf,
-		readonly context: Context,
-	) {}
+	constructor(api: ToolExecutionApi, workspace: Workspace, deps: LlmOpDeps, op: string, unitOf: UnitOf, context: Context) {
+		this.api = api;
+		this.workspace = workspace;
+		this.deps = deps;
+		this.op = op;
+		this.unitOf = unitOf;
+		this.context = context;
+	}
 
 	async one(call: Omit<ModelCall, "op">): Promise<Settled> {
 		try {
