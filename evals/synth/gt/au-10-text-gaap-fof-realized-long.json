@@ -1430,12 +1430,12 @@
     "company_name": "Other",
     "instrument_type": "Investments in private investment companies",
     "total_cost": {
-     "value": 478000,
-     "raw": "478,000"
+     "value": 479000,
+     "raw": "479,000"
     },
     "fair_value": {
-     "value": 518000,
-     "raw": "518,000"
+     "value": 519000,
+     "raw": "519,000"
     },
     "realized_gain_loss": {
      "value": 0,
@@ -2880,16 +2880,16 @@
     7
    ],
    "totalCost": {
-    "value": 2447722000,
-    "raw": "$2,447,722,000"
+    "value": 2447723000,
+    "raw": "$2,447,723,000"
    },
    "totalFairValue": {
-    "value": 2945162000,
-    "raw": "$2,945,162,000"
+    "value": 2945163000,
+    "raw": "$2,945,163,000"
    },
    "totalPartnersCapital": {
-    "value": 3109792000,
-    "raw": "$3,109,792,000"
+    "value": 3109793000,
+    "raw": "$3,109,793,000"
    }
   }
  },
@@ -2900,8 +2900,8 @@
   "accounting_method": "U.S. GAAP",
   "fund_type": "Fund of Funds",
   "period_end": "2025-03-31",
-  "total_partners_capital": 3109792000,
-  "total_investments_fair_value": 2945162000,
+  "total_partners_capital": 3109793000,
+  "total_investments_fair_value": 2945163000,
   "geography": "United States",
   "fund_status": "active",
   "valuation_logic": "FairValue"
@@ -2950,12 +2950,12 @@
   ],
   "page_numbering": "1-based physical page index",
   "statements": {
-   "fv": 2945162000,
+   "fv": 2945163000,
    "cash": 160234000,
    "recv": 20236000,
-   "assets": 3125632000,
+   "assets": 3125633000,
    "liab": 15840000,
-   "na": 3109792000
+   "na": 3109793000
   },
   "net_assets_label": "Total partners' capital (net assets)",
   "funds_in_document": [
@@ -2970,8 +2970,8 @@
      7
     ],
     "rows": 151,
-    "net_assets": 3109792000,
-    "total_fair_value": 2945162000
+    "net_assets": 3109793000,
+    "total_fair_value": 2945163000
    }
   ],
   "unfunded_commitments": [

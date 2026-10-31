@@ -130,6 +130,8 @@ def build_holdings(rng, spec, n, g, used):
                     h.marks = ""
                     h.name, h.other, h.unfunded = "Other", True, rg(h.unfunded * 0.3, g) if h.unfunded else 0
                     h.fv = rg(h.fv * 0.12, g) or g
+                    while any(o.other and o.fv == h.fv for o in out):
+                        h.fv += g
                     h.cost = rg(h.fv * rng.uniform(0.7, 1.1), g)
                     out.append(h)
     else:
