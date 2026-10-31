@@ -10,9 +10,9 @@ Doc ops (Python in the sandbox):
 - inspect_pdf({}) -> DocProfile: per page hasTextLayer, chars, head (first lines), unit (1000 for "in thousands", 1e6 for "in millions"), tables [{ ref, rows, header }]. \`rows\` counts rows with a numeric cell, including subtotal and total rows.
 - peek({ ref, maxChars }) -> text. Table rows are numbered \`r<n>\\t<cells...>\`. Look before you extract: check the header and one page of rows.
 - render_page({ page, dpi }) -> \`image:<n>\`. For pages without a text layer; pass image refs as items to LLM ops and they are sent as images.
-- py({ code, items }) -> RESULT. Python with ITEMS = the items, refs resolved (page text, table rows, image path).
+- py({ code, items }) -> RESULT. Python with ITEMS = the items, refs resolved: a page ref is its text, a table ref its rows as lists of cell strings (a cell can split a word), an image ref its path.
 
-LLM ops (model on the host, cached per item, so rerunning a script is cheap):
+LLM ops (model on the host, cached by item, prompt and schema: rerunning an identical call is free, a changed prompt calls the model again; variables do not survive between scripts):
 - llm_map({ items, prompt, schema, glean }) -> one result per item, in order. A failed item is \`{ error, item }\` in its place. schema "holding_rows" returns the row list for each item: the model's fields plus \`source: { page, table, row }\` from the ref and \`total_cost\`, \`fair_value\`, \`unrealized_gain_loss\` as \`{ value, raw }\` parsed on the host from the *_raw cells with the page's unit. The model never produces a number.
 - llm_filter({ items, prompt }) -> the items whose yes/no answer is yes.
 - llm_reduce({ items, prompt, schema, chunkSize }) -> one value folded over chunks.
@@ -31,7 +31,7 @@ Rules:
 - Scanned pages: render_page each candidate page and map over the image refs with the same prompt and schema.`;
 
 export const HOLDINGS_PROMPT =
-	"This is one table of a private fund's Schedule of Investments. Return every investment row: company_name (the full name as printed, without footnote markers), instrument_type, sector and geography from the headings above the row when the schedule groups by them, pct_of_partners_capital as a number when printed, and the cost and fair value cells copied exactly as printed into total_cost_raw and fair_value_raw. Skip subtotal, total, and heading rows. Cite the r<n> row index as row.";
+	"This is one table of a private fund's Schedule of Investments. Return every investment row: company_name (the full name as printed, legal suffixes such as \", L.P.\" or \", Inc.\" included, without footnote markers), instrument_type, sector and geography from the headings above the row when the schedule groups by them, pct_of_partners_capital as a number when printed, and the cost and fair value cells, matched to their column headers, copied exactly as printed into total_cost_raw and fair_value_raw. Skip subtotal, total, and heading rows. Cite the r<n> row index as row.";
 
 /** The recipe the prompt shows; test/harness.test.ts runs it, so the example the agent adapts is one that works. */
 export const RECIPE_SCRIPT = `const doc = await tools.inspect_pdf({});
