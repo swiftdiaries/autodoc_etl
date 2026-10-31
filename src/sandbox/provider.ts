@@ -1,5 +1,9 @@
 import type { Context } from "@earendil-works/chord/context";
 
+/** Where doc ops expect their Python inside a guest. A provider without that path rewrites the argv it is given. */
+export const GUEST_OPS_DIR = "/opt/autodoc";
+export const GUEST_PYTHON = "python3";
+
 /** Durable, JSON-serializable description of a sandbox. Stored in the job doc, so a reopened Harness can rebuild it. */
 export type SandboxSpec = {
 	provider: string;

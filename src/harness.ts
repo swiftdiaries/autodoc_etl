@@ -4,7 +4,7 @@ import { CodemodeSandbox } from "@earendil-works/pi-codemode";
 import { createRegistry, defineExtension, GenerationTask, Harness, hook, type Storage } from "@earendil-works/pi-durable";
 import { createCodemodeExtension } from "@earendil-works/pi-durable/codemode";
 import { Job, type Target } from "./domain.ts";
-import { docOps } from "./ops/doc-ops.ts";
+import { createDocOps } from "./ops/doc-ops.ts";
 import { llmOps } from "./ops/llm-ops.ts";
 import { parseMoney } from "./ops/money.ts";
 import { checkOps } from "./ops/validate.ts";
@@ -51,7 +51,7 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 		defineExtension({
 			name: "autodoc",
 			// Ops reach their sandbox through `sandboxes` and the Job doc, not the Harness `env`; there is no shell tool.
-			tools: [...docOps, ...llmOps, ...checkOps],
+			tools: [...createDocOps({ sandboxes }), ...llmOps, ...checkOps],
 			hooks: [
 				hook(GenerationTask, {
 					// The only stop rule: a run that answers without a committed result is sent back, up to maxRevisions.
