@@ -1,7 +1,8 @@
 # Synthetic private-fund statement corpus
 
-Fictitious US GAAP (ASC 946) investment-company financial statements, rendered in many house styles, each with exact
-ground truth. Purpose: score autodoc_etl on long-tail layouts. Every auditor, fund, GP and company is invented, and
+Fictitious private-fund reporting with exact ground truth: US GAAP (ASC 946) and IFRS investment-company statements in
+many house styles, plus layouts modelled on real private-equity reporting (pension-plan LP schedules, listed-trust
+portfolio pages, audit-firm condensed schedules, prose reviews). Purpose: score autodoc_etl on long-tail layouts. Every auditor, fund, GP and company is invented, and
 every page carries the footer `SYNTHETIC TEST DOCUMENT`. No real firm names, logos or text are used.
 (kpmg.com was unreachable from the build sandbox, so the section structure follows the usual illustrative
 investment-company statement layout from memory; nothing was copied.)
@@ -15,7 +16,9 @@ investment-company statement layout from memory; nothing was copied.)
 Generation is deterministic from the seed (text PDFs and GT are byte-identical across runs; scanned PDFs use
 seeded noise but pymupdf may stamp ids, so scanned bytes can differ between runs while the pixels are identical).
 The `dense_cn` docs (below) live in `dense_cn.py`, are appended after the original 24 and draw from their own seeded
-RNG streams, so adding them did not change any original text PDF or GT file. Ground truth is emitted from the same data model that renders the PDF.
+RNG streams, so adding them did not change any original text PDF or GT file. The realistic families (below) follow the
+same rule: their specs come after every earlier spec and seed their own streams, so the original 29 GT files and 23 text
+PDFs stayed byte-identical when they were added. Ground truth is emitted from the same data model that renders the PDF.
 
 ## Ground truth: gt/<doc_id>.json
 
@@ -34,14 +37,20 @@ RNG streams, so adding them did not change any original text PDF or GT file. Gro
 - Consistency is asserted at build time: rows sum to subtotals and the SOI total, the fair-value hierarchy table ties to
   total investments, statement of assets and liabilities, operations, partners' capital and cash flows all reconcile.
 
+- `meta.task` (realistic families only) is the job request: `{target, fund?, look_through?}`. A GT file without it is a
+  `holdings` job on the whole document. `run-eval` passes it through as `target`, `fund`, `lookThrough`.
+
 ## Predictions and score.py
 
-`predictions/<doc_id>.holdings.json` is the `result` committed by `emit_result` for target `holdings`.
+`predictions/<doc_id>.<target>.json` is the `result` committed by `emit_result` for the doc's `meta.task.target`
+(`holdings` unless the GT says otherwise).
 Optional `<doc_id>.fund_attrs.json` and `<doc_id>.run.json` (`{usd_cost, latency_ms, turns, scripts}`).
 A doc with no holdings prediction scores zero on every row metric.
 
-Per doc and aggregated, then broken down by style, hierarchy, numfmt, length, fund_type, extras, currency, scanned, edge
-(`currency` is `meta.dimensions.currency` when present, else `mixed` for the multicurrency extras and `single`):
+Per doc and aggregated, then broken down by family, style, hierarchy, numfmt, length, fund_type, extras, currency,
+scanned, edge, accounting, gains, multi_fund, target. `currency` is `mixed` for dense_cn mixed docs and the
+multicurrency extras, else `single`. Docs older than the realistic families default to family `statement` (`dense_cn`
+for those), accounting `us_gaap` (`prc_cas`), gains `unrealized`, multi_fund `single`, target `holdings`.
 
 - precision / recall / f1 on exact `(company_name, instrument_type, fair_value.value)` multiset matches (names are
   normalised: case, punctuation, footnote markers like "(2)" and currency tags like "[EUR]" are ignored).
@@ -56,7 +65,13 @@ Per doc and aggregated, then broken down by style, hierarchy, numfmt, length, fu
 - `zh_name_accuracy`: over paired rows whose GT has `company_name_zh`, exact match after dropping whitespace and
   parentheses. Reported only (not part of P/R/F1 or field accuracy). `currency_accuracy` likewise for the optional
   per-holding `currency`. Both are `-` for docs without those fields.
+- `realized_accuracy`: over paired rows whose GT has `realized_gain_loss`, exact value. Reported only.
 - fund_attrs accuracy (numbers compared numerically, text normalised), and mean run cost, latency, turns, scripts.
+- `fund_positions` docs: rows match as a multiset on (normalised fund name, commitment value), leftovers pair by name.
+  Field accuracy covers every field the GT row prints (asset class, vintage, commitment date, the five amounts, net IRR,
+  MOIC); a not-meaningful GT cell (`value: null`) matches only a null. numeric/raw exactness cover the five amounts.
+  Totals: each printed total equal, `schedulePages` set equality, and whether the rows sum to the true NAV total
+  (commitment total on performance tables); `reconciled` needs both.
 
 ## Variation dimensions
 
@@ -162,6 +177,110 @@ raw parses to the value under the doc's units, rows sum to the grand total cost 
 `unrealized_gain_loss == fair_value - total_cost`. Scanned docs must have no text layer and an image on every page.
 `dense_cn` docs additionally need the English and Chinese names on the GT page, the net assets total on page 1, and group
 subtotals that sum to the grand total.
+
+## Realistic families (pe_common.py, lp_schedule.py, trust_portfolio.py, audited.py)
+
+Modelled on the layout of public private-equity reporting (pension board packets, a listed fund-of-funds trust's
+annual report, an audit firm's illustrative condensed schedule). Layout only: every name, number and sentence is
+invented, and verify.py bans the names visible in those reference pages. All 25 docs carry `meta.dimensions.family`,
+`accounting`, `gains`, `multi_fund` and `target`.
+
+- `lp_schedule` (target `fund_positions`): an LP's private-markets summary exported from a spreadsheet. One row per
+  fund commitment: fund name, asset class code (PE/RE/IN/AC/NR), commitment, date of commitment (M/D/YYYY), amount
+  contributed, total distributions, current market value, total value (C+D), interim net IRR. Variants: boxed title,
+  light-blue zebra rows, `$` in its own column, multi-row headers with formula letters ("Commitment (A)", "Total Value
+  (C+D)"), units only in the page footer ("(all dollar amounts in thousands)") or under the title, hairline rules,
+  asset-class groups with subtotals, a TVPI column, continuation pages without repeated headers, and packets where a
+  cover memo and a trailing-period performance table (vintage, QTD/YTD/1/3/5/10-year IRR, `N/A`) sit beside the
+  target summary, before or after it. `lp-04` makes the performance table itself the target (fund name, vintage,
+  commitment in whole dollars, inception IRR as `net_irr`).
+- `trust_portfolio` (target `holdings`): dense, rule-free "Portfolio Holdings" pages (about 70 rows a page at 5.3pt),
+  grouped by strategy and region with bold coloured group totals and a hairline above each, a geographic focus column,
+  valuation in GBP'000 or EUR'000 and % of total portfolio (`-` below 0.05%), a two-tone title, a running header, and
+  a side-tab navigation strip on the page edge. The last page is an IFRS statement of financial position.
+- `narrative` (target `holdings`): the trust layout plus a two-column "Manager's Review" before the holdings. Six
+  holdings have partial realisations described only in prose ("returned £10.3m ... achieving 1.8x cost and a 39% IRR
+  and realising a gain of £4.6m over cost").
+- `audited` (target `holdings`): condensed schedules in the audit-firm illustrative layout. A coloured header band
+  (`condensed_kpmg`, sans) or ruled header (`condensed_serif`, Times), hairline rules under every row, footnote
+  superscripts on names, "Other" aggregate rows, total labels that wrap with the cost embedded ("Total United States
+  domiciled (cost $201,896,000)") when there is no cost column, % of net assets, fair value, unfunded commitments, and
+  an optional realised gain (loss) column with exited positions (cost and fair value `—`). Each doc also has an
+  auditors' report, a statement of assets and liabilities (or financial position) and notes. Crossed with:
+  - accounting: US GAAP (whole dollars) or IFRS (EUR thousands, "Portfolio Statement", "Statement of Financial
+    Position", "Net assets attributable to holders of redeemable participating shares").
+  - multi_fund: `feeder_line` and `look_through` docs hold a feeder's statements followed by its master fund's;
+    `umbrella` docs hold a combining balance sheet and one schedule per series (Series A/B/C).
+- `gap-1`, `gap-2`: two scans from the original generator that close its pairwise gaps (scanned had never co-occurred
+  with wide_typewriter, sector, dollars_first, millions, long or venture).
+
+10 of the 25 docs are scanned with the same seeded skew, noise and JPEG as the older scans. `boxed_grid` is not used by
+any new doc. Doc ids are stable labels; `meta.dimensions.length` is computed from the rendered page count and can
+differ from the word in the id.
+
+### GT conventions for the realistic families
+
+- `fund_positions`: `{positions: FundPosition[], totals: {schedulePages, commitment, contributed, distributions, nav,
+  total_value}}`, every amount `{value, raw}`. Money cells: `-` is 0. `NM` / `N/A` is `{value: null, raw}`.
+  `net_irr` is in percent points (`"13.3%"` and `"13.3"` are both 13.3); `moic` is a multiple (`"1.45x"` is 1.45).
+  `commitment_date` is ISO; `vintage` an integer. Only fields the table prints appear. Group subtotals and the
+  distractor performance table are not rows. `total_value = nav + distributions` on every row.
+- `instrument_type`: `Fund interest` or `Co-investment` on trust docs (the instrument is implied by the group); on
+  audited docs it copies the printed investment-type heading without ", at fair value" (`Investments in private
+  investment companies`, `Common stocks`, `Investment in master fund`).
+- "Other" rows on condensed schedules are rows: `company_name` is `Other`, with the printed amounts. They are unique
+  within a schedule.
+- Exited positions on realised schedules are rows with `total_cost` and `fair_value` 0 (raw `—`) and a
+  `realized_gain_loss`.
+- `totalPartnersCapital` is the net assets line, whatever it is called: total partners' capital (GAAP), net assets
+  attributable to holders of redeemable participating shares (IFRS funds), or net assets from the statement of
+  financial position (trusts). `meta.net_assets_label` names it.
+- `totalCost` comes from the cost column's total, or from the "(cost $X)" in the grand total label when the schedule
+  has no cost column (its rows then carry no `total_cost`). Trust docs print no cost, so they have no `totalCost`.
+- Narrative docs: `realized_gain_loss` is set only on holdings whose prose states the gain, raw as printed (`£4.6m`,
+  value in whole pounds or euros). Fully realised funds that the prose mentions but the table no longer lists are not
+  rows; they are in `meta.prose_only_exits`. Proceeds, multiples and IRRs are in `meta.prose_realisations`.
+- Multi-fund (`meta.task.fund` names the fund the job asks for):
+  - `feeder_line`: GT is the feeder's own schedule, one row for its investment in the master fund; the master's
+    schedule in the same PDF is a distractor. Totals and partners' capital are the feeder's.
+  - `look_through`: the task names the feeder with `look_through: true`; GT is the master fund's schedule as printed
+    (100% of the master, not the feeder's pro-rata share, which is not printed), with the master's totals and
+    partners' capital. `meta.feeder_share_of_master` holds the share.
+  - `umbrella`: GT is the named series' schedule and its column of the combining balance sheet.
+  `meta.funds_in_document` lists every fund in the PDF with its schedule pages and totals.
+- `fund_attrs.accounting_method` is `U.S. GAAP` or `IFRS` (`n/a` for LP schedules).
+
+### Corpus additions (seed 0)
+
+dims = accounting / gains / multi_fund / numfmt / length; pages = total (target schedule pages).
+
+| doc_id | family | style | dims | task | scanned | pages | rows |
+|---|---|---|---|---|---|---|---|
+| lp-01-text-summary-zebra | lp_schedule | lp_excel | n/a / realized / single / thousands_footer / medium | fund_positions | False | 2 (2) | 78 |
+| lp-02-text-packet-grouped | lp_schedule | lp_excel | n/a / realized / single / millions_header / medium | fund_positions | False | 5 (2) | 46 |
+| lp-03-scan-summary-zebra | lp_schedule | lp_excel | n/a / realized / single / thousands_footer / short | fund_positions | True | 1 (1) | 40 |
+| lp-04-text-performance | lp_schedule | lp_excel | n/a / realized / single / dollars / medium | fund_positions | False | 2 (2) | 52 |
+| lp-05-scan-packet-perf-first | lp_schedule | lp_excel | n/a / realized / single / thousands_footer / short | fund_positions | True | 3 (1) | 34 |
+| lp-06-text-long-grouped | lp_schedule | lp_excel | n/a / realized / single / thousands_header / long | fund_positions | False | 4 (4) | 150 |
+| tr-01-text-gbp-tabs | trust_portfolio | trust_dense | ifrs / unrealized / single / gbp_thousands / medium | holdings | False | 5 (3) | 190 |
+| tr-02-scan-gbp-tabs | trust_portfolio | trust_dense | ifrs / unrealized / single / gbp_thousands / medium | holdings | True | 4 (2) | 130 |
+| tr-03-text-eur-long | trust_portfolio | trust_dense | ifrs / unrealized / single / eur_thousands / long | holdings | False | 7 (5) | 330 |
+| tr-04-scan-eur-short | trust_portfolio | trust_dense | ifrs / unrealized / single / eur_thousands / medium | holdings | True | 4 (2) | 62 |
+| nr-01-text-gbp-review | narrative | trust_dense | ifrs / realized / single / gbp_thousands / medium | holdings | False | 5 (2) | 120 |
+| nr-02-text-eur-review | narrative | trust_dense | ifrs / realized / single / eur_thousands / medium | holdings | False | 6 (3) | 140 |
+| nr-03-scan-gbp-review | narrative | trust_dense | ifrs / realized / single / gbp_thousands / medium | holdings | True | 5 (2) | 66 |
+| au-01-text-gaap-fof | audited | condensed_kpmg | us_gaap / unrealized / single / dollars_full / short | holdings | False | 5 (1) | 31 |
+| au-02-text-gaap-direct-realized | audited | condensed_serif | us_gaap / realized / single / dollars_full / medium | holdings | False | 5 (2) | 53 |
+| au-03-scan-ifrs-fof | audited | condensed_kpmg | ifrs / unrealized / single / eur_thousands / medium | holdings | True | 5 (2) | 43 |
+| au-04-text-feeder-line | audited | condensed_serif | us_gaap / unrealized / feeder_line / dollars_full / short | holdings, fund `Ottercombe Partners (Onshore) Feeder, L.P.` | False | 9 (1) | 1 |
+| au-05-text-feeder-lookthrough | audited | condensed_kpmg | us_gaap / unrealized / look_through / dollars_full / medium | holdings, fund `Silverdale Access Feeder Fund, L.P.`, look_through | False | 8 (2) | 34 |
+| au-06-scan-umbrella-ifrs-realized | audited | condensed_kpmg | ifrs / realized / umbrella / eur_thousands / short | holdings, fund `Sablewood Private Equity Series LLC—Series B` | True | 6 (1) | 23 |
+| au-07-text-umbrella-gaap | audited | condensed_serif | us_gaap / unrealized / umbrella / dollars_full / medium | holdings, fund `Kestrelmoor Private Markets Trust—Series B` | False | 8 (2) | 22 |
+| au-08-scan-feeder-lookthrough-ifrs | audited | condensed_serif | ifrs / unrealized / look_through / eur_thousands / short | holdings, fund `Brackenridge Offshore Feeder Fund ICAV`, look_through | True | 8 (1) | 28 |
+| au-09-text-ifrs-feeder-line-realized | audited | condensed_kpmg | ifrs / realized / feeder_line / eur_thousands / short | holdings, fund `Silverdale Access Feeder Fund ICAV` | False | 8 (1) | 1 |
+| au-10-text-gaap-fof-realized-long | audited | condensed_serif | us_gaap / realized / single / dollars_full / long | holdings | False | 8 (5) | 151 |
+| gap-1-scan-wide-venture-sector | statement | wide_typewriter | us_gaap / unrealized / single / dollars_first / short | holdings | True | 8 (1) | 12 |
+| gap-2-scan-classic-venture-long-millions | statement | classic_serif | us_gaap / unrealized / single / millions / long | holdings | True | 14 (7) | 150 |
 
 ## Known limits
 

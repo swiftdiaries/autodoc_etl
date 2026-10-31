@@ -110,6 +110,27 @@ below API keys. `src/auth/wif.ts` fails early on missing variables and hides eve
 mode never falls back to a key. It is not a `CredentialStore`: the federated token is not an `sk-ant-oat` token, so
 pi-ai would send it as `x-api-key`. The identity is whatever the issuer's JWT carries; nothing here is issuer-specific.
 
+**LP schedules are their own target, `fund_positions`.** A pension plan's private-markets summary lists one row per
+fund commitment (commitment, contributed, distributions, NAV, total value, net IRR), not one row per portfolio company,
+so forcing it into `holdings` would invent an instrument and lose half the columns. Its cells are `Figure`
+(`{value: number | null, raw}`), not `Money`: a schedule prints `NM` or `N/A` where a value is not meaningful, and
+`null` keeps that apart from a printed zero (a money dash stays 0, as in `parseMoney`). `Money` stays non-null, so
+holdings code never handles a state holdings never have. IRR is in percent points, as printed, so exact comparison sees
+no float noise. `checkFundPositions` reconciles like `checkHoldings`: NAV (or commitment, on a performance table)
+against the printed total, every schedule page contributing rows, the row count against `inspect_pdf`, and a high issue
+when more than 10% of a money column is null, so nulls cannot dodge the sum. Per-target checks and prompt guides live
+in tables typed `satisfies Record<Target, ...>`, so a new target fails to compile until it is handled.
+
+**A request may name one fund, and that fund is part of the job's identity.** Master-feeder and umbrella documents hold
+several funds' statements in one PDF. `JobRequest.fund` names the fund to extract and `lookThrough: true` asks for the
+master fund's holdings behind a feeder instead of the feeder's single "investment in master fund" line. Both are
+canonicalised once at `submit` (a blank fund and `lookThrough: false` are dropped), stored on the Job doc only when set,
+rendered by one `describeTask` into both the kickoff message and the system prompt, and appended to the request key
+only when set. So two funds of one PDF under one requestId are two jobs with two workspaces, while every request
+without them keeps the key and workspace directory it always had. `target` stays a conflict-checked attribute rather
+than part of the key, as before. Validation does not read either field; the eval's ground truth (`meta.task`) decides
+which schedule is right.
+
 **Cost is attributed per op.** pi-durable counts usage per tool name. Batch ops report usage tagged with the op in
 `details`, and `callModel` appends `{ op, key, item, usage }` to `artifacts/trace.jsonl`. That file also serves as the
 review trace for a bad extraction after its script is gone.
