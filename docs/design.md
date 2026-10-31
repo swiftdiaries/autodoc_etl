@@ -100,6 +100,14 @@ failed open, and caps concurrent opens, since `resume()` after a crash restarts 
 execution: PDF parsers and agent-written Python, with no network unless the spec grants hosts. Model calls run on the
 host, so API keys never enter the VM.
 
+**Credentials stay on the host, and WIF is a mode, not a store.** `--auth env|pi|wif` picks where pi-ai finds them.
+`wif` is Anthropic workload identity federation: an OIDC JWT from the CI or cluster issuer, in the file named by
+`ANTHROPIC_IDENTITY_TOKEN_FILE`, is exchanged at `/v1/oauth/token` for a short-lived access token. pi-ai already does
+the exchange through the Anthropic SDK (file re-read per exchange, refresh before expiry, in memory only), but ranks it
+below API keys. `src/auth/wif.ts` fails early on missing variables and hides every other credential variable, so the
+mode never falls back to a key. It is not a `CredentialStore`: the federated token is not an `sk-ant-oat` token, so
+pi-ai would send it as `x-api-key`. The identity is whatever the issuer's JWT carries; nothing here is issuer-specific.
+
 **Cost is attributed per op.** pi-durable counts usage per tool name. Batch ops report usage tagged with the op in
 `details`, and `callModel` appends `{ op, key, item, usage }` to `artifacts/trace.jsonl`. That file also serves as the
 review trace for a bad extraction after its script is gone.

@@ -168,3 +168,12 @@ subtotals that sum to the grand total.
 Page numbers are physical 1-based indices. Realized amounts use a simplified fund (no prior-year comparatives, no
 schedule of derivatives apart from edge-2). `shares_or_principal` is rendered but not in GT. The scorer's name matching
 is exact after normalisation, so abbreviations ("Inc." vs "Incorporated") count as misses.
+
+## Running autodoc over the corpus
+
+    node scripts/run-eval.ts --docs synth-01 [--auth env|pi|wif]
+
+`--auth env` (default) uses `ANTHROPIC_API_KEY` or `ANTHROPIC_OAUTH_TOKEN`, `pi` uses pi's login, and `wif` uses
+Anthropic workload identity federation: set `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`,
+`ANTHROPIC_IDENTITY_TOKEN_FILE` (a file holding the issuer's JWT, re-read on each exchange), and optionally
+`ANTHROPIC_SERVICE_ACCOUNT_ID` and `ANTHROPIC_WORKSPACE_ID` (needed when the rule spans several workspaces).

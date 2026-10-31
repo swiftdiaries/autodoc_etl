@@ -7,7 +7,10 @@
  *   --docs <prefix>          corpus doc id prefix; repeatable; [every doc]
  *   --agent-model <p/m>      [anthropic/claude-sonnet-5-5]
  *   --extract-model <p/m>    [anthropic/claude-haiku-5-5]
- *   --auth env|pi            credentials from the environment (ANTHROPIC_API_KEY, ANTHROPIC_OAUTH_TOKEN) or pi's auth store [env]
+ *   --auth env|pi|wif        credentials from the environment (ANTHROPIC_API_KEY, ANTHROPIC_OAUTH_TOKEN), pi's auth store, or
+ *                            Anthropic workload identity federation [env]. wif reads ANTHROPIC_FEDERATION_RULE_ID,
+ *                            ANTHROPIC_ORGANIZATION_ID, ANTHROPIC_IDENTITY_TOKEN_FILE, and optionally
+ *                            ANTHROPIC_SERVICE_ACCOUNT_ID and ANTHROPIC_WORKSPACE_ID, and ignores API keys.
  *   --sandbox local|gondolin [local]
  *   --image <ref>            Gondolin image ref or asset dir
  *   --work <dir>             [work]; the SQLite session lives at <work>/autodoc.sqlite
@@ -25,6 +28,7 @@ import { BACKGROUND_CONTEXT } from "@earendil-works/chord/context";
 import { builtinModels } from "@earendil-works/pi-ai/providers/all";
 import { openNodeSqliteStorage } from "@earendil-works/pi-durable/storage/sqlite/node";
 import { piAuthStore } from "../src/auth/pi-auth.ts";
+import { wifAuthContext } from "../src/auth/wif.ts";
 import { type Autodoc, type JobStats, openAutodoc } from "../src/harness.ts";
 import { pool } from "../src/ops/llm-ops.ts";
 import { gondolinProvider } from "../src/sandbox/gondolin.ts";
@@ -81,13 +85,14 @@ async function runOne(app: Autodoc, pdf: string, pred: string, scope: string): P
 async function main(): Promise<void> {
 	const agentModel = modelRef(values["agent-model"]);
 	const extractModel = modelRef(values["extract-model"]);
-	const models = builtinModels(values.auth === "pi" ? { credentials: piAuthStore() } : {});
+	if (values.auth !== "env" && values.auth !== "pi" && values.auth !== "wif") throw new Error(`--auth must be env, pi or wif, got ${values.auth}`);
+	const models = builtinModels(values.auth === "pi" ? { credentials: piAuthStore() } : values.auth === "wif" ? { authContext: wifAuthContext() } : {});
 	for (const ref of [agentModel, extractModel]) {
 		if (models.getModel(ref.provider, ref.modelId) === undefined) throw new Error(`unknown model ${ref.provider}/${ref.modelId}`);
 	}
 	const available = await models.getAvailable(undefined, { signal: undefined });
 	if (!available.some((model) => model.provider === agentModel.provider)) {
-		throw new Error(`no credentials for provider ${agentModel.provider} (auth=${values.auth}); set ANTHROPIC_API_KEY or ANTHROPIC_OAUTH_TOKEN, or pass --auth pi`);
+		throw new Error(`no credentials for provider ${agentModel.provider} (auth=${values.auth}); set ANTHROPIC_API_KEY or ANTHROPIC_OAUTH_TOKEN, pass --auth pi, or pass --auth wif with the ANTHROPIC_FEDERATION_RULE_ID, ANTHROPIC_ORGANIZATION_ID and ANTHROPIC_IDENTITY_TOKEN_FILE variables`);
 	}
 
 	const prefixes = values.docs;
