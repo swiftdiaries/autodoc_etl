@@ -226,8 +226,8 @@ export const validate = defineTool({
 
 /**
  * Runs `validate` and refuses on high-severity issues; otherwise commits the result to the Job doc and the script to
- * the pipeline library. It does not end the run: a nested call's `control` never reaches the generation. The run ends
- * when the model answers, and the host's wait loop in harness.ts sends it back to work while no result is committed.
+ * the pipeline library. A nested call's `control` never reaches the generation, so harness.ts ends the run after a
+ * script that commits a result without issues, and its wait loop sends the model back while no result is committed.
  */
 export const emitResult = defineTool({
 	name: "emit_result",
@@ -248,7 +248,7 @@ export const emitResult = defineTool({
 			const script = await scriptOf(api, context);
 			const stored = script === undefined ? undefined : sanitizeScript(script);
 			await api.commit(async (tx) => {
-				(await tx.doc(Job, api.conversationId)).result = result;
+				Object.assign(await tx.doc(Job, api.conversationId), { result, resultIssues: issues.length });
 				if (stored !== undefined && profile !== undefined) {
 					const library = await tx.doc(Pipelines);
 					library.pipelines.push({ script: stored, target, scope, profile });

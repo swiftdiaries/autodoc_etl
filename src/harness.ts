@@ -6,7 +6,7 @@ import type { JsonValue } from "@earendil-works/chord";
 import type { Context } from "@earendil-works/chord/context";
 import type { Models } from "@earendil-works/pi-ai/models";
 import { CodemodeSandbox } from "@earendil-works/pi-codemode";
-import { AssistantEntry, type Conversation, type ConversationId, createRegistry, defineExtension, Harness, type ModelRef, type Storage, UsageDoc } from "@earendil-works/pi-durable";
+import { AssistantEntry, type Conversation, type ConversationId, createRegistry, defineExtension, Harness, hook, type ModelRef, type Storage, ToolTask, UsageDoc } from "@earendil-works/pi-durable";
 import { createCodemodeExtension } from "@earendil-works/pi-durable/codemode";
 import { DEFAULT_SCOPE, Job, makeTask, Requests, type Target, type Task } from "./domain.ts";
 import type { Similarity } from "./library.ts";
@@ -92,6 +92,19 @@ function kickoff(task: Task): string {
 	].join(" ");
 }
 
+/**
+ * Ends the run after a script whose emit_result committed a result without issues, so the model is not asked again just
+ * to say so. A result with medium issues leaves the turn to the model, which often fixes them. emit_result cannot end the
+ * run itself: codemode drops a nested call's `control`, so the model-issued codemode call carries it.
+ */
+const endOnCommittedResult = hook(ToolTask, {
+	async afterTool(call, result, api, context) {
+		if (call.name !== "codemode" || call.parent !== undefined || result.isError === true) return undefined;
+		const job = await api.snapshot(Job, api.conversationId, context);
+		return job?.result === undefined || job.resultIssues !== 0 ? undefined : { ...result, control: { ...result.control, terminate: true } };
+	},
+});
+
 export async function openAutodoc(options: AutodocOptions, context: Context): Promise<Autodoc> {
 	const sandboxes = new SandboxRegistry();
 	for (const provider of options.sandboxes) sandboxes.register(provider);
@@ -111,7 +124,7 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 			name: "autodoc",
 			// Ops reach their sandbox through `sandboxes` and the Job doc, not the Harness `env`; there is no shell tool.
 			tools: traceTools([...createDocOps({ sandboxes }), ...createLlmOps({ sandboxes, extractModel, concurrency: options.concurrency }), ...checkOps]),
-			hooks: traceHooks(),
+			hooks: [...traceHooks(), endOnCommittedResult],
 			sections: [autodocSection(options.similarity === undefined ? {} : { similarity: options.similarity })],
 		}),
 	);
