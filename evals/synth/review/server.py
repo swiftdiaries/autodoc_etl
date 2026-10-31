@@ -14,7 +14,7 @@ from pathlib import Path
 
 SYNTH = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(SYNTH))
-from score import fv, match_rows, norm_text  # noqa: E402  pairing must stay identical to the scorer
+from score import FP_FIELDS, match_rows, match_positions, norm_text, num  # noqa: E402  pairing must stay identical to the scorer
 
 ID = re.compile(r"^[A-Za-z0-9_-]+$")
 PRED = SYNTH / "pred"
@@ -29,18 +29,52 @@ def raw_n(h, k):
 	return re.sub(r"[$\s]", "", str((h.get(k) or {}).get("raw", "")))
 
 
+HOLDING_COLS = [("company_name", "company"), ("instrument_type", "instrument"), ("total_cost", "cost"),
+	("fair_value", "fair value"), ("realized_gain_loss", "realized"), ("currency", "ccy")]
+POSITION_COLS = [("fund_name", "fund")] + [(k, k.replace("_", " ")) for k in FP_FIELDS]
+
+
+def target_of(gt):
+	return (gt["meta"].get("task") or {}).get("target", "holdings")
+
+
+def rows_of(result, target):
+	return (result or {}).get("positions" if target == "fund_positions" else "holdings") or []
+
+
+def diff_fields(g, p, cols):
+	"""Generic diff for targets other than holdings: every column the GT row prints, compared as the scorer does."""
+	d = []
+	for k, _ in cols:
+		if k not in g:
+			continue
+		gv, pv = g[k], p.get(k)
+		if isinstance(gv, dict):
+			if num(gv) != num(pv) or (gv.get("value") is None) != (num(pv) is None):
+				d.append(k)
+			elif raw_n(g, k) != raw_n(p, k):
+				d.append(k + "_raw")
+		elif norm_text(gv) != norm_text(pv):
+			d.append(k)
+	if (g.get("source") or {}).get("page") != (p.get("source") or {}).get("page"):
+		d.append("page")
+	return d
+
+
 def diff(g, p):
 	"""Field names that differ between a paired GT and pred row."""
 	d = []
 	if norm_text(g.get("company_name")) != norm_text(p.get("company_name")):
-		d.append("name")
+		d.append("company_name")
 	if norm_text(g.get("instrument_type")) != norm_text(p.get("instrument_type")):
-		d.append("instrument")
-	for k, f in (("total_cost", "cost"), ("fair_value", "fair_value")):
+		d.append("instrument_type")
+	for k in ("total_cost", "fair_value", "realized_gain_loss"):
+		if k not in g and k != "fair_value":
+			continue
 		if (g.get(k) or {}).get("value") != (p.get(k) or {}).get("value"):
-			d.append(f)
+			d.append(k)
 		elif raw_n(g, k) != raw_n(p, k):
-			d.append(f + "_raw")
+			d.append(k + "_raw")
 	if g.get("currency") and p.get("currency") and g["currency"] != p["currency"]:
 		d.append("currency")
 	if (g.get("source") or {}).get("page") != (p.get("source") or {}).get("page"):
@@ -56,10 +90,14 @@ def ids():
 
 def doc(did):
 	gt = read(SYNTH / "gt" / f"{did}.json")
-	pred = read(PRED / f"{did}.holdings.json")
-	g = gt["holdings"]["holdings"]
-	p = (pred or {}).get("holdings") or []
-	pairs, _ = match_rows(g, p) if pred else ([], 0)
+	target = target_of(gt)
+	pred = read(PRED / f"{did}.{target}.json")
+	g = rows_of(gt[target], target)
+	p = rows_of(pred, target)
+	positions = target == "fund_positions"
+	cols = POSITION_COLS if positions else HOLDING_COLS
+	cols = [c for c in cols if any(c[0] in r for r in g + p)]
+	pairs, _ = ((match_positions if positions else match_rows)(g, p)) if pred else ([], 0)
 	pm = {i: (j, ex) for i, j, ex in pairs}
 	rows, used = [], set()
 	for i, h in enumerate(g):
@@ -67,14 +105,15 @@ def doc(did):
 		pr = p[j] if j is not None else None
 		if j is not None:
 			used.add(j)
-		rows.append({"key": f"g{i}", "gt": h, "pred": pr, "exact": ex, "diff": diff(h, pr) if pr else [], "page": (h.get("source") or {}).get("page")})
+		d = (diff_fields(h, pr, cols) if positions else diff(h, pr)) if pr else []
+		rows.append({"key": f"g{i}", "gt": h, "pred": pr, "exact": ex, "diff": d, "page": (h.get("source") or {}).get("page")})
 	for j, h in enumerate(p):
 		if j not in used:
 			rows.append({"key": f"p{j}", "gt": None, "pred": h, "exact": False, "diff": [], "page": (h.get("source") or {}).get("page")})
 	rep = (read(PRED / "report.json") or {}).get("docs", {}).get(did)
 	return {
-		"id": did, "rows": rows, "metrics": rep, "run": read(PRED / f"{did}.run.json"),
-		"has_pred": pred is not None, "gt_totals": gt["holdings"].get("totals"), "pred_totals": (pred or {}).get("totals"),
+		"id": did, "target": target, "task": gt["meta"].get("task") or {"target": "holdings"}, "columns": cols, "rows": rows, "metrics": rep, "run": read(PRED / f"{did}.run.json"),
+		"has_pred": pred is not None, "gt_totals": gt[target].get("totals"), "pred_totals": (pred or {}).get("totals"),
 		"fund_attrs": gt.get("fund_attrs"), "pdf": (SYNTH / "corpus" / f"{did}.pdf").exists(),
 		"annotation": read(ANN / f"{did}.json") or {"verdict": None, "note": "", "rows": {}},
 	}
@@ -86,7 +125,8 @@ def summary():
 	for did in ids():
 		a = read(ANN / f"{did}.json") or {}
 		m = rep.get(did) or {}
-		out.append({"id": did, "missing_prediction": not (PRED / f"{did}.holdings.json").exists(), "f1": m.get("f1"),
+		target = target_of(read(SYNTH / "gt" / f"{did}.json"))
+		out.append({"id": did, "missing_prediction": not (PRED / f"{did}.{target}.json").exists(), "f1": m.get("f1"),
 			"verdict": a.get("verdict"), "annotated": sum(1 for r in (a.get("rows") or {}).values() if r.get("status"))})
 	return out
 

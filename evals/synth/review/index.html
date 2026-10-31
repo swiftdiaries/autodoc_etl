@@ -109,21 +109,25 @@ function renderMetrics() {
 			`<span>reconciled <b>${m.reconciled}</b></span>` +
 			(r ? `<span>cost <b>$${(r.usd_cost ?? 0).toFixed(3)}</b></span><span>latency <b>${((r.latency_ms ?? 0) / 1000).toFixed(1)}s</b></span><span>turns <b>${r.turns}</b></span>` : "");
 	} else $("#metrics").innerHTML = "<span>no score.py report entry</span>";
-	$("#extrabody").textContent = JSON.stringify({ gt_totals: cur.gt_totals, pred_totals: cur.pred_totals, run: cur.run, fund_attrs: cur.fund_attrs }, null, 2);
+	$("#extrabody").textContent = JSON.stringify({ task: cur.task, gt_totals: cur.gt_totals, pred_totals: cur.pred_totals, run: cur.run, fund_attrs: cur.fund_attrs }, null, 2);
 }
 
-function cell(h, k) { return h ? esc((h[k] || {}).raw ?? "") : ""; }
+function cell(h, k) {
+	const v = h ? h[k] : undefined;
+	if (v == null) return "";
+	return esc(typeof v === "object" ? v.raw ?? "" : v);
+}
 function rowHtml(r, idx) {
-	const d = new Set(r.diff), g = r.gt, p = r.pred;
+	const d = new Set(r.diff), g = r.gt, p = r.pred, cols = cur.columns;
 	const mk = (f, t) => d.has(f) || d.has(f + "_raw") ? `<span class="m">${t}</span>` : t;
 	const line = (h, who, other) => {
-		if (!h) return `<td class="who">${who}</td><td colspan="6" style="color:var(--mut)">${other}</td>`;
+		if (!h) return `<td class="who">${who}</td><td colspan="${cols.length + 1}" style="color:var(--mut)">${other}</td>`;
 		const pg = (h.source || {}).page;
-		return `<td class="who">${who}</td>
-			<td>${mk("name", esc(h.company_name))}${h.company_name_zh ? " " + mk("name_zh", esc(h.company_name_zh)) : ""}</td>
-			<td>${mk("instrument", esc(h.instrument_type))}</td>
-			<td class="num">${mk("cost", cell(h, "total_cost"))}</td><td class="num">${mk("fair_value", cell(h, "fair_value"))}</td>
-			<td>${mk("currency", esc(h.currency || ""))}</td><td class="num">${mk("page", pg ?? "")}${(h.source || {}).table ? " <small>" + esc(h.source.table) + "</small>" : ""}</td>`;
+		const tds = cols.map(([k]) => {
+			const zh = k === "company_name" && h.company_name_zh ? " " + mk("name_zh", esc(h.company_name_zh)) : "";
+			return `<td class="${h[k] && typeof h[k] === "object" ? "num" : ""}">${mk(k, cell(h, k))}${zh}</td>`;
+		}).join("");
+		return `<td class="who">${who}</td>${tds}<td class="num">${mk("page", pg ?? "")}${(h.source || {}).table ? " <small>" + esc(h.source.table) + "</small>" : ""}</td>`;
 	};
 	const a = ann.rows[r.key] || {};
 	const cls = `r ${idx === sel ? "sel" : ""} ${a.status ? "st-" + a.status : ""}`;
@@ -135,7 +139,8 @@ function rowHtml(r, idx) {
 function render() {
 	const keep = $("#onlydiff").checked;
 	view = cur.rows.map((r, i) => i).filter(i => !keep || cur.rows[i].diff.length || !cur.rows[i].pred || !cur.rows[i].gt || !(ann.rows[cur.rows[i].key] || {}).status);
-	$("#rows").innerHTML = `<table><thead><tr><th></th><th>company</th><th>instrument</th><th>cost</th><th>fair value</th><th>ccy</th><th>page</th><th>annot</th></tr></thead><tbody>${view.map(i => rowHtml(cur.rows[i], i)).join("")}</tbody></table>` +
+	const heads = cur.columns.map(([, label]) => `<th>${esc(label)}</th>`).join("");
+	$("#rows").innerHTML = `<table><thead><tr><th></th>${heads}<th>page</th><th>annot</th></tr></thead><tbody>${view.map(i => rowHtml(cur.rows[i], i)).join("")}</tbody></table>` +
 		(view.length ? "" : `<div class="none">nothing to show</div>`);
 	document.querySelector("tr.sel")?.scrollIntoView({ block: "nearest" });
 	document.querySelectorAll("[data-v]").forEach(b => b.classList.toggle("on", ann.verdict === b.dataset.v));
@@ -146,7 +151,7 @@ function select(i, jump = true) {
 	sel = Math.max(0, Math.min(cur.rows.length - 1, i));
 	const r = cur.rows[sel]; if (!r) return;
 	const a = ann.rows[r.key] || {};
-	$("#rowlabel").textContent = `${sel + 1}/${cur.rows.length} ${(r.gt || r.pred).company_name.slice(0, 40)}`;
+	$("#rowlabel").textContent = `${sel + 1}/${cur.rows.length} ${String((r.gt || r.pred)[cur.columns[0][0]] ?? "").slice(0, 40)}`;
 	document.querySelectorAll("[data-s]").forEach(b => b.classList.toggle("on", a.status === b.dataset.s));
 	$("#gterr").classList.toggle("on", !!a.gt_error);
 	$("#tag").value = a.tag || ""; $("#note").value = a.note || "";
