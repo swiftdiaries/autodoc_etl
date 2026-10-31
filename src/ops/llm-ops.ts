@@ -3,6 +3,7 @@ import type { JsonValue } from "@earendil-works/chord";
 import type { Context } from "@earendil-works/chord/context";
 import { hasApi, type ImageContent, type TextContent, Type, type Usage } from "@earendil-works/pi-ai";
 import { defineDoc, defineTool, type ModelRef, type ToolExecutionApi, type ToolRegistration } from "@earendil-works/pi-durable";
+import type { TSchema } from "typebox";
 import { Check, Errors } from "typebox/value";
 import { OutputSchemas, type OutputSchemaName } from "../domain.ts";
 import type { SandboxRegistry } from "../sandbox/provider.ts";
@@ -117,6 +118,37 @@ function parsedCells(schema: OutputSchemaName, raw: Record<string, unknown>, uni
 	);
 }
 
+type SchemaNode = { properties?: Record<string, SchemaNode>; items?: SchemaNode; required?: readonly string[] };
+
+/**
+ * The model's answer without the optional fields whose value breaks the schema, such as "—" where a percentage goes:
+ * one unreadable cell drops that field of that row instead of failing every row of the item.
+ */
+function withoutBadOptionals(schema: TSchema, raw: unknown): unknown {
+	const copy = structuredClone(raw);
+	// Errors yields a bounded batch, so prune until a pass removes nothing.
+	for (let dropped = true; dropped; ) {
+		dropped = false;
+		for (const error of Errors(schema, copy)) {
+			const path = error.instancePath.split("/").slice(1);
+			const field = path.pop();
+			if (field === undefined) continue;
+			let node = schema as SchemaNode | undefined;
+			let parent: unknown = copy;
+			for (const key of path) {
+				node = Array.isArray(parent) ? node?.items : node?.properties?.[key];
+				parent = (parent as Record<string, unknown> | undefined)?.[key];
+			}
+			const optional = node?.properties?.[field] !== undefined && !(node.required ?? []).includes(field);
+			if (optional && parent !== null && typeof parent === "object" && field in parent) {
+				delete (parent as Record<string, unknown>)[field];
+				dropped = true;
+			}
+		}
+	}
+	return copy;
+}
+
 /**
  * Provenance and numbers are the op's to fill, never the model's: the ref says which page and table, the model only
  * says which row, and the printed cells become Money (or Figures) here with the page's unit from `inspect_pdf`.
@@ -217,6 +249,7 @@ async function callModelUntraced(api: ToolExecutionApi, workspace: Workspace, de
 			throw new ModelCallError(`model answered without calling ${EMIT}: ${text.slice(0, 200)}`, response.usage);
 		}
 	}
+	if (!Check(schema, raw)) raw = withoutBadOptionals(schema, raw);
 	if (!Check(schema, raw)) {
 		const problems = [...Errors(schema, raw)].slice(0, 3).map((error) => `${error.instancePath || "/"}: ${error.message}`);
 		throw new ModelCallError(`model output does not match schema ${schemaName}: ${problems.join("; ")}`, response.usage);
