@@ -310,3 +310,11 @@ Prompts, model output and scripts are recorded only with `AUTODOC_TRACE_CONTENT=
 Every run gets an experiment id (`--experiment <id>`, default `exp-<UTC time>-<hex>`), tagged on its traces and written
 with each doc's `trace_id` to `<doc>.run.json` and `report.json`. The review UI shows both; set
 `AUTODOC_LANGSMITH_TRACE_URL` to a URL template with `{trace_id}` or `{trace_uuid}` to make the trace id a link.
+
+## Review UI
+
+    uv run evals/synth/review/server.py [--port 8765] [--pred evals/synth/pred]
+
+Standard library only, with inline uv script metadata, so it needs no project or lockfile. Open http://127.0.0.1:8765/ to
+see each doc's PDF beside the GT and prediction rows, the score.py metrics, and the run's experiment and trace ids.
+Annotations are saved to `evals/synth/annotations/<doc_id>.json`.
