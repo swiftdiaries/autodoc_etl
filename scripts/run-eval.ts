@@ -1,0 +1,134 @@
+/**
+ * Run corpus documents through autodoc and score them.
+ *
+ *   node scripts/run-eval.ts --docs synth-01 [--docs cn-02] [options]
+ *
+ * Options (defaults in brackets):
+ *   --docs <prefix>          corpus doc id prefix; repeatable; [every doc]
+ *   --agent-model <p/m>      [anthropic/claude-sonnet-5-5]
+ *   --extract-model <p/m>    [anthropic/claude-haiku-5-5]
+ *   --auth env|pi            credentials from the environment (ANTHROPIC_API_KEY, ANTHROPIC_OAUTH_TOKEN) or pi's auth store [env]
+ *   --sandbox local|gondolin [local]
+ *   --image <ref>            Gondolin image ref or asset dir
+ *   --work <dir>             [work]; the SQLite session lives at <work>/autodoc.sqlite
+ *   --pred <dir>             [evals/synth/pred]
+ *   --max-revisions <n>      [3]
+ *   --concurrency <n>        model requests in flight per LLM op [4]
+ *   --parallel <n>           documents in flight [1]
+ *   --no-score               skip score.py
+ */
+import { mkdir, readdir, writeFile } from "node:fs/promises";
+import { spawnSync } from "node:child_process";
+import { parseArgs } from "node:util";
+import { basename, join, resolve } from "node:path";
+import { BACKGROUND_CONTEXT } from "@earendil-works/chord/context";
+import { builtinModels } from "@earendil-works/pi-ai/providers/all";
+import { openNodeSqliteStorage } from "@earendil-works/pi-durable/storage/sqlite/node";
+import { piAuthStore } from "../src/auth/pi-auth.ts";
+import { type Autodoc, type JobStats, openAutodoc } from "../src/harness.ts";
+import { pool } from "../src/ops/llm-ops.ts";
+import { gondolinProvider } from "../src/sandbox/gondolin.ts";
+import { localProvider } from "../src/sandbox/local.ts";
+
+const ROOT = new URL("../", import.meta.url);
+const CORPUS = resolve(ROOT.pathname, "evals/synth/corpus");
+const GT = resolve(ROOT.pathname, "evals/synth/gt");
+
+const { values } = parseArgs({
+	options: {
+		docs: { type: "string", multiple: true, default: [] },
+		"agent-model": { type: "string", default: "anthropic/claude-sonnet-5-5" },
+		"extract-model": { type: "string", default: "anthropic/claude-haiku-5-5" },
+		auth: { type: "string", default: "env" },
+		sandbox: { type: "string", default: "local" },
+		image: { type: "string" },
+		work: { type: "string", default: "work" },
+		pred: { type: "string", default: "evals/synth/pred" },
+		"max-revisions": { type: "string", default: "3" },
+		concurrency: { type: "string", default: "4" },
+		parallel: { type: "string", default: "1" },
+		"no-score": { type: "boolean", default: false },
+	},
+});
+
+function modelRef(spec: string): { provider: string; modelId: string } {
+	const slash = spec.indexOf("/");
+	if (slash === -1) throw new Error(`model must be provider/id, got ${spec}`);
+	return { provider: spec.slice(0, slash), modelId: spec.slice(slash + 1) };
+}
+
+type RunRecord = JobStats & { latencyMs: number; error?: string };
+
+async function runOne(app: Autodoc, pdf: string, pred: string, scope: string): Promise<RunRecord> {
+	const id = basename(pdf, ".pdf");
+	const context = BACKGROUND_CONTEXT;
+	const started = Date.now();
+	const job = await app.submit({ pdfPath: pdf, target: "holdings", requestId: id, scope }, context);
+	let error: string | undefined;
+	try {
+		const result = await job.wait(context);
+		await writeFile(join(pred, `${id}.holdings.json`), JSON.stringify(result, null, 1));
+	} catch (caught) {
+		error = caught instanceof Error ? caught.message : String(caught);
+	}
+	const stats = await job.stats(context);
+	const record: RunRecord = { ...stats, latencyMs: Date.now() - started, ...(error === undefined ? {} : { error }) };
+	await writeFile(join(pred, `${id}.run.json`), JSON.stringify({ usd_cost: stats.usdCost, latency_ms: record.latencyMs, turns: stats.turns, scripts: stats.scripts, ...(error === undefined ? {} : { error }) }, null, 1));
+	console.log(`${id}: ${error === undefined ? "accepted" : `FAILED ${error}`} in ${(record.latencyMs / 1000).toFixed(0)}s, ${stats.turns} turns, ${stats.scripts} scripts, $${stats.usdCost.toFixed(4)}`);
+	return record;
+}
+
+async function main(): Promise<void> {
+	const agentModel = modelRef(values["agent-model"]);
+	const extractModel = modelRef(values["extract-model"]);
+	const models = builtinModels(values.auth === "pi" ? { credentials: piAuthStore() } : {});
+	for (const ref of [agentModel, extractModel]) {
+		if (models.getModel(ref.provider, ref.modelId) === undefined) throw new Error(`unknown model ${ref.provider}/${ref.modelId}`);
+	}
+	const available = await models.getAvailable(undefined, { signal: undefined });
+	if (!available.some((model) => model.provider === agentModel.provider)) {
+		throw new Error(`no credentials for provider ${agentModel.provider} (auth=${values.auth}); set ANTHROPIC_API_KEY or ANTHROPIC_OAUTH_TOKEN, or pass --auth pi`);
+	}
+
+	const prefixes = values.docs;
+	const docs = (await readdir(CORPUS)).filter((name) => name.endsWith(".pdf") && (prefixes.length === 0 || prefixes.some((prefix) => name.startsWith(prefix)))).sort();
+	if (docs.length === 0) throw new Error(`no corpus docs match ${prefixes.join(", ")}`);
+
+	const work = resolve(values.work);
+	const pred = resolve(values.pred);
+	await mkdir(work, { recursive: true });
+	await mkdir(pred, { recursive: true });
+
+	const sandboxes = values.sandbox === "gondolin" ? [gondolinProvider(values.image === undefined ? {} : { imagePath: values.image })] : [localProvider];
+	const app = await openAutodoc(
+		{
+			storage: await openNodeSqliteStorage(join(work, "autodoc.sqlite")),
+			models,
+			sandboxes,
+			defaultSandbox: values.sandbox,
+			agentModel,
+			extractModel,
+			workRoot: work,
+			maxRevisions: Number(values["max-revisions"]),
+			concurrency: Number(values.concurrency),
+		},
+		BACKGROUND_CONTEXT,
+	);
+	try {
+		const records = await pool(docs, Number(values.parallel), (doc) => runOne(app, join(CORPUS, doc), pred, "synth"));
+		const failed = records.filter((record) => record.error !== undefined).length;
+		console.log(`${docs.length} docs, ${failed} failed, $${records.reduce((sum, record) => sum + record.usdCost, 0).toFixed(4)} total`);
+	} finally {
+		await app.close(BACKGROUND_CONTEXT);
+	}
+
+	if (!values["no-score"]) {
+		const score = spawnSync("python3", [resolve(ROOT.pathname, "evals/synth/score.py"), "--gt", GT, "--pred", pred, "--out", join(pred, "report.json")], { stdio: "inherit" });
+		if (score.status !== 0) throw new Error(`score.py exited ${score.status}`);
+	}
+}
+
+main().catch((error: unknown) => {
+	console.error(error instanceof Error ? error.message : error);
+	process.exit(1);
+});
