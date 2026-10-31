@@ -109,7 +109,18 @@ function renderMetrics() {
 			`<span>reconciled <b>${m.reconciled}</b></span>` +
 			(r ? `<span>cost <b>$${(r.usd_cost ?? 0).toFixed(3)}</b></span><span>latency <b>${((r.latency_ms ?? 0) / 1000).toFixed(1)}s</b></span><span>turns <b>${r.turns}</b></span>` : "");
 	} else $("#metrics").innerHTML = "<span>no score.py report entry</span>";
+	$("#metrics").insertAdjacentHTML("beforeend", traceInfo(r));
 	$("#extrabody").textContent = JSON.stringify({ task: cur.task, gt_totals: cur.gt_totals, pred_totals: cur.pred_totals, run: cur.run, fund_attrs: cur.fund_attrs }, null, 2);
+}
+
+function traceInfo(r) {
+	if (!r) return "";
+	let out = r.experiment_id ? `<span>experiment <b>${esc(r.experiment_id)}</b></span>` : "";
+	if (!/^[0-9a-f]{32}$/.test(r.trace_id ?? "")) return out;
+	const id = r.trace_id, uuid = `${id.slice(0, 8)}-${id.slice(8, 12)}-${id.slice(12, 16)}-${id.slice(16, 20)}-${id.slice(20)}`;
+	const t = cur.trace_url_template;
+	const label = t ? `<a href="${esc(t.replace("{trace_id}", id).replace("{trace_uuid}", uuid))}" target="_blank" rel="noopener">${esc(id)}</a>` : esc(id);
+	return out + `<span>trace <b>${label}</b> <button type="button" onclick="navigator.clipboard.writeText('${id}')" title="copy trace id">copy</button></span>`;
 }
 
 function cell(h, k) {

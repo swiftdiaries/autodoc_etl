@@ -180,6 +180,11 @@ self-hosted instance) tune it. Without a LangSmith key, the standard `OTEL_EXPOR
 `--trace` / `--no-trace` override. The LangSmith SDK exporter drops spans unless `LANGSMITH_TRACING=true`, so setup sets
 that for the process; the generic `LANGSMITH_*` variables are not read for the key or project.
 
+Each run-eval invocation has an experiment id (`--experiment`, default `exp-<UTC time>-<hex>`). `JobRequest.labels` puts it
+on the job span as `langsmith.metadata.experiment_id` and the tag `experiment_id:<id>`, so LangSmith filters a run's
+traces by it; labels are not part of job identity. `JobHandle.traceId` is the job span's trace id, written with the
+experiment id to `<doc>.run.json`, copied by score.py into `report.json`, and shown in the review UI.
+
 ## Evals
 
 The corpus comes first. `evals/synth/` generates synthetic ASC 946 fund statements across house styles, hierarchies,

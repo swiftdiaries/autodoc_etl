@@ -16,7 +16,7 @@ import { parseMoney } from "./ops/money.ts";
 import { checkOps } from "./ops/validate.ts";
 import { autodocSection, describeTask } from "./prompt.ts";
 import { SandboxRegistry, type SandboxProvider } from "./sandbox/provider.ts";
-import { closeJobTrace, failSpan, openJobTrace, sha, startSpan } from "./telemetry.ts";
+import { closeJobTrace, failSpan, labelAttrs, openJobTrace, sha, startSpan, traceIdOf } from "./telemetry.ts";
 import { traceHooks, traceTools } from "./trace-hooks.ts";
 
 export interface AutodocOptions {
@@ -48,6 +48,8 @@ export interface JobRequest {
 	requestId: string;
 	/** Pipeline library partition this job reads from and writes to. Default "default". */
 	scope?: string;
+	/** Trace metadata and tags (e.g. an eval experiment id). Not part of job identity. */
+	labels?: Readonly<Record<string, string>>;
 }
 
 export interface JobStats {
@@ -60,6 +62,8 @@ export interface JobStats {
 
 export interface JobHandle {
 	readonly conversationId: ConversationId;
+	/** OpenTelemetry trace id of this submission's job span; undefined when tracing is off. */
+	readonly traceId: string | undefined;
 	/** The result `emit_result` accepted. Rejects when the agent gives up before one is committed. */
 	wait(context: Context): Promise<JsonValue>;
 	stats(context: Context): Promise<JobStats>;
@@ -169,6 +173,7 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 				"gen_ai.system": options.agentModel.provider,
 				"gen_ai.request.model": options.agentModel.modelId,
 				"autodoc.extract_model": `${extractModel.provider}/${extractModel.modelId}`,
+				...labelAttrs(request.labels),
 			});
 			const jobTrace = openJobTrace(conversation.id, jobSpan);
 			let submission = await conversation.submit({ type: "input", content: kickoff(task), requestId: request.requestId }, submitContext);
@@ -193,6 +198,7 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 
 			return {
 				conversationId: conversation.id,
+				traceId: traceIdOf(jobSpan),
 				// The revision loop lives here, not in an onYield hook: a continuation runs in a successor generation task,
 				// so a hook memo cannot count answers, and hooks cannot write the Job doc. Each revision is its own
 				// idempotent submission, so a reopened Harness resumes the count from the doc.

@@ -3,10 +3,14 @@
 
     python3 evals/synth/review/server.py [--port 8765] [--pred evals/synth/pred]
 
+Set AUTODOC_LANGSMITH_TRACE_URL to a URL template containing {trace_id} (OTel hex) or {trace_uuid} to link each
+doc's trace; without it the trace id is shown for copying.
+
 Stdlib only. Annotations are written to evals/synth/annotations/<doc_id>.json.
 """
 import argparse
 import json
+import os
 import re
 import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -116,6 +120,7 @@ def doc(did):
 		"has_pred": pred is not None, "gt_totals": gt[target].get("totals"), "pred_totals": (pred or {}).get("totals"),
 		"fund_attrs": gt.get("fund_attrs"), "pdf": (SYNTH / "corpus" / f"{did}.pdf").exists(),
 		"annotation": read(ANN / f"{did}.json") or {"verdict": None, "note": "", "rows": {}},
+		"trace_url_template": os.environ.get("AUTODOC_LANGSMITH_TRACE_URL"),
 	}
 
 

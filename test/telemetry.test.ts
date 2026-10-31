@@ -34,10 +34,13 @@ afterEach(async () => {
 	process.env = { ...saved };
 });
 
-async function runJob(requestId: string): Promise<ReadableSpan[]> {
+let lastTraceId: string | undefined;
+
+async function runJob(requestId: string, labels?: Record<string, string>): Promise<ReadableSpan[]> {
 	app = await openTestAutodoc({ maxRevisions: 0 });
 	app.faux.setResponses([script(MAP_TWO_TABLES), emitFrom(readRows), emitFrom(readRows), script(MAP_TWO_TABLES), DONE]);
-	const job = await app.app.submit({ pdfPath: SYNTH_01, target: "holdings", requestId }, context);
+	const job = await app.app.submit({ pdfPath: SYNTH_01, target: "holdings", requestId, ...(labels === undefined ? {} : { labels }) }, context);
+	lastTraceId = job.traceId;
 	await expect(job.wait(context)).rejects.toThrow(/no accepted result/);
 	return exporter.getFinishedSpans() as ReadableSpan[];
 }
@@ -109,6 +112,14 @@ describe("a traced job", () => {
 		const agent = named(spans, "agent model call")[0]!;
 		expect(agent.attributes["gen_ai.request.model"]).toBe("faux-1");
 		expect(agent.attributes["gen_ai.usage.total_tokens"]).toEqual(expect.any(Number));
+	}, 120_000);
+
+	it("exposes the job's trace id and tags the job span with its labels as LangSmith metadata and tags", async () => {
+		const spans = await runJob("trace-labels", { experiment_id: "exp-test-1" });
+		const job = named(spans, "job ")[0]!;
+		expect(lastTraceId).toMatch(/^[0-9a-f]{32}$/);
+		expect(lastTraceId).toBe(job.spanContext().traceId);
+		expect(job.attributes).toMatchObject({ "langsmith.metadata.experiment_id": "exp-test-1", "langsmith.span.tags": "experiment_id:exp-test-1" });
 	}, 120_000);
 
 	it("marks a failed job as an error, keeping the message out unless AUTODOC_TRACE_CONTENT=1", async () => {
@@ -207,4 +218,14 @@ describe("trace configuration", () => {
 		}
 		tracing = undefined;
 	});
+});
+
+describe("untraced jobs", () => {
+	it("have no trace id", async () => {
+		await tracing?.shutdown();
+		trace.disable();
+		tracing = undefined;
+		await runJob("untraced");
+		expect(lastTraceId).toBeUndefined();
+	}, 120_000);
 });

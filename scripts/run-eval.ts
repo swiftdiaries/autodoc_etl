@@ -22,9 +22,11 @@
  *                            AUTODOC_LANGSMITH_PROJECT [autodoc-etl-eval], AUTODOC_LANGSMITH_ENDPOINT, and AUTODOC_TRACE_CONTENT=1
  *                            (record prompts, outputs and document text; off by default) tune it.
  *   --no-score               skip score.py
+ *   --experiment <id>        experiment id tagged on every trace and written to each run.json [exp-<utc time>-<hex>]
  */
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { spawnSync } from "node:child_process";
+import { randomBytes } from "node:crypto";
 import { parseArgs } from "node:util";
 import { join, resolve } from "node:path";
 import { BACKGROUND_CONTEXT } from "@earendil-works/chord/context";
@@ -60,6 +62,7 @@ const { values } = parseArgs({
 		"no-score": { type: "boolean", default: false },
 		trace: { type: "boolean" },
 		"no-trace": { type: "boolean" },
+		experiment: { type: "string" },
 	},
 });
 
@@ -88,11 +91,14 @@ async function readCase(file: string): Promise<Case> {
 	return { id: file.replace(/\.json$/, ""), pdf: join(CORPUS, meta.pdf), target, ...(fund === undefined ? {} : { fund }), ...(lookThrough === undefined ? {} : { lookThrough }) };
 }
 
+/** Tags every trace of this run and lands in each run.json, so predictions, scores and traces join on it. */
+const EXPERIMENT = values.experiment ?? `exp-${new Date().toISOString().replace(/[-:]/g, "").replace(/\..*/, "")}-${randomBytes(2).toString("hex")}`;
+
 async function runOne(app: Autodoc, doc: Case, pred: string, scope: string): Promise<RunRecord> {
 	const { id } = doc;
 	const context = BACKGROUND_CONTEXT;
 	const started = Date.now();
-	const job = await app.submit({ pdfPath: doc.pdf, target: doc.target, fund: doc.fund, lookThrough: doc.lookThrough, requestId: id, scope }, context);
+	const job = await app.submit({ pdfPath: doc.pdf, target: doc.target, fund: doc.fund, lookThrough: doc.lookThrough, requestId: id, scope, labels: { experiment_id: EXPERIMENT } }, context);
 	let error: string | undefined;
 	try {
 		const result = await job.wait(context);
@@ -102,7 +108,7 @@ async function runOne(app: Autodoc, doc: Case, pred: string, scope: string): Pro
 	}
 	const stats = await job.stats(context);
 	const record: RunRecord = { ...stats, latencyMs: Date.now() - started, ...(error === undefined ? {} : { error }) };
-	await writeFile(join(pred, `${id}.run.json`), JSON.stringify({ usd_cost: stats.usdCost, latency_ms: record.latencyMs, turns: stats.turns, scripts: stats.scripts, ...(error === undefined ? {} : { error }) }, null, 1));
+	await writeFile(join(pred, `${id}.run.json`), JSON.stringify({ experiment_id: EXPERIMENT, ...(job.traceId === undefined ? {} : { trace_id: job.traceId }), usd_cost: stats.usdCost, latency_ms: record.latencyMs, turns: stats.turns, scripts: stats.scripts, ...(error === undefined ? {} : { error }) }, null, 1));
 	console.log(`${id}: ${error === undefined ? "accepted" : `FAILED ${error}`} in ${(record.latencyMs / 1000).toFixed(0)}s, ${stats.turns} turns, ${stats.scripts} scripts, $${stats.usdCost.toFixed(4)}`);
 	return record;
 }
@@ -158,7 +164,7 @@ async function run(): Promise<void> {
 	try {
 		const records = await pool(docs, Number(values.parallel), (doc) => runOne(app, doc, pred, "synth"));
 		const failed = records.filter((record) => record.error !== undefined).length;
-		console.log(`${docs.length} docs, ${failed} failed, $${records.reduce((sum, record) => sum + record.usdCost, 0).toFixed(4)} total`);
+		console.log(`${EXPERIMENT}: ${docs.length} docs, ${failed} failed, $${records.reduce((sum, record) => sum + record.usdCost, 0).toFixed(4)} total`);
 	} finally {
 		await app.close(BACKGROUND_CONTEXT);
 	}

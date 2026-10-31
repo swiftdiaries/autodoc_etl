@@ -33,6 +33,23 @@ export function startSpan(name: string, kind: SpanKind, attributes: Attributes, 
 }
 
 /** Error messages can quote document cells or model output, so they follow the same content gate as prompts. */
+/** LangSmith reads `langsmith.metadata.<key>` as run metadata and `langsmith.span.tags` as comma-separated tags. */
+export function labelAttrs(labels: Readonly<Record<string, string>> | undefined): Attributes {
+	if (labels === undefined) return {};
+	const entries = Object.entries(labels);
+	if (entries.length === 0) return {};
+	return {
+		...Object.fromEntries(entries.map(([key, value]) => [`langsmith.metadata.${key}`, value])),
+		"langsmith.span.tags": entries.map(([key, value]) => `${key}:${value}`).join(","),
+	};
+}
+
+/** The span's trace id, or undefined when no tracer is registered (the no-op span's id is all zeros). */
+export function traceIdOf(span: Span): string | undefined {
+	const { traceId } = span.spanContext();
+	return /^0+$/.test(traceId) ? undefined : traceId;
+}
+
 export function failSpan(span: Span, error: unknown): void {
 	const name = error instanceof Error ? error.name : "Error";
 	const message = error instanceof Error ? error.message : String(error);

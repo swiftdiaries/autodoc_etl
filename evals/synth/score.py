@@ -7,7 +7,7 @@ predictions/<doc_id>.<target>.json   the `result` committed by emit_result for t
                                      ("holdings": {holdings, totals}; "fund_positions": {positions, totals};
                                      see src/domain.ts). GT without `meta.task` is a holdings doc.
 predictions/<doc_id>.fund_attrs.json optional, flat dict like gt["fund_attrs"]
-predictions/<doc_id>.run.json        optional {usd_cost, latency_ms, turns, scripts}
+predictions/<doc_id>.run.json        optional {usd_cost, latency_ms, turns, scripts, experiment_id, trace_id}
 
 A doc with no holdings prediction scores zero on every row metric. Stdlib only.
 """
@@ -300,7 +300,7 @@ def main():
         pa = load(Path(a.pred) / f"{did}.fund_attrs.json")
         row["fund_attrs_accuracy"] = score_attrs(gt["fund_attrs"], pa) if pa is not None else None
         run = load(Path(a.pred) / f"{did}.run.json") or {}
-        for k in ("usd_cost", "latency_ms", "turns", "scripts"):
+        for k in ("usd_cost", "latency_ms", "turns", "scripts", "experiment_id", "trace_id"):
             row[k] = run.get(k)
         row["dims"] = dims_of(gt["meta"])
         docs[did] = row
