@@ -1,11 +1,30 @@
+import { join } from "node:path";
 import type { Context } from "@earendil-works/chord/context";
 import { createHttpHooks, RealFSProvider, VM } from "@earendil-works/gondolin";
-import type { Sandbox, SandboxProvider, SandboxSpec } from "./provider.ts";
+import { GUEST_PYTHON, type Sandbox, type SandboxProvider, type SandboxSpec } from "./provider.ts";
 
 const GUEST_WORKSPACE = "/workspace";
+const GUEST_PYTHON_PATH = "/usr/bin/python3";
 
-/** Rootfs options are passed through to `VM.create`; see sandbox-image/ for the image with python3 and the ops. */
-export function gondolinProvider(options: { rootfs?: Parameters<typeof VM.create>[0] extends infer O ? O extends { rootfs?: infer R } ? R : never : never } = {}): SandboxProvider {
+export interface GondolinOptions {
+	/** Image ref (`autodoc:latest`), build id, or directory with the kernel, initramfs and rootfs; see sandbox-image/. */
+	imagePath?: string;
+	vmm?: "qemu" | "krun";
+	memory?: string;
+	cpus?: number;
+}
+
+/** Guest paths never reach the agent: every path an op takes or returns is workspace-relative. */
+function hostRelative(text: string): string {
+	return text.replaceAll(`${GUEST_WORKSPACE}/`, "");
+}
+
+function guestArgv(argv: readonly string[]): string[] {
+	const [file, ...rest] = argv;
+	return [file === GUEST_PYTHON ? GUEST_PYTHON_PATH : file!, ...rest];
+}
+
+export function gondolinProvider(options: GondolinOptions = {}): SandboxProvider {
 	return {
 		name: "gondolin",
 		async open(spec: SandboxSpec, _context: Context): Promise<Sandbox> {
@@ -13,21 +32,25 @@ export function gondolinProvider(options: { rootfs?: Parameters<typeof VM.create
 			const vm = await VM.create({
 				httpHooks,
 				env,
-				rootfs: options.rootfs,
+				sandbox: {
+					...(options.imagePath === undefined ? {} : { imagePath: options.imagePath }),
+					...(options.vmm === undefined ? {} : { vmm: options.vmm }),
+					netEnabled: spec.allowedHosts.length > 0,
+				},
+				...(options.memory === undefined ? {} : { memory: options.memory }),
+				...(options.cpus === undefined ? {} : { cpus: options.cpus }),
 				vfs: { mounts: { [GUEST_WORKSPACE]: new RealFSProvider(spec.hostDir) } },
 			});
 			return {
 				spec,
 				exec: async (argv, execOptions, context) => {
-					// pseudocode:
-					//   proc = vm.exec(argv, { cwd: join(GUEST_WORKSPACE, execOptions.cwd ?? "."), env, stdout: "pipe", stderr: "pipe" })
-					//   abort proc on context cancel or execOptions.timeoutMs
-					//   rewrite GUEST_WORKSPACE prefixes in stdout/stderr to workspace-relative paths, so the agent
-					//   never sees a path no other tool accepts
-					void vm;
-					void execOptions;
-					void context;
-					throw new Error(`not implemented: gondolin exec ${argv.join(" ")}`);
+					const signals = [context.abortSignal, execOptions.timeoutMs === undefined ? undefined : AbortSignal.timeout(execOptions.timeoutMs)].filter((signal): signal is AbortSignal => signal !== undefined);
+					const result = await vm.exec(guestArgv(argv), {
+						cwd: join(GUEST_WORKSPACE, execOptions.cwd ?? "."),
+						...(execOptions.env === undefined ? {} : { env: execOptions.env }),
+						...(signals.length === 0 ? {} : { signal: AbortSignal.any(signals) }),
+					});
+					return { exitCode: result.exitCode, stdout: hostRelative(result.stdout), stderr: hostRelative(result.stderr) };
 				},
 				close: () => vm.close(),
 			};
