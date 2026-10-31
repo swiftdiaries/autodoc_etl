@@ -1,6 +1,6 @@
 import { randomBytes } from "node:crypto";
 import { type PromptSection, section } from "@earendil-works/pi-durable";
-import { DEFAULT_SCOPE, Job, Pipelines, type StoredPipeline, TargetSchemas } from "./domain.ts";
+import { DEFAULT_SCOPE, Job, makeTask, Pipelines, type StoredPipeline, type Target, type Task, TargetSchemas } from "./domain.ts";
 import { pickExamples, type Similarity } from "./library.ts";
 import { Workspace } from "./ops/workspace.ts";
 
@@ -48,12 +48,53 @@ const totals = { soiPages: soi.map((p) => p.n), totalCost: t.totalCost, totalFai
 const { accepted, issues } = await tools.emit_result({ target: "holdings", result: { holdings, totals } });
 text(accepted ? "accepted" : JSON.stringify(issues));`;
 
+const FUND_POSITIONS_SCRIPT = `const doc = await tools.inspect_pdf({});
+const schedule = doc.pages.filter((p) => p.tables.some((t) => /commitment|vintage|net irr|nav/i.test(t.header.join(" "))));
+const tableRefs = schedule.flatMap((p) => p.tables.map((t) => t.ref));
+const printed = (r) => Object.fromEntries(Object.entries(r).filter(([key]) => !key.endsWith("_raw")));
+const rows = await tools.llm_map({ items: tableRefs, prompt: FUND_POSITIONS_PROMPT, schema: "fund_rows" });
+const positions = rows.filter(Array.isArray).flat().filter((r) => !/^(total|subtotal)/i.test(r.fund_name)).map(printed);
+const [t] = await tools.llm_map({ items: [tableRefs.at(-1)], prompt: "This is the last schedule table. Copy the grand total row's amount cells exactly as printed.", schema: "fund_totals" });
+const totals = { schedulePages: schedule.map((p) => p.n), ...printed(t) };
+const { accepted, issues } = await tools.emit_result({ target: "fund_positions", result: { positions, totals } });
+text(accepted ? "accepted" : JSON.stringify(issues));`;
+
 const RECIPE = `Sketch that passes on a text-layer fund statement; adapt it to what inspect_pdf and peek show:
 \`\`\`js
 const HOLDINGS_PROMPT = ${JSON.stringify(HOLDINGS_PROMPT)};
 ${RECIPE_SCRIPT}
 \`\`\`
 Adapt HOLDINGS_PROMPT to the printed columns (for example a shares/principal column, a % of net assets column, or a Chinese name column mapped to company_name_zh).`;
+
+export const FUND_POSITIONS_PROMPT =
+	"This is one table of an investor's schedule of fund investments (commitments, contributions, distributions, NAV, performance). Return one row per fund: fund_name as printed, asset_class and vintage (a four-digit year) when printed, commitment_date as an ISO date when printed, and every amount, net IRR and multiple cell copied exactly as printed into its *_raw field (\"-\", \"NM\" and \"13.3%\" stay as they are). Leave a field out when the table has no such column. Skip subtotal, total, and group heading rows. Cite the r<n> row index as row.";
+
+const FUND_POSITIONS_GUIDE = `Each position is one fund the investor holds. The schema's fields are fund_name, asset_class, vintage, commitment_date, commitment, contributed, distributions, nav, total_value, net_irr, moic and source. Take only the columns the schedule prints: a performance table may have just fund_name, vintage, commitment and net_irr.
+- llm_map with schema fund_rows returns each row with the *_raw cells parsed on the host into \`{ value, raw }\`: amounts in whole dollars with the page's unit ("-" is 0, "NM" and "N/A" are null), net_irr in percent points ("13.3%" is 13.3), moic as the multiple ("1.45x" is 1.45). Strip the *_raw fields before emitting. schema fund_totals does the same for the grand total row and returns commitment, contributed, distributions, nav and total_value.
+- totals.schedulePages lists every page of the schedule, continuations included. The totals come from the printed grand total row, never from summing your rows.
+- Validation sums nav (commitment when the schedule has no nav column) against the printed total. A column with more than 10% null cells is rejected, so re-read the page rather than emit nulls. Each row's total_value should equal nav plus distributions.
+Sketch that passes on a text-layer schedule; adapt it to what inspect_pdf and peek show:
+\`\`\`js
+const FUND_POSITIONS_PROMPT = ${JSON.stringify(FUND_POSITIONS_PROMPT)};
+${FUND_POSITIONS_SCRIPT}
+\`\`\``;
+
+/** What the agent is asked to do, in words. One text for the kickoff message and the system prompt, so they never disagree. */
+export function describeTask(task: Task): string {
+	const base = `Extract the \`${task.target}\` target from input.pdf`;
+	const mode = task.lookThrough
+		? "Look through the feeder's investment in its master fund and report the master fund's holdings as printed in its schedule."
+		: "Report the named fund's own schedule as printed, including a single line for an investment in a master fund.";
+	if (task.fund === undefined) return task.lookThrough ? `${base}. ${mode}` : `${base}.`;
+	return `${base}, only the fund named ${JSON.stringify(task.fund)} (the document may hold other funds). ${mode}`;
+}
+
+/** Target-specific guidance after the shared op algebra. */
+const TARGET_GUIDES = {
+	holdings: RECIPE,
+	fund_attrs: "",
+	fund_positions: FUND_POSITIONS_GUIDE,
+} satisfies Record<Target, string>;
 
 /** Each example sits in a fence keyed by a nonce minted per render, so no text inside a script can close it. */
 function renderExamples(examples: readonly StoredPipeline[]): string {
@@ -83,8 +124,9 @@ export function autodocSection(options: SectionOptions = {}): PromptSection {
 		const examples = pickExamples(library?.pipelines ?? [], { target: job.target, scope: job.scope ?? DEFAULT_SCOPE, profile }, options.examples ?? 2, options.similarity);
 		return [
 			OP_ALGEBRA,
+			`Task: ${describeTask(makeTask({ target: job.target, fund: job.fund, lookThrough: job.lookThrough }))}`,
 			`Target \`${job.target}\`. emit_result validates the result against this JSON Schema:\n${JSON.stringify(TargetSchemas[job.target])}`,
-			job.target === "holdings" ? RECIPE : "",
+			TARGET_GUIDES[job.target],
 			renderExamples(examples),
 		]
 			.filter((part) => part !== "")

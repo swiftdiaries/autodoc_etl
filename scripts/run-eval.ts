@@ -4,7 +4,7 @@
  *   node scripts/run-eval.ts --docs synth-01 [--docs cn-02] [options]
  *
  * Options (defaults in brackets):
- *   --docs <prefix>          corpus doc id prefix; repeatable; [every doc]
+ *   --docs <prefix>          ground-truth case id prefix (evals/synth/gt/<id>.json); repeatable; [every case]
  *   --agent-model <p/m>      [anthropic/claude-sonnet-5-5]
  *   --extract-model <p/m>    [anthropic/claude-haiku-5-5]
  *   --auth env|pi|wif        AUTODOC_ANTHROPIC_API_KEY (generic ANTHROPIC_* variables are ignored), pi's auth store, or
@@ -20,16 +20,17 @@
  *   --parallel <n>           documents in flight [1]
  *   --no-score               skip score.py
  */
-import { mkdir, readdir, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { spawnSync } from "node:child_process";
 import { parseArgs } from "node:util";
-import { basename, join, resolve } from "node:path";
+import { join, resolve } from "node:path";
 import { BACKGROUND_CONTEXT } from "@earendil-works/chord/context";
 import { builtinModels } from "@earendil-works/pi-ai/providers/all";
 import { openNodeSqliteStorage } from "@earendil-works/pi-durable/storage/sqlite/node";
 import { autodocEnvAuthContext } from "../src/auth/env.ts";
 import { piAuthStore } from "../src/auth/pi-auth.ts";
 import { wifAuthContext } from "../src/auth/wif.ts";
+import type { Target } from "../src/domain.ts";
 import { type Autodoc, type JobStats, openAutodoc } from "../src/harness.ts";
 import { pool } from "../src/ops/llm-ops.ts";
 import { gondolinProvider } from "../src/sandbox/gondolin.ts";
@@ -64,15 +65,32 @@ function modelRef(spec: string): { provider: string; modelId: string } {
 
 type RunRecord = JobStats & { latencyMs: number; error?: string };
 
-async function runOne(app: Autodoc, pdf: string, pred: string, scope: string): Promise<RunRecord> {
-	const id = basename(pdf, ".pdf");
+interface Case {
+	id: string;
+	pdf: string;
+	target: Target;
+	fund?: string;
+	lookThrough?: boolean;
+}
+
+/** A ground-truth file names its PDF and, when the task is not plain holdings, the target and fund to extract. */
+async function readCase(file: string): Promise<Case> {
+	const { meta } = JSON.parse(await readFile(join(GT, file), "utf8")) as {
+		meta: { pdf: string; task?: { target: Target; fund?: string; look_through?: boolean } };
+	};
+	const { target = "holdings", fund, look_through: lookThrough } = meta.task ?? {};
+	return { id: file.replace(/\.json$/, ""), pdf: join(CORPUS, meta.pdf), target, ...(fund === undefined ? {} : { fund }), ...(lookThrough === undefined ? {} : { lookThrough }) };
+}
+
+async function runOne(app: Autodoc, doc: Case, pred: string, scope: string): Promise<RunRecord> {
+	const { id } = doc;
 	const context = BACKGROUND_CONTEXT;
 	const started = Date.now();
-	const job = await app.submit({ pdfPath: pdf, target: "holdings", requestId: id, scope }, context);
+	const job = await app.submit({ pdfPath: doc.pdf, target: doc.target, fund: doc.fund, lookThrough: doc.lookThrough, requestId: id, scope }, context);
 	let error: string | undefined;
 	try {
 		const result = await job.wait(context);
-		await writeFile(join(pred, `${id}.holdings.json`), JSON.stringify(result, null, 1));
+		await writeFile(join(pred, `${id}.${doc.target}.json`), JSON.stringify(result, null, 1));
 	} catch (caught) {
 		error = caught instanceof Error ? caught.message : String(caught);
 	}
@@ -97,8 +115,9 @@ async function main(): Promise<void> {
 	}
 
 	const prefixes = values.docs;
-	const docs = (await readdir(CORPUS)).filter((name) => name.endsWith(".pdf") && (prefixes.length === 0 || prefixes.some((prefix) => name.startsWith(prefix)))).sort();
-	if (docs.length === 0) throw new Error(`no corpus docs match ${prefixes.join(", ")}`);
+	const files = (await readdir(GT)).filter((name) => name.endsWith(".json") && (prefixes.length === 0 || prefixes.some((prefix) => name.startsWith(prefix)))).sort();
+	if (files.length === 0) throw new Error(`no ground-truth cases match ${prefixes.join(", ")}`);
+	const docs = await Promise.all(files.map(readCase));
 
 	const work = resolve(values.work);
 	const pred = resolve(values.pred);
@@ -121,7 +140,7 @@ async function main(): Promise<void> {
 		BACKGROUND_CONTEXT,
 	);
 	try {
-		const records = await pool(docs, Number(values.parallel), (doc) => runOne(app, join(CORPUS, doc), pred, "synth"));
+		const records = await pool(docs, Number(values.parallel), (doc) => runOne(app, doc, pred, "synth"));
 		const failed = records.filter((record) => record.error !== undefined).length;
 		console.log(`${docs.length} docs, ${failed} failed, $${records.reduce((sum, record) => sum + record.usdCost, 0).toFixed(4)} total`);
 	} finally {

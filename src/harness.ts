@@ -8,13 +8,13 @@ import type { Models } from "@earendil-works/pi-ai/models";
 import { CodemodeSandbox } from "@earendil-works/pi-codemode";
 import { AssistantEntry, type ConversationId, createRegistry, defineExtension, Harness, type ModelRef, type Storage, UsageDoc } from "@earendil-works/pi-durable";
 import { createCodemodeExtension } from "@earendil-works/pi-durable/codemode";
-import { DEFAULT_SCOPE, Job, Requests, type Target } from "./domain.ts";
+import { DEFAULT_SCOPE, Job, makeTask, Requests, type Target, type Task } from "./domain.ts";
 import type { Similarity } from "./library.ts";
 import { createDocOps } from "./ops/doc-ops.ts";
 import { createLlmOps } from "./ops/llm-ops.ts";
 import { parseMoney } from "./ops/money.ts";
 import { checkOps } from "./ops/validate.ts";
-import { autodocSection } from "./prompt.ts";
+import { autodocSection, describeTask } from "./prompt.ts";
 import { SandboxRegistry, type SandboxProvider } from "./sandbox/provider.ts";
 
 export interface AutodocOptions {
@@ -38,6 +38,10 @@ export interface AutodocOptions {
 export interface JobRequest {
 	pdfPath: string;
 	target: Target;
+	/** Extract only this fund from a document that holds several. Part of the job's identity. */
+	fund?: string;
+	/** With `fund`: report the master fund's holdings behind a feeder instead of the feeder's own schedule. */
+	lookThrough?: boolean;
 	/** Resubmitting the same id returns the same job. */
 	requestId: string;
 	/** Pipeline library partition this job reads from and writes to. Default "default". */
@@ -66,13 +70,17 @@ export interface Autodoc {
 
 const REVISION_PROMPT = "No result was accepted yet. Read the issues emit_result returned, fix the script, and call emit_result again.";
 
-/** A job's key in the Requests index and, hashed, its workspace directory: the id is caller input, never a path. */
-const requestKey = (scope: string, requestId: string) => `${scope}\0${requestId}`;
-export const jobDirName = (scope: string, requestId: string) => createHash("sha256").update(requestKey(scope, requestId)).digest("hex").slice(0, 32);
+/**
+ * A job's key in the Requests index and, hashed, its workspace directory: the id is caller input, never a path. The
+ * fund parts are appended only when set, so a job without them keeps the key it always had.
+ */
+const requestKey = (scope: string, requestId: string, task: Pick<Task, "fund" | "lookThrough">) =>
+	`${scope}\0${requestId}${task.fund === undefined ? "" : `\0fund\0${task.fund}`}${task.lookThrough ? "\0lookThrough" : ""}`;
+export const jobDirName = (scope: string, requestId: string, task: Pick<Task, "fund" | "lookThrough"> = {}) => createHash("sha256").update(requestKey(scope, requestId, task)).digest("hex").slice(0, 32);
 
-function kickoff(target: Target): string {
+function kickoff(task: Task): string {
 	return [
-		`Extract the \`${target}\` target from input.pdf.`,
+		describeTask(task),
 		"Work only through the codemode tool: inspect the document, look at what you need with peek, write the extraction as one script, and finish with tools.emit_result.",
 		"When emit_result reports accepted, answer with one line. If it reports issues, revise the script and call it again.",
 	].join(" ");
@@ -104,8 +112,8 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 	const harness = await Harness.open(options.storage, { models: options.models, registry }, context);
 	harness.resume();
 
-	async function conversationFor(request: JobRequest, scope: string, hostDir: string, openContext: Context) {
-		const key = requestKey(scope, request.requestId);
+	async function conversationFor(request: JobRequest, task: Task, scope: string, hostDir: string, openContext: Context) {
+		const key = requestKey(scope, request.requestId, task);
 		const known = (await harness.snapshot(Requests, openContext))?.byRequestId[key];
 		const existing = known === undefined ? undefined : await harness.conversation(known as ConversationId, openContext);
 		if (existing !== undefined) {
@@ -122,7 +130,9 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 				init: async (tx, conversationId) => {
 					Object.assign(await tx.doc(Job, conversationId), {
 						pdfPath: request.pdfPath,
-						target: request.target,
+						target: task.target,
+						...(task.fund === undefined ? {} : { fund: task.fund }),
+						...(task.lookThrough ? { lookThrough: true } : {}),
 						scope,
 						sandbox: { provider: options.defaultSandbox, hostDir, allowedHosts: [] },
 					});
@@ -136,15 +146,16 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 	return {
 		async submit(request, submitContext) {
 			const scope = request.scope ?? DEFAULT_SCOPE;
+			const task = makeTask(request);
 			const workRoot = resolve(options.workRoot);
-			const hostDir = resolve(workRoot, jobDirName(scope, request.requestId));
+			const hostDir = resolve(workRoot, jobDirName(scope, request.requestId, task));
 			if (!hostDir.startsWith(workRoot + sep)) throw new Error(`workspace ${hostDir} escapes ${workRoot}`);
 			await mkdir(join(hostDir, "artifacts"), { recursive: true });
 			await copyFile(request.pdfPath, join(hostDir, "input.pdf"), constants.COPYFILE_EXCL).catch((error: NodeJS.ErrnoException) => {
 				if (error.code !== "EEXIST") throw error;
 			});
-			const conversation = await conversationFor(request, scope, hostDir, submitContext);
-			let submission = await conversation.submit({ type: "input", content: kickoff(request.target), requestId: request.requestId }, submitContext);
+			const conversation = await conversationFor(request, task, scope, hostDir, submitContext);
+			let submission = await conversation.submit({ type: "input", content: kickoff(task), requestId: request.requestId }, submitContext);
 
 			return {
 				conversationId: conversation.id,
