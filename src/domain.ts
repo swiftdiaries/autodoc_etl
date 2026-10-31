@@ -5,8 +5,11 @@ import type { SandboxSpec } from "./sandbox/provider.ts";
 
 export type Target = "holdings" | "fund_attrs";
 
-/** Per-conversation job record. Written in the creating commit, read by the env function on every tool call. */
-export const Job = defineDoc<{ pdfPath?: string; target?: Target; sandbox?: SandboxSpec; result?: JsonValue }>({
+/**
+ * Per-conversation job record. Written in the creating commit, read by every op to find its sandbox. `revisions`
+ * counts the answers given without a result; the host's wait loop reads it to decide whether to send the agent back.
+ */
+export const Job = defineDoc<{ pdfPath?: string; target?: Target; sandbox?: SandboxSpec; result?: JsonValue; revisions?: number }>({
 	kind: "autodoc.job",
 	version: 1,
 	scope: "conversation",
@@ -78,14 +81,69 @@ export const Totals = Type.Object({
 });
 
 export const HoldingsResult = Type.Object({ holdings: Type.Array(Holding), totals: Totals });
+export type HoldingsResult = Static<typeof HoldingsResult>;
 export const TargetSchemas = { holdings: HoldingsResult, fund_attrs: Type.Record(Type.String(), Type.Unknown()) };
 
+/**
+ * What the model returns for one table or page: printed cells as strings. The script turns `*_raw` into Money with
+ * `parseMoney(raw, unit)`, and the op fills `source` from the ref, so neither number nor provenance is left to the model.
+ */
+export const RawHoldingRow = Type.Object({
+	row: Type.Optional(Type.Number({ description: "Index of the table row (the r<n> prefix) the values were read from." })),
+	company_name: Type.String(),
+	company_name_zh: Type.Optional(Type.String()),
+	instrument_type: Type.String(),
+	sector: Type.Optional(Type.String()),
+	geography: Type.Optional(Type.String()),
+	pct_of_partners_capital: Type.Optional(Type.Number()),
+	total_cost_raw: Type.Optional(Type.String({ description: "Cost cell exactly as printed, e.g. \"(1,234)\" or \"—\"." })),
+	fair_value_raw: Type.Optional(Type.String()),
+	unrealized_gain_loss_raw: Type.Optional(Type.String()),
+	currency: Type.Optional(Type.String({ description: "ISO 4217 when the row names one, e.g. a [EUR] tag or a Ccy column." })),
+});
+export type RawHoldingRow = Static<typeof RawHoldingRow>;
+
+export const RawTotals = Type.Object({
+	total_cost_raw: Type.Optional(Type.String()),
+	total_fair_value_raw: Type.Optional(Type.String()),
+	total_partners_capital_raw: Type.Optional(Type.String()),
+});
+
+/** Named structured outputs LLM ops accept as `schema`; each is the forced tool's parameters. */
+export const OutputSchemas = {
+	holding_rows: Type.Object({ rows: Type.Array(RawHoldingRow) }),
+	totals: RawTotals,
+	yes_no: Type.Object({ answer: Type.Boolean(), reason: Type.Optional(Type.String()) }),
+	same_entity: Type.Object({ same: Type.Boolean() }),
+	any: Type.Object({ result: Type.Unknown() }),
+};
+export type OutputSchemaName = keyof typeof OutputSchemas;
+
 /** A script that passed validation, kept for few-shot retrieval on later documents. */
-export interface StoredPipeline {
+export type StoredPipeline = {
 	script: string;
 	target: Target;
 	profile: DocProfile;
-}
+};
+
+/** The pipeline library, shared by every job in the session. Newest last; capped so the doc stays small. */
+export const Pipelines = defineDoc<{ pipelines: StoredPipeline[] }>({
+	kind: "autodoc.pipelines",
+	version: 1,
+	scope: "session",
+	initial: () => ({ pipelines: [] }),
+	checkpointWhen: () => false,
+});
+export const MAX_STORED_PIPELINES = 50;
+
+/** requestId → conversation, so resubmitting a request returns its job instead of starting another. */
+export const Requests = defineDoc<{ byRequestId: { [requestId: string]: number } }>({
+	kind: "autodoc.requests",
+	version: 1,
+	scope: "session",
+	initial: () => ({ byRequestId: {} }),
+	checkpointWhen: () => false,
+});
 
 /**
  * How alike two documents' layouts are, 0..1. The top-k stored pipelines by this score are shown to the agent as

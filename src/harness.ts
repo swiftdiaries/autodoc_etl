@@ -1,11 +1,15 @@
+import { copyFile, mkdir } from "node:fs/promises";
+import { constants } from "node:fs";
+import { join, resolve } from "node:path";
+import type { JsonValue } from "@earendil-works/chord";
 import type { Context } from "@earendil-works/chord/context";
 import type { Models } from "@earendil-works/pi-ai/models";
 import { CodemodeSandbox } from "@earendil-works/pi-codemode";
-import { createRegistry, defineExtension, GenerationTask, Harness, hook, type Storage } from "@earendil-works/pi-durable";
+import { type ConversationId, createRegistry, defineExtension, Harness, type ModelRef, type Storage } from "@earendil-works/pi-durable";
 import { createCodemodeExtension } from "@earendil-works/pi-durable/codemode";
-import { Job, type Target } from "./domain.ts";
+import { Job, Requests, type Target } from "./domain.ts";
 import { createDocOps } from "./ops/doc-ops.ts";
-import { llmOps } from "./ops/llm-ops.ts";
+import { createLlmOps } from "./ops/llm-ops.ts";
 import { parseMoney } from "./ops/money.ts";
 import { checkOps } from "./ops/validate.ts";
 import { SandboxRegistry, type SandboxProvider } from "./sandbox/provider.ts";
@@ -15,11 +19,15 @@ export interface AutodocOptions {
 	models: Models;
 	sandboxes: readonly SandboxProvider[];
 	defaultSandbox: string;
-	agentModel: { provider: string; modelId: string };
+	agentModel: ModelRef;
+	/** Model the LLM ops use unless a call names one. Default: the agent model. */
+	extractModel?: ModelRef;
 	/** Where per-job workspaces are created. */
 	workRoot: string;
-	/** Answers the agent may give without a committed result before the job fails. */
+	/** Answers the agent may give without a committed result before the job fails. Default 3. */
 	maxRevisions?: number;
+	/** Model requests in flight per LLM op. Default 4. */
+	concurrency?: number;
 }
 
 export interface JobRequest {
@@ -29,56 +37,105 @@ export interface JobRequest {
 	requestId: string;
 }
 
+export interface JobHandle {
+	readonly conversationId: ConversationId;
+	/** The result `emit_result` accepted. Rejects when the agent gives up before one is committed. */
+	wait(context: Context): Promise<JsonValue>;
+}
+
 export interface Autodoc {
-	submit(request: JobRequest, context: Context): Promise<{ conversationId: string; wait(context: Context): Promise<unknown> }>;
+	submit(request: JobRequest, context: Context): Promise<JobHandle>;
 	close(context: Context): Promise<void>;
+}
+
+const REVISION_PROMPT = "No result was accepted yet. Read the issues emit_result returned, fix the script, and call emit_result again.";
+
+function kickoff(target: Target): string {
+	return [
+		`Extract the \`${target}\` target from input.pdf.`,
+		"Work only through the codemode tool: inspect the document, look at what you need with peek, write the extraction as one script, and finish with tools.emit_result.",
+		"When emit_result reports accepted, answer with one line. If it reports issues, revise the script and call it again.",
+	].join(" ");
 }
 
 export async function openAutodoc(options: AutodocOptions, context: Context): Promise<Autodoc> {
 	const sandboxes = new SandboxRegistry();
 	for (const provider of options.sandboxes) sandboxes.register(provider);
+	const maxRevisions = options.maxRevisions ?? 3;
+	const extractModel = options.extractModel ?? options.agentModel;
 
 	const registry = createRegistry();
 	registry.install(
 		createCodemodeExtension({
-			sandbox: new CodemodeSandbox({
-				memoryLimitBytes: 256 * 1024 * 1024,
-				globals: [{ name: "parseMoney", execute: (raw) => parseMoney(...(raw as [string, number?])) ?? null, spread: true }],
-			}),
+			sandbox: new CodemodeSandbox({ memoryLimitBytes: 256 * 1024 * 1024 }),
+			models: false,
+			globals: [{ name: "parseMoney", spread: true, execute: async (args) => parseMoney(...(args as [string, number?])) ?? null }],
 		}),
 	);
 	registry.install(
 		defineExtension({
 			name: "autodoc",
 			// Ops reach their sandbox through `sandboxes` and the Job doc, not the Harness `env`; there is no shell tool.
-			tools: [...createDocOps({ sandboxes }), ...llmOps, ...checkOps],
-			hooks: [
-				hook(GenerationTask, {
-					// The only stop rule: a run that answers without a committed result is sent back, up to maxRevisions.
-					onYield: async (_answer, api, hookContext) => {
-						const job = await api.snapshot(Job, api.conversationId, hookContext);
-						if (job?.result !== undefined) return undefined;
-						// pseudocode: n = memo("revisions") + 1; if n > maxRevisions -> undefined (submission ends unanswered)
-						return { continue: "No result was accepted. Fix the issues and call emit_result." };
-					},
-				}),
-			],
-			// sections: [section("autodoc", () => OP_ALGEBRA_PROMPT + target schemas + top-k stored pipelines by layoutSimilarity)],
+			tools: [...createDocOps({ sandboxes }), ...createLlmOps({ sandboxes, extractModel, concurrency: options.concurrency }), ...checkOps],
 		}),
 	);
 
 	const harness = await Harness.open(options.storage, { models: options.models, registry }, context);
 	harness.resume();
 
+	async function conversationFor(request: JobRequest, hostDir: string, openContext: Context) {
+		const known = (await harness.snapshot(Requests, openContext))?.byRequestId[request.requestId];
+		const existing = known === undefined ? undefined : await harness.conversation(known as ConversationId, openContext);
+		if (existing !== undefined) return existing;
+		return harness.createConversation(
+			{
+				ownership: { kind: "ownerless" },
+				agent: { model: options.agentModel },
+				init: async (tx, conversationId) => {
+					Object.assign(await tx.doc(Job, conversationId), {
+						pdfPath: request.pdfPath,
+						target: request.target,
+						sandbox: { provider: options.defaultSandbox, hostDir, allowedHosts: [] },
+					});
+					(await tx.doc(Requests)).byRequestId[request.requestId] = conversationId;
+				},
+			},
+			openContext,
+		);
+	}
+
 	return {
-		async submit(_request, _context) {
-			// pseudocode:
-			//   hostDir = join(workRoot, requestId); copy pdfPath -> hostDir/input.pdf (idempotent)
-			//   conversation = find by requestId, else harness.createConversation({ agent: { model, modelTools: ["codemode"] },
-			//     init: tx => Object.assign(tx.doc(Job, id), { pdfPath, target, sandbox: { provider, hostDir, allowedHosts: [] } }) })
-			//   submission = conversation.submit({ type: "input", content: kickoff(target), requestId })
-			//   wait = submission.wait() then snapshot(Job).result; release the sandbox
-			throw new Error("not implemented");
+		async submit(request, submitContext) {
+			const hostDir = resolve(options.workRoot, request.requestId);
+			await mkdir(join(hostDir, "artifacts"), { recursive: true });
+			await copyFile(request.pdfPath, join(hostDir, "input.pdf"), constants.COPYFILE_EXCL).catch((error: NodeJS.ErrnoException) => {
+				if (error.code !== "EEXIST") throw error;
+			});
+			const conversation = await conversationFor(request, hostDir, submitContext);
+			let submission = await conversation.submit({ type: "input", content: kickoff(request.target), requestId: request.requestId }, submitContext);
+
+			return {
+				conversationId: conversation.id,
+				// The revision loop lives here, not in an onYield hook: a continuation runs in a successor generation task,
+				// so a hook memo cannot count answers, and hooks cannot write the Job doc. Each revision is its own
+				// idempotent submission, so a reopened Harness resumes the count from the doc.
+				async wait(waitContext) {
+					for (;;) {
+						await submission.wait(waitContext);
+						const job = await harness.snapshot(Job, conversation.id, waitContext);
+						const revisions = job?.revisions ?? 0;
+						if (job?.result !== undefined || revisions >= maxRevisions) {
+							await sandboxes.release(hostDir, waitContext);
+							if (job?.result === undefined) throw new Error(`job ${request.requestId}: no accepted result after ${revisions} revisions`);
+							return job.result;
+						}
+						submission = await conversation.submit({ type: "input", content: REVISION_PROMPT, requestId: `${request.requestId}/rev${revisions + 1}` }, waitContext);
+						await conversation.commit(async (tx) => {
+							(await tx.doc(Job, conversation.id)).revisions = revisions + 1;
+						}, waitContext);
+					}
+				},
+			};
 		},
 		async close(closeContext) {
 			await harness.close(closeContext);

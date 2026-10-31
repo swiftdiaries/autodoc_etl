@@ -97,7 +97,7 @@ export class Workspace {
 		return `artifacts/${name}`;
 	}
 
-	async appendTrace(record: JsonValue): Promise<void> {
+	async appendTrace(record: object): Promise<void> {
 		await mkdir(this.artifact(""), { recursive: true });
 		await appendFile(this.artifact("trace.jsonl"), `${JSON.stringify(record)}\n`);
 	}

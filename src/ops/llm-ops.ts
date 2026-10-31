@@ -1,16 +1,29 @@
-import { Type } from "@earendil-works/pi-ai";
+import { createHash } from "node:crypto";
 import type { JsonValue } from "@earendil-works/chord";
 import type { Context } from "@earendil-works/chord/context";
-import type { Usage } from "@earendil-works/pi-ai";
-import { defineDoc, defineTool, type ToolExecutionApi } from "@earendil-works/pi-durable";
+import { hasApi, type ImageContent, type TextContent, Type, type Usage } from "@earendil-works/pi-ai";
+import { defineDoc, defineTool, type ModelRef, type ToolExecutionApi, type ToolRegistration } from "@earendil-works/pi-durable";
+import { Check, Errors } from "typebox/value";
+import { OutputSchemas, type OutputSchemaName, type RawHoldingRow } from "../domain.ts";
+import type { SandboxRegistry } from "../sandbox/provider.ts";
+import { jobSandbox } from "./doc-ops.ts";
+import { parseRef, Workspace } from "./workspace.ts";
 
 /** A ref (resolved to content on the host) or a small JSON value built by the script. */
 const Items = Type.Array(Type.Unknown());
+const SchemaName = Type.Union(Object.keys(OutputSchemas).map((name) => Type.Literal(name)));
 const Common = {
 	items: Items,
 	prompt: Type.String({ description: "Instructions. The item's content is appended; image refs are sent as images." }),
 	model: Type.Optional(Type.String({ description: "Model id; defaults to the job's extraction model." })),
 };
+
+export interface LlmOpDeps {
+	sandboxes: SandboxRegistry;
+	extractModel: ModelRef;
+	/** Model requests in flight per op. */
+	concurrency?: number;
+}
 
 /**
  * Model results that outlive the script that asked for them. Codemode's own nested-call results are deleted when the
@@ -27,81 +40,318 @@ export const LlmCache = defineDoc<{ entries: { [key: string]: { output: JsonValu
 	checkpointWhen: () => false,
 });
 
+const SYSTEM_PROMPT = [
+	"You extract data from one piece of a financial statement. Answer only by calling the `emit` tool.",
+	"Copy printed amounts exactly as strings: keep parentheses, dashes, commas, decimals and currency symbols; never scale units.",
+	"Rows are prefixed `r<n>`; cite that n as `row` when the schema asks for it.",
+].join("\n");
+const EMIT = "emit";
+
+export interface ModelCall {
+	op: string;
+	prompt: string;
+	item: unknown;
+	schema?: OutputSchemaName;
+	model?: string;
+}
+
+export type ModelResult = { output: JsonValue; usage?: Usage; cached: boolean };
+
+function hash(value: unknown): string {
+	return createHash("sha256").update(JSON.stringify(value)).digest("hex").slice(0, 32);
+}
+
+async function itemContent(workspace: Workspace, item: unknown): Promise<TextContent | ImageContent> {
+	const ref = parseRef(item);
+	if (ref === undefined) return { type: "text", text: typeof item === "string" ? item : JSON.stringify(item) };
+	const content = await workspace.content(ref);
+	return typeof content === "string" ? { type: "text", text: `[${item as string}]\n${content}` } : content;
+}
+
+/** Provenance is the op's to fill: the ref says which page and table, the model only says which row. */
+function finish(schema: OutputSchemaName, output: JsonValue, item: unknown): JsonValue {
+	if (schema === "any") return (output as { result: JsonValue }).result ?? null;
+	if (schema !== "holding_rows") return output;
+	const ref = parseRef(item);
+	const page = ref?.page ?? 0;
+	return (output as { rows: RawHoldingRow[] }).rows.map(({ row, ...rest }) => ({
+		...rest,
+		source: { page, ...(ref?.kind === "table" ? { table: item as string } : {}), ...(row === undefined ? {} : { row }) },
+	}));
+}
+
 /**
  * One model request for one item, behind the cache. A plain function, not a tool: scripts compose the batch ops, and
  * the cache doc, not a nested task, is what makes a repeat free. At-least-once: a crash after the response and
  * before its commit pays twice.
- *
- * pseudocode:
- *   key = hash(model, prompt, schema, item); hit = LlmCache.entries[key] -> return it
- *   content = isRef(item) ? resolve(item) : JSON.stringify(item)
- *   response = api.models request with one forced tool whose parameters are the named schema
- *   commit LlmCache.entries[key] = { output, op }; append { op, key, item, usage } to artifacts/trace.jsonl
  */
-export async function callModel(
-	_api: ToolExecutionApi,
-	_call: { op: string; prompt: string; item: unknown; schema?: string; model?: string },
-	_context: Context,
-): Promise<{ output: unknown; usage?: Usage }> {
-	throw new Error("not implemented");
+export async function callModel(api: ToolExecutionApi, workspace: Workspace, deps: LlmOpDeps, call: ModelCall, context: Context): Promise<ModelResult> {
+	const schemaName = call.schema ?? "any";
+	const schema = OutputSchemas[schemaName];
+	const modelRef = { provider: deps.extractModel.provider, modelId: call.model ?? deps.extractModel.modelId };
+	const model = api.models.getModel(modelRef.provider, modelRef.modelId);
+	if (model === undefined) throw new Error(`unknown model ${modelRef.provider}/${modelRef.modelId}`);
+	const key = hash([modelRef, call.prompt, schemaName, call.item]);
+
+	const cache = await api.snapshot(LlmCache, api.conversationId, context);
+	const hit = cache?.entries[key];
+	if (hit !== undefined) {
+		await workspace.appendTrace({ op: call.op, key, item: call.item as JsonValue, cached: true });
+		return { output: hit.output, cached: true };
+	}
+
+	const request = {
+		systemPrompt: SYSTEM_PROMPT,
+		messages: [{ role: "user" as const, content: [{ type: "text" as const, text: call.prompt }, await itemContent(workspace, call.item)], timestamp: api.now() }],
+		tools: [{ name: EMIT, description: "Return the structured answer.", parameters: schema }],
+	};
+	const signal = context.abortSignal;
+	const response = hasApi(model, "anthropic-messages")
+		? await api.models.complete(model, request, { toolChoice: { type: "tool", name: EMIT }, ...(signal === undefined ? {} : { signal }) })
+		: await api.models.complete(model, request, signal === undefined ? {} : { signal });
+	if (response.stopReason === "error" || response.stopReason === "aborted") throw new Error(response.errorMessage ?? `model ${response.stopReason}`);
+
+	const toolCall = response.content.find((block) => block.type === "toolCall");
+	let raw: unknown = toolCall?.arguments;
+	if (toolCall === undefined) {
+		const text = response.content.filter((block) => block.type === "text").map((block) => block.text).join("");
+		try {
+			raw = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
+		} catch {
+			throw new Error(`model answered without calling ${EMIT}: ${text.slice(0, 200)}`);
+		}
+	}
+	if (!Check(schema, raw)) {
+		const problems = [...Errors(schema, raw)].slice(0, 3).map((error) => `${error.instancePath || "/"}: ${error.message}`);
+		throw new Error(`model output does not match schema ${schemaName}: ${problems.join("; ")}`);
+	}
+	const output = finish(schemaName, raw as JsonValue, call.item);
+
+	await api.commit(async (tx) => {
+		const doc = await tx.doc(LlmCache, api.conversationId);
+		doc.entries[key] = { output, op: call.op };
+	}, context);
+	await workspace.appendTrace({ op: call.op, key, item: call.item as JsonValue, model: `${modelRef.provider}/${modelRef.modelId}`, usage: response.usage, cached: false });
+	return { output, usage: response.usage, cached: false };
 }
 
-// pseudocode shared by the batch ops:
-//   results = await pool(items, concurrency, (item) => callModel(api, { op, prompt, item, schema, model }, context))
-//   return the summed usage tagged by op name in `details`, so cost is attributable per op
-//   failed items come back as { error, item } in place, so one bad page never sinks the batch
+export const ZERO_USAGE: Usage = { input: 0, output: 0, cacheRead: 0, cacheWrite: 0, totalTokens: 0, cost: { input: 0, output: 0, cacheRead: 0, cacheWrite: 0, total: 0 } };
 
-export const llmMap = defineTool({
-	name: "llm_map",
-	description:
-		"Apply a prompt to each item; one result per item, in order. `glean` rounds re-show the item with the first answer and ask for corrections and missed rows.",
-	parameters: Type.Object({ ...Common, schema: Type.Optional(Type.String()), glean: Type.Optional(Type.Number({ maximum: 2 })) }),
-	structuredOutputSchema: Items,
-	replay: "safe",
-	callers: ["tools"],
-	execute: async () => {
-		throw new Error("not implemented");
-	},
-});
+export function addUsage(total: Usage, usage: Usage | undefined): Usage {
+	if (usage === undefined) return total;
+	return {
+		input: total.input + usage.input,
+		output: total.output + usage.output,
+		cacheRead: total.cacheRead + usage.cacheRead,
+		cacheWrite: total.cacheWrite + usage.cacheWrite,
+		totalTokens: total.totalTokens + usage.totalTokens,
+		cost: {
+			input: total.cost.input + usage.cost.input,
+			output: total.cost.output + usage.cost.output,
+			cacheRead: total.cost.cacheRead + usage.cost.cacheRead,
+			cacheWrite: total.cost.cacheWrite + usage.cost.cacheWrite,
+			total: total.cost.total + usage.cost.total,
+		},
+	};
+}
 
-export const llmFilter = defineTool({
-	name: "llm_filter",
-	description: "Keep the items for which the prompt's yes/no question is yes.",
-	parameters: Type.Object(Common),
-	structuredOutputSchema: Items,
-	replay: "safe",
-	callers: ["tools"],
-	execute: async () => {
-		throw new Error("not implemented");
-	},
-});
+/** Run `fn` over `items` with at most `limit` in flight; results keep item order. */
+export async function pool<T, R>(items: readonly T[], limit: number, fn: (item: T, index: number) => Promise<R>): Promise<R[]> {
+	const results: R[] = new Array(items.length);
+	let next = 0;
+	const worker = async () => {
+		while (next < items.length) {
+			const index = next++;
+			results[index] = await fn(items[index]!, index);
+		}
+	};
+	await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+	return results;
+}
 
-export const llmReduce = defineTool({
-	name: "llm_reduce",
-	description: "Fold items into one value in chunks, carrying the running value forward.",
-	parameters: Type.Object({ ...Common, schema: Type.Optional(Type.String()), chunkSize: Type.Optional(Type.Number()) }),
-	structuredOutputSchema: Type.Unknown(),
-	replay: "safe",
-	callers: ["tools"],
-	execute: async () => {
-		throw new Error("not implemented");
-	},
-});
+type Settled = { value: JsonValue } | { error: string };
 
-/**
- * Merge records that name the same thing: a holding split across a page break, or "Company A" vs "Company A, Inc.".
- * pseudocode: block candidates by a cheap key the script passes (`blockBy` field), callModel per candidate pair, union-find.
- */
-export const llmResolve = defineTool({
-	name: "llm_resolve",
-	description: "Group records that refer to the same entity and merge each group. Returns the merged records.",
-	parameters: Type.Object({ ...Common, blockBy: Type.String() }),
-	structuredOutputSchema: Items,
-	replay: "safe",
-	callers: ["tools"],
-	execute: async () => {
-		throw new Error("not implemented");
-	},
-});
+/** Per-item failures stay in place as `{ error, item }`, so one bad page never sinks the batch. */
+function placeFailures(items: readonly unknown[], settled: readonly Settled[]): JsonValue[] {
+	return settled.map((result, index) => ("error" in result ? { error: result.error, item: items[index] as JsonValue } : result.value));
+}
 
-export const llmOps = [llmMap, llmFilter, llmReduce, llmResolve];
+/** The batch ops share this: run calls through the pool, sum usage, tag it with the op in `details`. */
+class Batch {
+	usage = ZERO_USAGE;
+	cached = 0;
+	failed = 0;
+
+	constructor(
+		readonly api: ToolExecutionApi,
+		readonly workspace: Workspace,
+		readonly deps: LlmOpDeps,
+		readonly op: string,
+		readonly context: Context,
+	) {}
+
+	async one(call: Omit<ModelCall, "op">): Promise<Settled> {
+		try {
+			const result = await callModel(this.api, this.workspace, this.deps, { op: this.op, ...call }, this.context);
+			this.usage = addUsage(this.usage, result.usage);
+			if (result.cached) this.cached++;
+			return { value: result.output };
+		} catch (error) {
+			if (this.context.abortSignal?.aborted) throw error;
+			this.failed++;
+			return { error: error instanceof Error ? error.message : String(error) };
+		}
+	}
+
+	map<T>(items: readonly T[], fn: (item: T, index: number) => Promise<Settled>): Promise<Settled[]> {
+		return pool(items, this.deps.concurrency ?? 4, fn);
+	}
+
+	result(structuredOutput: JsonValue, items: number) {
+		const summary = `${this.op}: ${items} items, ${this.cached} cached, ${this.failed} failed, $${this.usage.cost.total.toFixed(4)}`;
+		return {
+			output: [{ type: "text" as const, text: summary }],
+			structuredOutput,
+			usage: this.usage,
+			details: { op: this.op, items, cached: this.cached, failed: this.failed, usage: this.usage as unknown as JsonValue },
+		};
+	}
+}
+
+function gleanPrompt(prompt: string, previous: JsonValue): string {
+	return `${prompt}\n\nYour previous answer for this item was:\n${JSON.stringify(previous)}\n\nCheck it against the item: fix wrong values, add any rows you missed, and remove rows that are not there. Return the complete corrected answer.`;
+}
+
+/** Group key for resolve blocking: case, punctuation and spacing folded. */
+function blockKey(record: unknown, field: string): string {
+	const value = record !== null && typeof record === "object" ? (record as Record<string, unknown>)[field] : undefined;
+	return String(value ?? "")
+		.toLowerCase()
+		.replace(/[^\p{L}\p{N}]+/gu, " ")
+		.trim();
+}
+
+/** Deterministic merge: the longest string per field, every other field from the first record. */
+function mergeRecords(records: readonly Record<string, JsonValue>[]): Record<string, JsonValue> {
+	const merged = { ...records[0]! };
+	for (const record of records.slice(1)) {
+		for (const [field, value] of Object.entries(record)) {
+			const current = merged[field];
+			if (current === undefined || current === null) merged[field] = value;
+			else if (typeof current === "string" && typeof value === "string" && value.length > current.length) merged[field] = value;
+		}
+	}
+	return merged;
+}
+
+export function createLlmOps(deps: LlmOpDeps): ToolRegistration[] {
+	const open = async (api: ToolExecutionApi, op: string, context: Context) => {
+		const { workspace } = await jobSandbox(api, deps.sandboxes, context);
+		return new Batch(api, workspace, deps, op, context);
+	};
+
+	const llmMap = defineTool({
+		name: "llm_map",
+		description:
+			"Apply a prompt to each item; one result per item, in order. `glean` rounds re-show the item with the first answer and ask for corrections and missed rows. With schema holding_rows each result is the row list with `source` filled from the ref.",
+		parameters: Type.Object({ ...Common, schema: Type.Optional(SchemaName), glean: Type.Optional(Type.Number({ maximum: 2 })) }),
+		structuredOutputSchema: Items,
+		replay: "safe",
+		callers: ["tools"],
+		execute: async (args, api, context) => {
+			const batch = await open(api, "llm_map", context);
+			const schema = args.schema as OutputSchemaName | undefined;
+			const settled = await batch.map(args.items, async (item) => {
+				let result = await batch.one({ prompt: args.prompt, item, schema, model: args.model });
+				for (let round = 0; round < (args.glean ?? 0) && "value" in result; round++) {
+					result = await batch.one({ prompt: gleanPrompt(args.prompt, result.value), item, schema, model: args.model });
+				}
+				return result;
+			});
+			return batch.result(placeFailures(args.items, settled), args.items.length);
+		},
+	});
+
+	const llmFilter = defineTool({
+		name: "llm_filter",
+		description: "Keep the items for which the prompt's yes/no question is yes.",
+		parameters: Type.Object(Common),
+		structuredOutputSchema: Items,
+		replay: "safe",
+		callers: ["tools"],
+		execute: async (args, api, context) => {
+			const batch = await open(api, "llm_filter", context);
+			const settled = await batch.map(args.items, (item) => batch.one({ prompt: `${args.prompt}\nAnswer yes or no.`, item, schema: "yes_no", model: args.model }));
+			const kept = args.items.filter((_item, index) => {
+				const result = settled[index]!;
+				return "value" in result && (result.value as { answer: boolean }).answer;
+			});
+			return batch.result(kept as JsonValue[], args.items.length);
+		},
+	});
+
+	const llmReduce = defineTool({
+		name: "llm_reduce",
+		description: "Fold items into one value in chunks, carrying the running value forward.",
+		parameters: Type.Object({ ...Common, schema: Type.Optional(SchemaName), chunkSize: Type.Optional(Type.Number()) }),
+		structuredOutputSchema: Type.Unknown(),
+		replay: "safe",
+		callers: ["tools"],
+		execute: async (args, api, context) => {
+			const batch = await open(api, "llm_reduce", context);
+			const size = Math.max(1, args.chunkSize ?? 20);
+			let running: JsonValue = null;
+			for (let start = 0; start < args.items.length; start += size) {
+				const chunk = args.items.slice(start, start + size);
+				const contents = await Promise.all(chunk.map((item) => itemContent(batch.workspace, item)));
+				const text = contents.map((content, index) => (content.type === "text" ? content.text : `[image ${chunk[index] as string} omitted]`)).join("\n---\n");
+				const prompt = `${args.prompt}\n\nRunning value so far:\n${JSON.stringify(running)}\n\nNext items:\n${text}`;
+				const result = await batch.one({ prompt, item: { chunk: start / size }, schema: args.schema as OutputSchemaName | undefined, model: args.model });
+				if ("error" in result) throw new Error(`llm_reduce chunk ${start / size}: ${result.error}`);
+				running = result.value;
+			}
+			return batch.result(running, args.items.length);
+		},
+	});
+
+	/**
+	 * Merge records that name the same thing: a holding split across a page break, or "Company A" vs "Company A, Inc.".
+	 * Candidates share a `blockBy` key; adjacent candidates in a block are compared by the model and grouped by
+	 * union-find. Money fields keep the first record's values, so a wrong "same" never doubles a number.
+	 */
+	const llmResolve = defineTool({
+		name: "llm_resolve",
+		description: "Group records that refer to the same entity and merge each group. Returns the merged records, in first-seen order.",
+		parameters: Type.Object({ ...Common, blockBy: Type.String() }),
+		structuredOutputSchema: Items,
+		replay: "safe",
+		callers: ["tools"],
+		execute: async (args, api, context) => {
+			const batch = await open(api, "llm_resolve", context);
+			const records = args.items as Record<string, JsonValue>[];
+			const parent = records.map((_record, index) => index);
+			const find = (i: number): number => (parent[i] === i ? i : (parent[i] = find(parent[i]!)));
+			const blocks = new Map<string, number[]>();
+			records.forEach((record, index) => {
+				const key = blockKey(record, args.blockBy);
+				blocks.set(key, [...(blocks.get(key) ?? []), index]);
+			});
+			const pairs = [...blocks.values()].flatMap((members) => members.slice(1).map((b, i) => [members[i]!, b] as const));
+			const verdicts = await batch.map(pairs, ([a, b]) =>
+				batch.one({ prompt: args.prompt, item: { a: records[a], b: records[b] }, schema: "same_entity", model: args.model }),
+			);
+			pairs.forEach(([a, b], index) => {
+				const verdict = verdicts[index]!;
+				if ("value" in verdict && (verdict.value as { same: boolean }).same) parent[find(b)] = find(a);
+			});
+			const groups = new Map<number, Record<string, JsonValue>[]>();
+			records.forEach((record, index) => {
+				const root = find(index);
+				groups.set(root, [...(groups.get(root) ?? []), record]);
+			});
+			return batch.result([...groups.values()].map(mergeRecords), records.length);
+		},
+	});
+
+	return [llmMap, llmFilter, llmReduce, llmResolve];
+}
