@@ -1,0 +1,3133 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Polgarth Senior Equity V",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 93725000,
+     "raw": "$93,725,000"
+    },
+    "fair_value": {
+     "value": 118389000,
+     "raw": "$118,389,000"
+    },
+    "realized_gain_loss": {
+     "value": 4728000,
+     "raw": "$4,728,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Pennick Opportunities Fund VII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2011000,
+     "raw": "2,011,000"
+    },
+    "fair_value": {
+     "value": 2703000,
+     "raw": "2,703,000"
+    },
+    "realized_gain_loss": {
+     "value": 102000,
+     "raw": "102,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Northwick Buyout Fund II, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 32789000,
+     "raw": "32,789,000"
+    },
+    "fair_value": {
+     "value": 42016000,
+     "raw": "42,016,000"
+    },
+    "realized_gain_loss": {
+     "value": 15286000,
+     "raw": "15,286,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Yardley Mill Co-Investment Fund V, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 18560000,
+     "raw": "18,560,000"
+    },
+    "fair_value": {
+     "value": 26901000,
+     "raw": "26,901,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Tidewell Senior Equity XII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 21082000,
+     "raw": "21,082,000"
+    },
+    "fair_value": {
+     "value": 23749000,
+     "raw": "23,749,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Netherby Capital Partners, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 8199000,
+     "raw": "8,199,000"
+    },
+    "fair_value": {
+     "value": 10332000,
+     "raw": "10,332,000"
+    },
+    "realized_gain_loss": {
+     "value": 2638000,
+     "raw": "2,638,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Edgecott Co-Investment Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 30601000,
+     "raw": "30,601,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Brackwater Buyout Fund",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 25591000,
+     "raw": "25,591,000"
+    },
+    "fair_value": {
+     "value": 33267000,
+     "raw": "33,267,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Tidewell Senior Equity VIII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6451000,
+     "raw": "6,451,000"
+    },
+    "fair_value": {
+     "value": 6175000,
+     "raw": "6,175,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Calloway Mid-Market Fund XI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 7012000,
+     "raw": "7,012,000"
+    },
+    "fair_value": {
+     "value": 11374000,
+     "raw": "11,374,000"
+    },
+    "realized_gain_loss": {
+     "value": 1194000,
+     "raw": "1,194,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Inchcape Opportunities Fund I",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 16732000,
+     "raw": "16,732,000"
+    },
+    "fair_value": {
+     "value": 16095000,
+     "raw": "16,095,000"
+    },
+    "realized_gain_loss": {
+     "value": 5239000,
+     "raw": "5,239,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Elmridge Opportunities Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6423000,
+     "raw": "6,423,000"
+    },
+    "fair_value": {
+     "value": 6620000,
+     "raw": "6,620,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Isleworth Senior Equity",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 17478000,
+     "raw": "17,478,000"
+    },
+    "fair_value": {
+     "value": 19669000,
+     "raw": "19,669,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 217000,
+     "raw": "217,000"
+    },
+    "fair_value": {
+     "value": 236000,
+     "raw": "236,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Kemberton Equity Partners XV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6623000,
+     "raw": "6,623,000"
+    },
+    "fair_value": {
+     "value": 9396000,
+     "raw": "9,396,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Edgecott Senior Equity VIII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 3716000,
+     "raw": "3,716,000"
+    },
+    "fair_value": {
+     "value": 4405000,
+     "raw": "4,405,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Hollisbrook Opportunities Fund IV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 9420000,
+     "raw": "9,420,000"
+    },
+    "fair_value": {
+     "value": 10344000,
+     "raw": "10,344,000"
+    },
+    "realized_gain_loss": {
+     "value": 1317000,
+     "raw": "1,317,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Gorsefield Capital Partners IX, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 7449000,
+     "raw": "7,449,000"
+    },
+    "fair_value": {
+     "value": 13104000,
+     "raw": "13,104,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Marchbank Buyout Fund II",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 12026000,
+     "raw": "12,026,000"
+    },
+    "fair_value": {
+     "value": 15604000,
+     "raw": "15,604,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Saltcote Senior Equity VII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 41242000,
+     "raw": "41,242,000"
+    },
+    "fair_value": {
+     "value": 54307000,
+     "raw": "54,307,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Harwood Lane Senior Equity XV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 65811000,
+     "raw": "65,811,000"
+    },
+    "fair_value": {
+     "value": 75099000,
+     "raw": "75,099,000"
+    },
+    "realized_gain_loss": {
+     "value": 5368000,
+     "raw": "5,368,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Lowther Capital Partners III",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6166000,
+     "raw": "6,166,000"
+    },
+    "fair_value": {
+     "value": 10368000,
+     "raw": "10,368,000"
+    },
+    "realized_gain_loss": {
+     "value": 449000,
+     "raw": "449,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Grisedale Ventures XVI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 77420000,
+     "raw": "77,420,000"
+    },
+    "fair_value": {
+     "value": 93168000,
+     "raw": "93,168,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Wraxall Opportunities Fund III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 8800000,
+     "raw": "8,800,000"
+    },
+    "fair_value": {
+     "value": 7917000,
+     "raw": "7,917,000"
+    },
+    "realized_gain_loss": {
+     "value": 421000,
+     "raw": "421,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Brockhurst Co-Investment Fund IX, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 4777000,
+     "raw": "4,777,000"
+    },
+    "fair_value": {
+     "value": 8308000,
+     "raw": "8,308,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Juniper Vale Mezzanine Partners I, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 36771000,
+     "raw": "36,771,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Barrowdale Credit Opportunities Fund X",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 21464000,
+     "raw": "21,464,000"
+    },
+    "fair_value": {
+     "value": 37121000,
+     "raw": "37,121,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Juniper Vale Credit Opportunities Fund V",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2405000,
+     "raw": "2,405,000"
+    },
+    "fair_value": {
+     "value": 4122000,
+     "raw": "4,122,000"
+    },
+    "realized_gain_loss": {
+     "value": 255000,
+     "raw": "255,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Kemberton Mezzanine Partners VII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2406000,
+     "raw": "2,406,000"
+    },
+    "fair_value": {
+     "value": 4336000,
+     "raw": "4,336,000"
+    },
+    "realized_gain_loss": {
+     "value": 717000,
+     "raw": "717,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Wraxall Credit Opportunities Fund XIV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 18728000,
+     "raw": "18,728,000"
+    },
+    "fair_value": {
+     "value": 33576000,
+     "raw": "33,576,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Wraxall Credit Opportunities Fund VII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 8950000,
+     "raw": "8,950,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Grisedale Senior Debt Fund",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 8945000,
+     "raw": "8,945,000"
+    },
+    "fair_value": {
+     "value": 9304000,
+     "raw": "9,304,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Yardley Mill Senior Debt Fund XII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 17013000,
+     "raw": "17,013,000"
+    },
+    "fair_value": {
+     "value": 30322000,
+     "raw": "30,322,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Maidstone Mezzanine Partners XVI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 32087000,
+     "raw": "32,087,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dewsbury Hall Senior Debt Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 14933000,
+     "raw": "14,933,000"
+    },
+    "fair_value": {
+     "value": 21641000,
+     "raw": "21,641,000"
+    },
+    "realized_gain_loss": {
+     "value": 5905000,
+     "raw": "5,905,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Farrowgate Senior Debt Fund II, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 3930000,
+     "raw": "3,930,000"
+    },
+    "fair_value": {
+     "value": 4779000,
+     "raw": "4,779,000"
+    },
+    "realized_gain_loss": {
+     "value": -377000,
+     "raw": "(377,000)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 1503000,
+     "raw": "1,503,000"
+    },
+    "fair_value": {
+     "value": 1647000,
+     "raw": "1,647,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kemberton Senior Equity IV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 4357000,
+     "raw": "4,357,000"
+    },
+    "fair_value": {
+     "value": 5467000,
+     "raw": "5,467,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brockhurst Senior Equity II",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 5380000,
+     "raw": "5,380,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kilnsey Growth Partners XVI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2523000,
+     "raw": "2,523,000"
+    },
+    "fair_value": {
+     "value": 2373000,
+     "raw": "2,373,000"
+    },
+    "realized_gain_loss": {
+     "value": 1070000,
+     "raw": "1,070,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Hatherleigh Mid-Market Fund XI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 7310000,
+     "raw": "7,310,000"
+    },
+    "fair_value": {
+     "value": 8616000,
+     "raw": "8,616,000"
+    },
+    "realized_gain_loss": {
+     "value": -415000,
+     "raw": "(415,000)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brackwater Co-Investment Fund II",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 33596000,
+     "raw": "33,596,000"
+    },
+    "fair_value": {
+     "value": 29725000,
+     "raw": "29,725,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Nantwell Opportunities Fund XII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 16591000,
+     "raw": "16,591,000"
+    },
+    "fair_value": {
+     "value": 23204000,
+     "raw": "23,204,000"
+    },
+    "realized_gain_loss": {
+     "value": 5207000,
+     "raw": "5,207,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Eastling Buyout Fund XV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 2690000,
+     "raw": "2,690,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Farrowgate Co-Investment Fund IX, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 10675000,
+     "raw": "10,675,000"
+    },
+    "fair_value": {
+     "value": 13131000,
+     "raw": "13,131,000"
+    },
+    "realized_gain_loss": {
+     "value": 2423000,
+     "raw": "2,423,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Maidstone Opportunities Fund IX",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 20610000,
+     "raw": "20,610,000"
+    },
+    "fair_value": {
+     "value": 25023000,
+     "raw": "25,023,000"
+    },
+    "realized_gain_loss": {
+     "value": 378000,
+     "raw": "378,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pennick Mid-Market Fund II, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 114359000,
+     "raw": "114,359,000"
+    },
+    "fair_value": {
+     "value": 103006000,
+     "raw": "103,006,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Edgecott Opportunities Fund",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 7163000,
+     "raw": "7,163,000"
+    },
+    "fair_value": {
+     "value": 8101000,
+     "raw": "8,101,000"
+    },
+    "realized_gain_loss": {
+     "value": 1983000,
+     "raw": "1,983,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Overcombe Mid-Market Fund I, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6155000,
+     "raw": "6,155,000"
+    },
+    "fair_value": {
+     "value": 5915000,
+     "raw": "5,915,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rushmere Opportunities Fund VIII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 15293000,
+     "raw": "15,293,000"
+    },
+    "fair_value": {
+     "value": 19992000,
+     "raw": "19,992,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 817000,
+     "raw": "817,000"
+    },
+    "fair_value": {
+     "value": 847000,
+     "raw": "847,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stonecastle Mezzanine Partners VI, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 4805000,
+     "raw": "4,805,000"
+    },
+    "fair_value": {
+     "value": 6778000,
+     "raw": "6,778,000"
+    },
+    "realized_gain_loss": {
+     "value": 177000,
+     "raw": "177,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Quarrington Credit Opportunities Fund, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 7140000,
+     "raw": "7,140,000"
+    },
+    "fair_value": {
+     "value": 8405000,
+     "raw": "8,405,000"
+    },
+    "realized_gain_loss": {
+     "value": 3379000,
+     "raw": "3,379,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dunstable Mezzanine Partners XII, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 23929000,
+     "raw": "23,929,000"
+    },
+    "fair_value": {
+     "value": 26060000,
+     "raw": "26,060,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Redwater Senior Debt Fund VII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5191000,
+     "raw": "5,191,000"
+    },
+    "fair_value": {
+     "value": 6104000,
+     "raw": "6,104,000"
+    },
+    "realized_gain_loss": {
+     "value": 237000,
+     "raw": "237,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dalbury Senior Debt Fund, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 4058000,
+     "raw": "4,058,000"
+    },
+    "fair_value": {
+     "value": 4457000,
+     "raw": "4,457,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kettering Row Senior Debt Fund V, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 28319000,
+     "raw": "28,319,000"
+    },
+    "fair_value": {
+     "value": 25779000,
+     "raw": "25,779,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Inchcape Senior Debt Fund VII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 13786000,
+     "raw": "13,786,000"
+    },
+    "fair_value": {
+     "value": 17409000,
+     "raw": "17,409,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lynford Mezzanine Partners XII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6327000,
+     "raw": "6,327,000"
+    },
+    "fair_value": {
+     "value": 6739000,
+     "raw": "6,739,000"
+    },
+    "realized_gain_loss": {
+     "value": 2673000,
+     "raw": "2,673,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Upton Ferris Mezzanine Partners XV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 3417000,
+     "raw": "3,417,000"
+    },
+    "fair_value": {
+     "value": 6208000,
+     "raw": "6,208,000"
+    },
+    "realized_gain_loss": {
+     "value": 1171000,
+     "raw": "1,171,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashwell Senior Debt Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 25386000,
+     "raw": "25,386,000"
+    },
+    "fair_value": {
+     "value": 25811000,
+     "raw": "25,811,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Calloway Senior Debt Fund III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 22075000,
+     "raw": "22,075,000"
+    },
+    "fair_value": {
+     "value": 33312000,
+     "raw": "33,312,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Netherby Mezzanine Partners II, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6651000,
+     "raw": "6,651,000"
+    },
+    "fair_value": {
+     "value": 7444000,
+     "raw": "7,444,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 487000,
+     "raw": "487,000"
+    },
+    "fair_value": {
+     "value": 518000,
+     "raw": "518,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kettering Row Co-Investment Fund XII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 48939000,
+     "raw": "48,939,000"
+    },
+    "fair_value": {
+     "value": 51633000,
+     "raw": "51,633,000"
+    },
+    "realized_gain_loss": {
+     "value": 11497000,
+     "raw": "11,497,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Thrapston Ventures XI, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5866000,
+     "raw": "5,866,000"
+    },
+    "fair_value": {
+     "value": 7896000,
+     "raw": "7,896,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Moorcroft Mid-Market Fund II, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 19757000,
+     "raw": "19,757,000"
+    },
+    "fair_value": {
+     "value": 20811000,
+     "raw": "20,811,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Northwick Equity Partners, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 3779000,
+     "raw": "3,779,000"
+    },
+    "fair_value": {
+     "value": 4163000,
+     "raw": "4,163,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Hatherleigh Co-Investment Fund IV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 13623000,
+     "raw": "13,623,000"
+    },
+    "fair_value": {
+     "value": 12587000,
+     "raw": "12,587,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Farrowgate Mid-Market Fund X, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5659000,
+     "raw": "5,659,000"
+    },
+    "fair_value": {
+     "value": 5092000,
+     "raw": "5,092,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Brockhurst Capital Partners, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 8444000,
+     "raw": "8,444,000"
+    },
+    "fair_value": {
+     "value": 9783000,
+     "raw": "9,783,000"
+    },
+    "realized_gain_loss": {
+     "value": 784000,
+     "raw": "784,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Thrapston Ventures XVI, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 16228000,
+     "raw": "16,228,000"
+    },
+    "fair_value": {
+     "value": 19520000,
+     "raw": "19,520,000"
+    },
+    "realized_gain_loss": {
+     "value": 4208000,
+     "raw": "4,208,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Pickwell Ventures VIII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2371000,
+     "raw": "2,371,000"
+    },
+    "fair_value": {
+     "value": 2496000,
+     "raw": "2,496,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dewsbury Hall Equity Partners III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 15826000,
+     "raw": "15,826,000"
+    },
+    "fair_value": {
+     "value": 23913000,
+     "raw": "23,913,000"
+    },
+    "realized_gain_loss": {
+     "value": 5552000,
+     "raw": "5,552,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Larchmont Senior Equity X, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 4431000,
+     "raw": "4,431,000"
+    },
+    "fair_value": {
+     "value": 4033000,
+     "raw": "4,033,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 478000,
+     "raw": "478,000"
+    },
+    "fair_value": {
+     "value": 518000,
+     "raw": "518,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Kilnsey Mid-Market Fund II, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 22726000,
+     "raw": "22,726,000"
+    },
+    "fair_value": {
+     "value": 25055000,
+     "raw": "25,055,000"
+    },
+    "realized_gain_loss": {
+     "value": 8544000,
+     "raw": "8,544,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Overcombe Opportunities Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 17191000,
+     "raw": "17,191,000"
+    },
+    "fair_value": {
+     "value": 17045000,
+     "raw": "17,045,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dalbury Mid-Market Fund XI, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 7444000,
+     "raw": "7,444,000"
+    },
+    "fair_value": {
+     "value": 7716000,
+     "raw": "7,716,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunstable Mid-Market Fund, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 18192000,
+     "raw": "18,192,000"
+    },
+    "fair_value": {
+     "value": 20873000,
+     "raw": "20,873,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Brockhurst Equity Partners VII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 20735000,
+     "raw": "20,735,000"
+    },
+    "fair_value": {
+     "value": 18863000,
+     "raw": "18,863,000"
+    },
+    "realized_gain_loss": {
+     "value": 2656000,
+     "raw": "2,656,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Gorsefield Co-Investment Fund VIII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 25651000,
+     "raw": "25,651,000"
+    },
+    "fair_value": {
+     "value": 39435000,
+     "raw": "39,435,000"
+    },
+    "realized_gain_loss": {
+     "value": 9662000,
+     "raw": "9,662,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Orchard Bay Equity Partners XV, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 15848000,
+     "raw": "15,848,000"
+    },
+    "fair_value": {
+     "value": 24012000,
+     "raw": "24,012,000"
+    },
+    "realized_gain_loss": {
+     "value": 3081000,
+     "raw": "3,081,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Pickwell Co-Investment Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 10321000,
+     "raw": "10,321,000"
+    },
+    "fair_value": {
+     "value": 9003000,
+     "raw": "9,003,000"
+    },
+    "realized_gain_loss": {
+     "value": 3047000,
+     "raw": "3,047,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Saltcote Ventures II, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 1687000,
+     "raw": "1,687,000"
+    },
+    "fair_value": {
+     "value": 3025000,
+     "raw": "3,025,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Marchbank Co-Investment Fund III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 124975000,
+     "raw": "124,975,000"
+    },
+    "fair_value": {
+     "value": 122621000,
+     "raw": "122,621,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Thrapston Senior Equity XI, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 15116000,
+     "raw": "15,116,000"
+    },
+    "fair_value": {
+     "value": 21152000,
+     "raw": "21,152,000"
+    },
+    "realized_gain_loss": {
+     "value": 5039000,
+     "raw": "5,039,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ashwell Ventures V, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 41816000,
+     "raw": "41,816,000"
+    },
+    "fair_value": {
+     "value": 38355000,
+     "raw": "38,355,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Foxcote Buyout Fund X, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 8277000,
+     "raw": "8,277,000"
+    },
+    "fair_value": {
+     "value": 10940000,
+     "raw": "10,940,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 355000,
+     "raw": "355,000"
+    },
+    "fair_value": {
+     "value": 471000,
+     "raw": "471,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Upton Ferris Buyout Fund V, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5184000,
+     "raw": "5,184,000"
+    },
+    "fair_value": {
+     "value": 5497000,
+     "raw": "5,497,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Calloway Co-Investment Fund XV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 173798000,
+     "raw": "173,798,000"
+    },
+    "fair_value": {
+     "value": 230796000,
+     "raw": "230,796,000"
+    },
+    "realized_gain_loss": {
+     "value": 60392000,
+     "raw": "60,392,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Overcombe Equity Partners XII, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6118000,
+     "raw": "6,118,000"
+    },
+    "fair_value": {
+     "value": 5603000,
+     "raw": "5,603,000"
+    },
+    "realized_gain_loss": {
+     "value": -516000,
+     "raw": "(516,000)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Calloway Capital Partners V, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 41161000,
+     "raw": "41,161,000"
+    },
+    "fair_value": {
+     "value": 51904000,
+     "raw": "51,904,000"
+    },
+    "realized_gain_loss": {
+     "value": 14760000,
+     "raw": "14,760,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Saltcote Mid-Market Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 636000,
+     "raw": "636,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Orchard Bay Mid-Market Fund I, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 15116000,
+     "raw": "15,116,000"
+    },
+    "fair_value": {
+     "value": 15177000,
+     "raw": "15,177,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Pickwell Senior Equity V, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 3695000,
+     "raw": "3,695,000"
+    },
+    "fair_value": {
+     "value": 3406000,
+     "raw": "3,406,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Upton Ferris Mid-Market Fund, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2119000,
+     "raw": "2,119,000"
+    },
+    "fair_value": {
+     "value": 2068000,
+     "raw": "2,068,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yardley Mill Senior Equity III, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 10324000,
+     "raw": "10,324,000"
+    },
+    "fair_value": {
+     "value": 11134000,
+     "raw": "11,134,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Lowther Opportunities Fund III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 7827000,
+     "raw": "7,827,000"
+    },
+    "fair_value": {
+     "value": 8493000,
+     "raw": "8,493,000"
+    },
+    "realized_gain_loss": {
+     "value": 3317000,
+     "raw": "3,317,000"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ashwell Capital Partners V, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 9355000,
+     "raw": "9,355,000"
+    },
+    "fair_value": {
+     "value": 16697000,
+     "raw": "16,697,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 220000,
+     "raw": "220,000"
+    },
+    "fair_value": {
+     "value": 207000,
+     "raw": "207,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ivybridge Infrastructure Fund IV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 55918000,
+     "raw": "55,918,000"
+    },
+    "fair_value": {
+     "value": 85831000,
+     "raw": "85,831,000"
+    },
+    "realized_gain_loss": {
+     "value": 15273000,
+     "raw": "15,273,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Overcombe Infrastructure Fund",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 8513000,
+     "raw": "8,513,000"
+    },
+    "fair_value": {
+     "value": 13667000,
+     "raw": "13,667,000"
+    },
+    "realized_gain_loss": {
+     "value": 2782000,
+     "raw": "2,782,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Glenholm Infrastructure Partners XII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2027000,
+     "raw": "2,027,000"
+    },
+    "fair_value": {
+     "value": 3468000,
+     "raw": "3,468,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Pickwell Infrastructure Partners II",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 31390000,
+     "raw": "31,390,000"
+    },
+    "fair_value": {
+     "value": 31570000,
+     "raw": "31,570,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Vellacott Infrastructure Fund VIII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5552000,
+     "raw": "5,552,000"
+    },
+    "fair_value": {
+     "value": 4870000,
+     "raw": "4,870,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Grisedale Infrastructure Partners, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5774000,
+     "raw": "5,774,000"
+    },
+    "fair_value": {
+     "value": 7475000,
+     "raw": "7,475,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lowther Energy Transition Partners III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 39460000,
+     "raw": "39,460,000"
+    },
+    "fair_value": {
+     "value": 34604000,
+     "raw": "34,604,000"
+    },
+    "realized_gain_loss": {
+     "value": 17882000,
+     "raw": "17,882,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Northwick Energy Transition Partners III",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 6378000,
+     "raw": "6,378,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Harwood Lane Infrastructure Fund V, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 8091000,
+     "raw": "8,091,000"
+    },
+    "fair_value": {
+     "value": 10639000,
+     "raw": "10,639,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Edgecott Infrastructure Partners II, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 8248000,
+     "raw": "8,248,000"
+    },
+    "fair_value": {
+     "value": 12481000,
+     "raw": "12,481,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Overcombe Energy Transition Partners, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5161000,
+     "raw": "5,161,000"
+    },
+    "fair_value": {
+     "value": 6022000,
+     "raw": "6,022,000"
+    },
+    "realized_gain_loss": {
+     "value": 601000,
+     "raw": "601,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Rushmere Infrastructure Partners IX",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 2240000,
+     "raw": "2,240,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fennimore Infrastructure Fund XV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 14885000,
+     "raw": "14,885,000"
+    },
+    "fair_value": {
+     "value": 25881000,
+     "raw": "25,881,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Stonecastle Infrastructure Fund XIV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 73613000,
+     "raw": "73,613,000"
+    },
+    "fair_value": {
+     "value": 78170000,
+     "raw": "78,170,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Gorsefield Infrastructure Fund",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 10152000,
+     "raw": "10,152,000"
+    },
+    "fair_value": {
+     "value": 17889000,
+     "raw": "17,889,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Larchmont Energy Transition Partners IV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 36943000,
+     "raw": "36,943,000"
+    },
+    "fair_value": {
+     "value": 40567000,
+     "raw": "40,567,000"
+    },
+    "realized_gain_loss": {
+     "value": 1904000,
+     "raw": "1,904,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Pickwell Buyout Fund IX, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2949000,
+     "raw": "2,949,000"
+    },
+    "fair_value": {
+     "value": 4928000,
+     "raw": "4,928,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Elmridge Opportunities Fund X",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 58166000,
+     "raw": "58,166,000"
+    },
+    "fair_value": {
+     "value": 76503000,
+     "raw": "76,503,000"
+    },
+    "realized_gain_loss": {
+     "value": 15269000,
+     "raw": "15,269,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Wilmcote Buyout Fund XI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 10647000,
+     "raw": "10,647,000"
+    },
+    "fair_value": {
+     "value": 9625000,
+     "raw": "9,625,000"
+    },
+    "realized_gain_loss": {
+     "value": -326000,
+     "raw": "(326,000)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Vellacott Ventures XV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5068000,
+     "raw": "5,068,000"
+    },
+    "fair_value": {
+     "value": 7850000,
+     "raw": "7,850,000"
+    },
+    "realized_gain_loss": {
+     "value": -41000,
+     "raw": "(41,000)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Maidstone Co-Investment Fund V, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 9316000,
+     "raw": "9,316,000"
+    },
+    "fair_value": {
+     "value": 10954000,
+     "raw": "10,954,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Coldharbour Buyout Fund VI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 11512000,
+     "raw": "11,512,000"
+    },
+    "fair_value": {
+     "value": 16243000,
+     "raw": "16,243,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kilnsey Co-Investment Fund XV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 12446000,
+     "raw": "12,446,000"
+    },
+    "fair_value": {
+     "value": 22010000,
+     "raw": "22,010,000"
+    },
+    "realized_gain_loss": {
+     "value": 3559000,
+     "raw": "3,559,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Glenholm Mid-Market Fund II",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 23324000,
+     "raw": "23,324,000"
+    },
+    "fair_value": {
+     "value": 38037000,
+     "raw": "38,037,000"
+    },
+    "realized_gain_loss": {
+     "value": -882000,
+     "raw": "(882,000)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Saltcote Ventures IV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 3446000,
+     "raw": "3,446,000"
+    },
+    "fair_value": {
+     "value": 5647000,
+     "raw": "5,647,000"
+    },
+    "realized_gain_loss": {
+     "value": 1136000,
+     "raw": "1,136,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Pickwell Ventures XIV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 3640000,
+     "raw": "3,640,000"
+    },
+    "fair_value": {
+     "value": 3695000,
+     "raw": "3,695,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Abernook Capital Partners",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6188000,
+     "raw": "6,188,000"
+    },
+    "fair_value": {
+     "value": 6428000,
+     "raw": "6,428,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Quarrington Mid-Market Fund VIII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 7665000,
+     "raw": "7,665,000"
+    },
+    "fair_value": {
+     "value": 10300000,
+     "raw": "10,300,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Abernook Co-Investment Fund XVI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6022000,
+     "raw": "6,022,000"
+    },
+    "fair_value": {
+     "value": 7053000,
+     "raw": "7,053,000"
+    },
+    "realized_gain_loss": {
+     "value": 430000,
+     "raw": "430,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Marchbank Mid-Market Fund VI, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 3554000,
+     "raw": "3,554,000"
+    },
+    "fair_value": {
+     "value": 4728000,
+     "raw": "4,728,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Netherby Senior Equity XI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 10802000,
+     "raw": "10,802,000"
+    },
+    "fair_value": {
+     "value": 19251000,
+     "raw": "19,251,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Larchmont Growth Partners IX, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 8172000,
+     "raw": "8,172,000"
+    },
+    "fair_value": {
+     "value": 9090000,
+     "raw": "9,090,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Brockhurst Senior Equity XV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5542000,
+     "raw": "5,542,000"
+    },
+    "fair_value": {
+     "value": 7704000,
+     "raw": "7,704,000"
+    },
+    "realized_gain_loss": {
+     "value": 578000,
+     "raw": "578,000"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 3462000,
+     "raw": "3,462,000"
+    },
+    "fair_value": {
+     "value": 4012000,
+     "raw": "4,012,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Thrapston Senior Equity, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 17307000,
+     "raw": "17,307,000"
+    },
+    "fair_value": {
+     "value": 20290000,
+     "raw": "20,290,000"
+    },
+    "realized_gain_loss": {
+     "value": 8372000,
+     "raw": "8,372,000"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Brockhurst Mid-Market Fund I, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 9113000,
+     "raw": "9,113,000"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Juniper Vale Co-Investment Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 11222000,
+     "raw": "11,222,000"
+    },
+    "fair_value": {
+     "value": 15454000,
+     "raw": "15,454,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Saltcote Ventures XV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 16282000,
+     "raw": "16,282,000"
+    },
+    "fair_value": {
+     "value": 15189000,
+     "raw": "15,189,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ullesthorpe Capital Partners",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 41802000,
+     "raw": "41,802,000"
+    },
+    "fair_value": {
+     "value": 44129000,
+     "raw": "44,129,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Juniper Vale Growth Partners VIII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 22592000,
+     "raw": "22,592,000"
+    },
+    "fair_value": {
+     "value": 38945000,
+     "raw": "38,945,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Elmridge Mid-Market Fund XI, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 12358000,
+     "raw": "12,358,000"
+    },
+    "fair_value": {
+     "value": 16203000,
+     "raw": "16,203,000"
+    },
+    "realized_gain_loss": {
+     "value": 1778000,
+     "raw": "1,778,000"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Brockhurst Capital Partners XII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5776000,
+     "raw": "5,776,000"
+    },
+    "fair_value": {
+     "value": 9197000,
+     "raw": "9,197,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Foxcote Buyout Fund XII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 1014000,
+     "raw": "1,014,000"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Netherby Buyout Fund XII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 27638000,
+     "raw": "27,638,000"
+    },
+    "fair_value": {
+     "value": 27376000,
+     "raw": "27,376,000"
+    },
+    "realized_gain_loss": {
+     "value": 9669000,
+     "raw": "9,669,000"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Edgecott Mid-Market Fund XI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6189000,
+     "raw": "6,189,000"
+    },
+    "fair_value": {
+     "value": 9990000,
+     "raw": "9,990,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orchard Bay Equity Partners IX, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 14250000,
+     "raw": "14,250,000"
+    },
+    "fair_value": {
+     "value": 13363000,
+     "raw": "13,363,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Thrapston Buyout Fund III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 17008000,
+     "raw": "17,008,000"
+    },
+    "fair_value": {
+     "value": 14977000,
+     "raw": "14,977,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Vellacott Ventures XV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 13292000,
+     "raw": "13,292,000"
+    },
+    "fair_value": {
+     "value": 12640000,
+     "raw": "12,640,000"
+    },
+    "realized_gain_loss": {
+     "value": -35000,
+     "raw": "(35,000)"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Glenholm Co-Investment Fund XVI, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 11639000,
+     "raw": "11,639,000"
+    },
+    "fair_value": {
+     "value": 11406000,
+     "raw": "11,406,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 7
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "totalCost": {
+    "value": 2447722000,
+    "raw": "$2,447,722,000"
+   },
+   "totalFairValue": {
+    "value": 2945162000,
+    "raw": "$2,945,162,000"
+   },
+   "totalPartnersCapital": {
+    "value": 3109792000,
+    "raw": "$3,109,792,000"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Upton Ferris Private Markets Fund, L.P.",
+  "general_partner": "Upton GP, LLC",
+  "audit_firm": "Pemberton Quill LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Fund of Funds",
+  "period_end": "2025-03-31",
+  "total_partners_capital": 3109792000,
+  "total_investments_fair_value": 2945162000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "au-10-text-gaap-fof-realized-long",
+  "pdf": "au-10-text-gaap-fof-realized-long.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (audited.py)",
+  "seed": 8009,
+  "task": {
+   "target": "holdings"
+  },
+  "dimensions": {
+   "family": "audited",
+   "style": "condensed_serif",
+   "fund_type": "fof",
+   "accounting": "us_gaap",
+   "gains": "realized",
+   "multi_fund": "single",
+   "target": "holdings",
+   "scanned": false,
+   "numfmt": "dollars_full",
+   "length": "long",
+   "hierarchy": "domicile_strategy",
+   "flags": [
+    "cost_col",
+    "footnotes",
+    "realized_col",
+    "unfunded"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "currency": "USD",
+  "text_layer": true,
+  "page_count": 8,
+  "soi_page_count": 5,
+  "expected_row_count": 151,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "fair_value",
+   "total_cost",
+   "realized_gain_loss"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "fv": 2945162000,
+   "cash": 160234000,
+   "recv": 20236000,
+   "assets": 3125632000,
+   "liab": 15840000,
+   "na": 3109792000
+  },
+  "net_assets_label": "Total partners' capital (net assets)",
+  "funds_in_document": [
+   {
+    "name": "Upton Ferris Private Markets Fund, L.P.",
+    "role": "single",
+    "soi_pages": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "rows": 151,
+    "net_assets": 3109792000,
+    "total_fair_value": 2945162000
+   }
+  ],
+  "unfunded_commitments": [
+   1022000,
+   0,
+   14376000,
+   2066000,
+   8894000,
+   2738000,
+   0,
+   4121000,
+   398000,
+   1786000,
+   1534000,
+   3236000,
+   0,
+   351000,
+   4829000,
+   1153000,
+   2755000,
+   0,
+   938000,
+   12565000,
+   36719000,
+   2397000,
+   14010000,
+   0,
+   1246000,
+   0,
+   14709000,
+   0,
+   338000,
+   11331000,
+   0,
+   5465000,
+   7161000,
+   0,
+   2936000,
+   1631000,
+   849000,
+   0,
+   0,
+   1199000,
+   0,
+   14689000,
+   10700000,
+   0,
+   6743000,
+   11845000,
+   17255000,
+   128000,
+   2598000,
+   616000,
+   0,
+   1599000,
+   4620000,
+   0,
+   0,
+   508000,
+   3182000,
+   0,
+   0,
+   0,
+   7452000,
+   16586000,
+   3391000,
+   36000,
+   0,
+   4428000,
+   12394000,
+   0,
+   7315000,
+   0,
+   5843000,
+   8506000,
+   551000,
+   7053000,
+   2144000,
+   25000,
+   1330000,
+   3063000,
+   1872000,
+   4746000,
+   8041000,
+   0,
+   5488000,
+   3225000,
+   1756000,
+   0,
+   12166000,
+   21090000,
+   0,
+   95000,
+   2506000,
+   126296000,
+   259000,
+   29515000,
+   0,
+   2105000,
+   951000,
+   489000,
+   5201000,
+   3327000,
+   556000,
+   0,
+   0,
+   0,
+   1115000,
+   15700000,
+   742000,
+   2419000,
+   15142000,
+   0,
+   5392000,
+   6862000,
+   0,
+   0,
+   0,
+   12910000,
+   0,
+   2367000,
+   1063000,
+   0,
+   2470000,
+   4104000,
+   1874000,
+   1597000,
+   0,
+   22124000,
+   854000,
+   728000,
+   1037000,
+   0,
+   1405000,
+   2092000,
+   0,
+   4471000,
+   2765000,
+   3478000,
+   49000,
+   0,
+   0,
+   546000,
+   8647000,
+   3300000,
+   5757000,
+   0,
+   0,
+   6321000,
+   4490000,
+   0,
+   2338000,
+   3227000,
+   3830000
+  ],
+  "other_rows": 8,
+  "exited_rows": 11
+ }
+}

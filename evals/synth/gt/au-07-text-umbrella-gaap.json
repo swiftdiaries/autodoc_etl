@@ -1,0 +1,455 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Langtoft Health Partners, LLC",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 4154000,
+     "raw": "$4,154,000"
+    },
+    "fair_value": {
+     "value": 4164000,
+     "raw": "$4,164,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Melbury Industries Corp.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 1143000,
+     "raw": "1,143,000"
+    },
+    "fair_value": {
+     "value": 1467000,
+     "raw": "1,467,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Langtoft Manufacturing Co.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 1530000,
+     "raw": "1,530,000"
+    },
+    "fair_value": {
+     "value": 2927000,
+     "raw": "2,927,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ripley Hythe Industries Corp.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 1313000,
+     "raw": "1,313,000"
+    },
+    "fair_value": {
+     "value": 2265000,
+     "raw": "2,265,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Abbotsley Holdings, Inc.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 11424000,
+     "raw": "11,424,000"
+    },
+    "fair_value": {
+     "value": 11837000,
+     "raw": "11,837,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Elsing Analytics, Inc.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 924000,
+     "raw": "924,000"
+    },
+    "fair_value": {
+     "value": 765000,
+     "raw": "765,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Quenby Software, Inc.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 3685000,
+     "raw": "3,685,000"
+    },
+    "fair_value": {
+     "value": 5978000,
+     "raw": "5,978,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Langtoft Manufacturing Co.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 1878000,
+     "raw": "1,878,000"
+    },
+    "fair_value": {
+     "value": 3015000,
+     "raw": "3,015,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ripley Hythe Services Group, LLC",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 2488000,
+     "raw": "2,488,000"
+    },
+    "fair_value": {
+     "value": 3494000,
+     "raw": "3,494,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Tibthorpe Health Partners, LLC",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 18309000,
+     "raw": "18,309,000"
+    },
+    "fair_value": {
+     "value": 17384000,
+     "raw": "17,384,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pilsdon Holdings, Inc.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 5560000,
+     "raw": "5,560,000"
+    },
+    "fair_value": {
+     "value": 5682000,
+     "raw": "5,682,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Alconbury Holdings, Inc.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 5662000,
+     "raw": "5,662,000"
+    },
+    "fair_value": {
+     "value": 6170000,
+     "raw": "6,170,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fernhill Health Partners, LLC",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 1401000,
+     "raw": "1,401,000"
+    },
+    "fair_value": {
+     "value": 1918000,
+     "raw": "1,918,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Coxwold Holdings, Inc.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 7901000,
+     "raw": "7,901,000"
+    },
+    "fair_value": {
+     "value": 8770000,
+     "raw": "8,770,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fernhill Health Partners, LLC",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 12407000,
+     "raw": "12,407,000"
+    },
+    "fair_value": {
+     "value": 11285000,
+     "raw": "11,285,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kexby Services Group, LLC",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 5428000,
+     "raw": "5,428,000"
+    },
+    "fair_value": {
+     "value": 4460000,
+     "raw": "4,460,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dinmore Software, Inc.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 14756000,
+     "raw": "14,756,000"
+    },
+    "fair_value": {
+     "value": 13506000,
+     "raw": "13,506,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cawston Industries Corp.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 2068000,
+     "raw": "2,068,000"
+    },
+    "fair_value": {
+     "value": 2541000,
+     "raw": "2,541,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Tibthorpe Holdings, Inc.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 23889000,
+     "raw": "23,889,000"
+    },
+    "fair_value": {
+     "value": 21131000,
+     "raw": "21,131,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fernhill Industries Corp.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 8556000,
+     "raw": "8,556,000"
+    },
+    "fair_value": {
+     "value": 9118000,
+     "raw": "9,118,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kexby Manufacturing Co.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 3908000,
+     "raw": "3,908,000"
+    },
+    "fair_value": {
+     "value": 3162000,
+     "raw": "3,162,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Gisburn Software, Inc.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 28176000,
+     "raw": "28,176,000"
+    },
+    "fair_value": {
+     "value": 23834000,
+     "raw": "23,834,000"
+    },
+    "source": {
+     "page": 5
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5
+   ],
+   "totalCost": {
+    "value": 166560000,
+    "raw": "$166,560,000"
+   },
+   "totalFairValue": {
+    "value": 164873000,
+    "raw": "$164,873,000"
+   },
+   "totalPartnersCapital": {
+    "value": 171103000,
+    "raw": "$171,103,000"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Kestrelmoor Private Markets Trust—Series B",
+  "general_partner": "Kestrelmoor GP, LLC",
+  "audit_firm": "Wexcombe Hale LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Equity",
+  "period_end": "2025-03-31",
+  "total_partners_capital": 171103000,
+  "total_investments_fair_value": 164873000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "au-07-text-umbrella-gaap",
+  "pdf": "au-07-text-umbrella-gaap.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (audited.py)",
+  "seed": 8006,
+  "task": {
+   "target": "holdings",
+   "fund": "Kestrelmoor Private Markets Trust—Series B"
+  },
+  "dimensions": {
+   "family": "audited",
+   "style": "condensed_serif",
+   "fund_type": "buyout",
+   "accounting": "us_gaap",
+   "gains": "unrealized",
+   "multi_fund": "umbrella",
+   "target": "holdings",
+   "scanned": false,
+   "numfmt": "dollars_full",
+   "length": "medium",
+   "hierarchy": "type_industry",
+   "flags": [
+    "cost_col",
+    "footnotes"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "currency": "USD",
+  "text_layer": true,
+  "page_count": 8,
+  "soi_page_count": 2,
+  "expected_row_count": 22,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "fair_value",
+   "total_cost"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "fv": 164873000,
+   "cash": 6407000,
+   "recv": 614000,
+   "assets": 171894000,
+   "liab": 791000,
+   "na": 171103000
+  },
+  "net_assets_label": "Total partners' capital (net assets)",
+  "funds_in_document": [
+   {
+    "name": "Kestrelmoor Private Markets Trust—Series A",
+    "role": "Series A",
+    "soi_pages": [
+     3
+    ],
+    "rows": 16,
+    "net_assets": 144826000,
+    "total_fair_value": 141439000
+   },
+   {
+    "name": "Kestrelmoor Private Markets Trust—Series B",
+    "role": "Series B",
+    "soi_pages": [
+     4,
+     5
+    ],
+    "rows": 22,
+    "net_assets": 171103000,
+    "total_fair_value": 164873000
+   },
+   {
+    "name": "Kestrelmoor Private Markets Trust—Series C",
+    "role": "Series C",
+    "soi_pages": [
+     6,
+     7
+    ],
+    "rows": 21,
+    "net_assets": 170011000,
+    "total_fair_value": 161122000
+   }
+  ],
+  "unfunded_commitments": null,
+  "other_rows": 0,
+  "exited_rows": 0
+ }
+}

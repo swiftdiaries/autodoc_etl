@@ -1,0 +1,4937 @@
+{
+ "fund_positions": {
+  "positions": [
+   {
+    "fund_name": "Abernook Mid-Market Fund VII",
+    "asset_class": "PE",
+    "commitment_date": "2023-05-15",
+    "commitment": {
+     "value": 100000000,
+     "raw": "100,000"
+    },
+    "contributed": {
+     "value": 32282000,
+     "raw": "32,282"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 33085000,
+     "raw": "33,085"
+    },
+    "total_value": {
+     "value": 33085000,
+     "raw": "33,085"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Abernook Ventures",
+    "asset_class": "PE",
+    "commitment_date": "2024-11-03",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 921000,
+     "raw": "921"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 691000,
+     "raw": "691"
+    },
+    "total_value": {
+     "value": 691000,
+     "raw": "691"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Abernook Ventures V",
+    "asset_class": "PE",
+    "commitment_date": "2019-07-25",
+    "commitment": {
+     "value": 60000000,
+     "raw": "60,000"
+    },
+    "contributed": {
+     "value": 67496000,
+     "raw": "67,496"
+    },
+    "distributions": {
+     "value": 29313000,
+     "raw": "29,313"
+    },
+    "nav": {
+     "value": 56379000,
+     "raw": "56,379"
+    },
+    "total_value": {
+     "value": 85692000,
+     "raw": "85,692"
+    },
+    "net_irr": {
+     "value": 6.4,
+     "raw": "6.4%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ashcombe Co-Investment Fund III",
+    "asset_class": "PE",
+    "commitment_date": "2009-01-17",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 17237000,
+     "raw": "17,237"
+    },
+    "distributions": {
+     "value": 41502000,
+     "raw": "41,502"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 41502000,
+     "raw": "41,502"
+    },
+    "net_irr": {
+     "value": 8.6,
+     "raw": "8.6%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ashcombe Co-Investment Fund IX",
+    "asset_class": "PE",
+    "commitment_date": "2016-03-17",
+    "commitment": {
+     "value": 30000000,
+     "raw": "30,000"
+    },
+    "contributed": {
+     "value": 32894000,
+     "raw": "32,894"
+    },
+    "distributions": {
+     "value": 36239000,
+     "raw": "36,239"
+    },
+    "nav": {
+     "value": 19609000,
+     "raw": "19,609"
+    },
+    "total_value": {
+     "value": 55848000,
+     "raw": "55,848"
+    },
+    "net_irr": {
+     "value": 9.9,
+     "raw": "9.9%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ashcombe Mid-Market Fund",
+    "asset_class": "PE",
+    "commitment_date": "2014-05-08",
+    "commitment": {
+     "value": 30000000,
+     "raw": "30,000"
+    },
+    "contributed": {
+     "value": 29162000,
+     "raw": "29,162"
+    },
+    "distributions": {
+     "value": 32972000,
+     "raw": "32,972"
+    },
+    "nav": {
+     "value": 9418000,
+     "raw": "9,418"
+    },
+    "total_value": {
+     "value": 42390000,
+     "raw": "42,390"
+    },
+    "net_irr": {
+     "value": 5.7,
+     "raw": "5.7%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ashwell Capital Partners II",
+    "asset_class": "PE",
+    "commitment_date": "2018-08-02",
+    "commitment": {
+     "value": 50000000,
+     "raw": "50,000"
+    },
+    "contributed": {
+     "value": 47660000,
+     "raw": "47,660"
+    },
+    "distributions": {
+     "value": 27563000,
+     "raw": "27,563"
+    },
+    "nav": {
+     "value": 27052000,
+     "raw": "27,052"
+    },
+    "total_value": {
+     "value": 54615000,
+     "raw": "54,615"
+    },
+    "net_irr": {
+     "value": 2.9,
+     "raw": "2.9%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ashwell Co-Investment Fund XI",
+    "asset_class": "PE",
+    "commitment_date": "2023-02-02",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ashwell Opportunities Fund X",
+    "asset_class": "PE",
+    "commitment_date": "2009-06-12",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 121261000,
+     "raw": "121,261"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 242264000,
+     "raw": "242,264"
+    },
+    "total_value": {
+     "value": 242264000,
+     "raw": "242,264"
+    },
+    "net_irr": {
+     "value": 7.3,
+     "raw": "7.3%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ashwell Ventures",
+    "asset_class": "PE",
+    "commitment_date": "2013-05-04",
+    "commitment": {
+     "value": 150000000,
+     "raw": "150,000"
+    },
+    "contributed": {
+     "value": 157675000,
+     "raw": "157,675"
+    },
+    "distributions": {
+     "value": 332818000,
+     "raw": "332,818"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 332818000,
+     "raw": "332,818"
+    },
+    "net_irr": {
+     "value": 9.9,
+     "raw": "9.9%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Barrowdale Senior Equity",
+    "asset_class": "PE",
+    "commitment_date": "2015-06-02",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 32765000,
+     "raw": "32,765"
+    },
+    "distributions": {
+     "value": 23879000,
+     "raw": "23,879"
+    },
+    "nav": {
+     "value": 8742000,
+     "raw": "8,742"
+    },
+    "total_value": {
+     "value": 32621000,
+     "raw": "32,621"
+    },
+    "net_irr": {
+     "value": 1.6,
+     "raw": "1.6%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Brackwater Senior Equity III",
+    "asset_class": "PE",
+    "commitment_date": "2012-10-05",
+    "commitment": {
+     "value": 63791000,
+     "raw": "63,791"
+    },
+    "contributed": {
+     "value": 66952000,
+     "raw": "66,952"
+    },
+    "distributions": {
+     "value": 106551000,
+     "raw": "106,551"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 106551000,
+     "raw": "106,551"
+    },
+    "net_irr": {
+     "value": 3.9,
+     "raw": "3.9%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Brockhurst Capital Partners",
+    "asset_class": "PE",
+    "commitment_date": "2011-08-08",
+    "commitment": {
+     "value": 5000000,
+     "raw": "5,000"
+    },
+    "contributed": {
+     "value": 4990000,
+     "raw": "4,990"
+    },
+    "distributions": {
+     "value": 10163000,
+     "raw": "10,163"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 10163000,
+     "raw": "10,163"
+    },
+    "net_irr": {
+     "value": 7.8,
+     "raw": "7.8%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Brockhurst Ventures",
+    "asset_class": "PE",
+    "commitment_date": "2013-03-20",
+    "commitment": {
+     "value": 20000000,
+     "raw": "20,000"
+    },
+    "contributed": {
+     "value": 19314000,
+     "raw": "19,314"
+    },
+    "distributions": {
+     "value": 24621000,
+     "raw": "24,621"
+    },
+    "nav": {
+     "value": 1721000,
+     "raw": "1,721"
+    },
+    "total_value": {
+     "value": 26342000,
+     "raw": "26,342"
+    },
+    "net_irr": {
+     "value": 4.1,
+     "raw": "4.1%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Calloway Senior Equity XV",
+    "asset_class": "PE",
+    "commitment_date": "2025-04-22",
+    "commitment": {
+     "value": 60000000,
+     "raw": "60,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Coldharbour Growth Partners IX",
+    "asset_class": "PE",
+    "commitment_date": "2024-10-05",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 1070000,
+     "raw": "1,070"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 1364000,
+     "raw": "1,364"
+    },
+    "total_value": {
+     "value": 1364000,
+     "raw": "1,364"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Coldharbour Ventures IV",
+    "asset_class": "PE",
+    "commitment_date": "2012-10-09",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 17007000,
+     "raw": "17,007"
+    },
+    "distributions": {
+     "value": 34525000,
+     "raw": "34,525"
+    },
+    "nav": {
+     "value": 1673000,
+     "raw": "1,673"
+    },
+    "total_value": {
+     "value": 36198000,
+     "raw": "36,198"
+    },
+    "net_irr": {
+     "value": 9.9,
+     "raw": "9.9%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Cranmore Equity Partners",
+    "asset_class": "PE",
+    "commitment_date": "2025-06-13",
+    "commitment": {
+     "value": 150000000,
+     "raw": "150,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Dalbury Buyout Fund XII",
+    "asset_class": "PE",
+    "commitment_date": "2012-07-23",
+    "commitment": {
+     "value": 30000000,
+     "raw": "30,000"
+    },
+    "contributed": {
+     "value": 28869000,
+     "raw": "28,869"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Dalbury Equity Partners IX",
+    "asset_class": "PE",
+    "commitment_date": "2015-01-06",
+    "commitment": {
+     "value": 63791000,
+     "raw": "63,791"
+    },
+    "contributed": {
+     "value": 61603000,
+     "raw": "61,603"
+    },
+    "distributions": {
+     "value": 74859000,
+     "raw": "74,859"
+    },
+    "nav": {
+     "value": 34663000,
+     "raw": "34,663"
+    },
+    "total_value": {
+     "value": 109522000,
+     "raw": "109,522"
+    },
+    "net_irr": {
+     "value": 9.4,
+     "raw": "9.4%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Dalbury Opportunities Fund",
+    "asset_class": "PE",
+    "commitment_date": "2021-02-25",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 14045000,
+     "raw": "14,045"
+    },
+    "distributions": {
+     "value": 416000,
+     "raw": "416"
+    },
+    "nav": {
+     "value": 13933000,
+     "raw": "13,933"
+    },
+    "total_value": {
+     "value": 14349000,
+     "raw": "14,349"
+    },
+    "net_irr": {
+     "value": -1.6,
+     "raw": "-1.6%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Dewsbury Hall Equity Partners XIV",
+    "asset_class": "PE",
+    "commitment_date": "2023-07-21",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 5244000,
+     "raw": "5,244"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 3035000,
+     "raw": "3,035"
+    },
+    "total_value": {
+     "value": 3035000,
+     "raw": "3,035"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Dewsbury Hall Growth Partners IX",
+    "asset_class": "PE",
+    "commitment_date": "2012-11-23",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 12262000,
+     "raw": "12,262"
+    },
+    "distributions": {
+     "value": 16746000,
+     "raw": "16,746"
+    },
+    "nav": {
+     "value": 786000,
+     "raw": "786"
+    },
+    "total_value": {
+     "value": 17532000,
+     "raw": "17,532"
+    },
+    "net_irr": {
+     "value": 3.4,
+     "raw": "3.4%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Dunstable Co-Investment Fund IX",
+    "asset_class": "PE",
+    "commitment_date": "2022-04-08",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 16791000,
+     "raw": "16,791"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 8823000,
+     "raw": "8,823"
+    },
+    "total_value": {
+     "value": 8823000,
+     "raw": "8,823"
+    },
+    "net_irr": {
+     "value": -33.5,
+     "raw": "-33.5%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Eastling Ventures VII",
+    "asset_class": "PE",
+    "commitment_date": "2016-10-27",
+    "commitment": {
+     "value": 40000000,
+     "raw": "40,000"
+    },
+    "contributed": {
+     "value": 45523000,
+     "raw": "45,523"
+    },
+    "distributions": {
+     "value": 41536000,
+     "raw": "41,536"
+    },
+    "nav": {
+     "value": 16491000,
+     "raw": "16,491"
+    },
+    "total_value": {
+     "value": 58027000,
+     "raw": "58,027"
+    },
+    "net_irr": {
+     "value": 5.7,
+     "raw": "5.7%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Edgecott Capital Partners",
+    "asset_class": "PE",
+    "commitment_date": "2015-06-28",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 12867000,
+     "raw": "12,867"
+    },
+    "distributions": {
+     "value": 17413000,
+     "raw": "17,413"
+    },
+    "nav": {
+     "value": 2253000,
+     "raw": "2,253"
+    },
+    "total_value": {
+     "value": 19666000,
+     "raw": "19,666"
+    },
+    "net_irr": {
+     "value": 6.9,
+     "raw": "6.9%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Farrowgate Capital Partners I",
+    "asset_class": "PE",
+    "commitment_date": "2023-09-22",
+    "commitment": {
+     "value": 40000000,
+     "raw": "40,000"
+    },
+    "contributed": {
+     "value": 11480000,
+     "raw": "11,480"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 15636000,
+     "raw": "15,636"
+    },
+    "total_value": {
+     "value": 15636000,
+     "raw": "15,636"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Farrowgate Growth Partners V",
+    "asset_class": "PE",
+    "commitment_date": "2011-11-13",
+    "commitment": {
+     "value": 20000000,
+     "raw": "20,000"
+    },
+    "contributed": {
+     "value": 20915000,
+     "raw": "20,915"
+    },
+    "distributions": {
+     "value": 36075000,
+     "raw": "36,075"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 36075000,
+     "raw": "36,075"
+    },
+    "net_irr": {
+     "value": 4.1,
+     "raw": "4.1%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Farrowgate Opportunities Fund XVI",
+    "asset_class": "PE",
+    "commitment_date": "2017-08-28",
+    "commitment": {
+     "value": 75000000,
+     "raw": "75,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Fennimore Growth Partners",
+    "asset_class": "PE",
+    "commitment_date": "2018-12-23",
+    "commitment": {
+     "value": 20000000,
+     "raw": "20,000"
+    },
+    "contributed": {
+     "value": 19575000,
+     "raw": "19,575"
+    },
+    "distributions": {
+     "value": 8388000,
+     "raw": "8,388"
+    },
+    "nav": {
+     "value": 17188000,
+     "raw": "17,188"
+    },
+    "total_value": {
+     "value": 25576000,
+     "raw": "25,576"
+    },
+    "net_irr": {
+     "value": 4.3,
+     "raw": "4.3%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Foxcote Buyout Fund VI",
+    "asset_class": "PE",
+    "commitment_date": "2018-07-19",
+    "commitment": {
+     "value": 100000000,
+     "raw": "100,000"
+    },
+    "contributed": {
+     "value": 106925000,
+     "raw": "106,925"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 115029000,
+     "raw": "115,029"
+    },
+    "total_value": {
+     "value": 115029000,
+     "raw": "115,029"
+    },
+    "net_irr": {
+     "value": 1.3,
+     "raw": "1.3%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Foxcote Senior Equity IX",
+    "asset_class": "PE",
+    "commitment_date": "2010-08-18",
+    "commitment": {
+     "value": 10000000,
+     "raw": "10,000"
+    },
+    "contributed": {
+     "value": 10745000,
+     "raw": "10,745"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 26415000,
+     "raw": "26,415"
+    },
+    "total_value": {
+     "value": 26415000,
+     "raw": "26,415"
+    },
+    "net_irr": {
+     "value": 8.6,
+     "raw": "8.6%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Foxcote Ventures XIV",
+    "asset_class": "PE",
+    "commitment_date": "2018-02-01",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 136650000,
+     "raw": "136,650"
+    },
+    "distributions": {
+     "value": 54916000,
+     "raw": "54,916"
+    },
+    "nav": {
+     "value": 89981000,
+     "raw": "89,981"
+    },
+    "total_value": {
+     "value": 144897000,
+     "raw": "144,897"
+    },
+    "net_irr": {
+     "value": 0.3,
+     "raw": "0.3%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Glenholm Senior Equity XII",
+    "asset_class": "PE",
+    "commitment_date": "2022-10-07",
+    "commitment": {
+     "value": 60000000,
+     "raw": "60,000"
+    },
+    "contributed": {
+     "value": 35120000,
+     "raw": "35,120"
+    },
+    "distributions": {
+     "value": 1948000,
+     "raw": "1,948"
+    },
+    "nav": {
+     "value": 20220000,
+     "raw": "20,220"
+    },
+    "total_value": {
+     "value": 22168000,
+     "raw": "22,168"
+    },
+    "net_irr": {
+     "value": -25.3,
+     "raw": "-25.3%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Grisedale Opportunities Fund III",
+    "asset_class": "PE",
+    "commitment_date": "2013-01-03",
+    "commitment": {
+     "value": 50000000,
+     "raw": "50,000"
+    },
+    "contributed": {
+     "value": 54299000,
+     "raw": "54,299"
+    },
+    "distributions": {
+     "value": 84900000,
+     "raw": "84,900"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 84900000,
+     "raw": "84,900"
+    },
+    "net_irr": {
+     "value": 5.9,
+     "raw": "5.9%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Hatherleigh Equity Partners II",
+    "asset_class": "PE",
+    "commitment_date": "2020-09-26",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 33643000,
+     "raw": "33,643"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 40297000,
+     "raw": "40,297"
+    },
+    "total_value": {
+     "value": 40297000,
+     "raw": "40,297"
+    },
+    "net_irr": {
+     "value": 6.5,
+     "raw": "6.5%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Hollisbrook Ventures IV",
+    "asset_class": "PE",
+    "commitment_date": "2014-11-01",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 12653000,
+     "raw": "12,653"
+    },
+    "distributions": {
+     "value": 16743000,
+     "raw": "16,743"
+    },
+    "nav": {
+     "value": 4791000,
+     "raw": "4,791"
+    },
+    "total_value": {
+     "value": 21534000,
+     "raw": "21,534"
+    },
+    "net_irr": {
+     "value": 5.7,
+     "raw": "5.7%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Inchcape Co-Investment Fund",
+    "asset_class": "PE",
+    "commitment_date": "2013-11-20",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Inchcape Growth Partners IX",
+    "asset_class": "PE",
+    "commitment_date": "2016-06-04",
+    "commitment": {
+     "value": 75000000,
+     "raw": "75,000"
+    },
+    "contributed": {
+     "value": 77883000,
+     "raw": "77,883"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 126249000,
+     "raw": "126,249"
+    },
+    "total_value": {
+     "value": 126249000,
+     "raw": "126,249"
+    },
+    "net_irr": {
+     "value": 8.6,
+     "raw": "8.6%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Inchcape Mid-Market Fund IV",
+    "asset_class": "PE",
+    "commitment_date": "2015-09-07",
+    "commitment": {
+     "value": 5000000,
+     "raw": "5,000"
+    },
+    "contributed": {
+     "value": 5289000,
+     "raw": "5,289"
+    },
+    "distributions": {
+     "value": 4799000,
+     "raw": "4,799"
+    },
+    "nav": {
+     "value": 707000,
+     "raw": "707"
+    },
+    "total_value": {
+     "value": 5506000,
+     "raw": "5,506"
+    },
+    "net_irr": {
+     "value": 1.9,
+     "raw": "1.9%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Inchcape Senior Equity IV",
+    "asset_class": "PE",
+    "commitment_date": "2013-03-07",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 37913000,
+     "raw": "37,913"
+    },
+    "distributions": {
+     "value": 58341000,
+     "raw": "58,341"
+    },
+    "nav": {
+     "value": 4757000,
+     "raw": "4,757"
+    },
+    "total_value": {
+     "value": 63098000,
+     "raw": "63,098"
+    },
+    "net_irr": {
+     "value": 7.5,
+     "raw": "7.5%"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Isleworth Co-Investment Fund I",
+    "asset_class": "PE",
+    "commitment_date": "2022-12-16",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 19693000,
+     "raw": "19,693"
+    },
+    "distributions": {
+     "value": 58000,
+     "raw": "58"
+    },
+    "nav": {
+     "value": 2033000,
+     "raw": "2,033"
+    },
+    "total_value": {
+     "value": 2091000,
+     "raw": "2,091"
+    },
+    "net_irr": {
+     "value": -77.8,
+     "raw": "-77.8%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Isleworth Growth Partners XV",
+    "asset_class": "PE",
+    "commitment_date": "2018-09-28",
+    "commitment": {
+     "value": 60000000,
+     "raw": "60,000"
+    },
+    "contributed": {
+     "value": 65437000,
+     "raw": "65,437"
+    },
+    "distributions": {
+     "value": 40999000,
+     "raw": "40,999"
+    },
+    "nav": {
+     "value": 50780000,
+     "raw": "50,780"
+    },
+    "total_value": {
+     "value": 91779000,
+     "raw": "91,779"
+    },
+    "net_irr": {
+     "value": 9.2,
+     "raw": "9.2%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Isleworth Opportunities Fund XI",
+    "asset_class": "PE",
+    "commitment_date": "2016-02-20",
+    "commitment": {
+     "value": 100000000,
+     "raw": "100,000"
+    },
+    "contributed": {
+     "value": 107704000,
+     "raw": "107,704"
+    },
+    "distributions": {
+     "value": 109942000,
+     "raw": "109,942"
+    },
+    "nav": {
+     "value": 36678000,
+     "raw": "36,678"
+    },
+    "total_value": {
+     "value": 146620000,
+     "raw": "146,620"
+    },
+    "net_irr": {
+     "value": 4.4,
+     "raw": "4.4%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Isleworth Ventures V",
+    "asset_class": "PE",
+    "commitment_date": "2018-12-28",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 14802000,
+     "raw": "14,802"
+    },
+    "distributions": {
+     "value": 12383000,
+     "raw": "12,383"
+    },
+    "nav": {
+     "value": 12127000,
+     "raw": "12,127"
+    },
+    "total_value": {
+     "value": 24510000,
+     "raw": "24,510"
+    },
+    "net_irr": {
+     "value": 13.1,
+     "raw": "13.1%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Juniper Vale Mid-Market Fund VII",
+    "asset_class": "PE",
+    "commitment_date": "2020-06-05",
+    "commitment": {
+     "value": 50000000,
+     "raw": "50,000"
+    },
+    "contributed": {
+     "value": 54309000,
+     "raw": "54,309"
+    },
+    "distributions": {
+     "value": 14657000,
+     "raw": "14,657"
+    },
+    "nav": {
+     "value": 25891000,
+     "raw": "25,891"
+    },
+    "total_value": {
+     "value": 40548000,
+     "raw": "40,548"
+    },
+    "net_irr": {
+     "value": -10.2,
+     "raw": "-10.2%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Kemberton Capital Partners IV",
+    "asset_class": "PE",
+    "commitment_date": "2023-10-23",
+    "commitment": {
+     "value": 100000000,
+     "raw": "100,000"
+    },
+    "contributed": {
+     "value": 35202000,
+     "raw": "35,202"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 32681000,
+     "raw": "32,681"
+    },
+    "total_value": {
+     "value": 32681000,
+     "raw": "32,681"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Lynford Mid-Market Fund",
+    "asset_class": "PE",
+    "commitment_date": "2019-10-22",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 26736000,
+     "raw": "26,736"
+    },
+    "distributions": {
+     "value": 8145000,
+     "raw": "8,145"
+    },
+    "nav": {
+     "value": 14665000,
+     "raw": "14,665"
+    },
+    "total_value": {
+     "value": 22810000,
+     "raw": "22,810"
+    },
+    "net_irr": {
+     "value": -5.3,
+     "raw": "-5.3%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Maidstone Opportunities Fund IX",
+    "asset_class": "PE",
+    "commitment_date": "2012-08-23",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 16980000,
+     "raw": "16,980"
+    },
+    "distributions": {
+     "value": 29617000,
+     "raw": "29,617"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 29617000,
+     "raw": "29,617"
+    },
+    "net_irr": {
+     "value": 8.4,
+     "raw": "8.4%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Marchbank Co-Investment Fund IV",
+    "asset_class": "PE",
+    "commitment_date": "2009-10-25",
+    "commitment": {
+     "value": 100000000,
+     "raw": "100,000"
+    },
+    "contributed": {
+     "value": 105828000,
+     "raw": "105,828"
+    },
+    "distributions": {
+     "value": 192510000,
+     "raw": "192,510"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 192510000,
+     "raw": "192,510"
+    },
+    "net_irr": {
+     "value": 9.1,
+     "raw": "9.1%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Moorcroft Opportunities Fund II",
+    "asset_class": "PE",
+    "commitment_date": "2018-12-13",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Nantwell Mid-Market Fund XI",
+    "asset_class": "PE",
+    "commitment_date": "2023-06-03",
+    "commitment": {
+     "value": 50000000,
+     "raw": "50,000"
+    },
+    "contributed": {
+     "value": 14872000,
+     "raw": "14,872"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 13433000,
+     "raw": "13,433"
+    },
+    "total_value": {
+     "value": 13433000,
+     "raw": "13,433"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Netherby Capital Partners",
+    "asset_class": "PE",
+    "commitment_date": "2015-12-15",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 11676000,
+     "raw": "11,676"
+    },
+    "distributions": {
+     "value": 11338000,
+     "raw": "11,338"
+    },
+    "nav": {
+     "value": 2674000,
+     "raw": "2,674"
+    },
+    "total_value": {
+     "value": 14012000,
+     "raw": "14,012"
+    },
+    "net_irr": {
+     "value": 2.0,
+     "raw": "2.0%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Netherby Co-Investment Fund XII",
+    "asset_class": "PE",
+    "commitment_date": "2021-06-03",
+    "commitment": {
+     "value": 50000000,
+     "raw": "50,000"
+    },
+    "contributed": {
+     "value": 40840000,
+     "raw": "40,840"
+    },
+    "distributions": {
+     "value": 6494000,
+     "raw": "6,494"
+    },
+    "nav": {
+     "value": 51616000,
+     "raw": "51,616"
+    },
+    "total_value": {
+     "value": 58110000,
+     "raw": "58,110"
+    },
+    "net_irr": {
+     "value": 15.4,
+     "raw": "15.4%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Northwick Capital Partners II",
+    "asset_class": "PE",
+    "commitment_date": "2010-12-07",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 37643000,
+     "raw": "37,643"
+    },
+    "distributions": {
+     "value": 51141000,
+     "raw": "51,141"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 51141000,
+     "raw": "51,141"
+    },
+    "net_irr": {
+     "value": 2.1,
+     "raw": "2.1%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Ottery Mid-Market Fund",
+    "asset_class": "PE",
+    "commitment_date": "2021-10-21",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 12511000,
+     "raw": "12,511"
+    },
+    "distributions": {
+     "value": 2644000,
+     "raw": "2,644"
+    },
+    "nav": {
+     "value": 13204000,
+     "raw": "13,204"
+    },
+    "total_value": {
+     "value": 15848000,
+     "raw": "15,848"
+    },
+    "net_irr": {
+     "value": 10.8,
+     "raw": "10.8%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Overcombe Capital Partners",
+    "asset_class": "PE",
+    "commitment_date": "2019-06-14",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 12234000,
+     "raw": "12,234"
+    },
+    "distributions": {
+     "value": 3537000,
+     "raw": "3,537"
+    },
+    "nav": {
+     "value": 9660000,
+     "raw": "9,660"
+    },
+    "total_value": {
+     "value": 13197000,
+     "raw": "13,197"
+    },
+    "net_irr": {
+     "value": 1.8,
+     "raw": "1.8%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Pennick Capital Partners XV",
+    "asset_class": "PE",
+    "commitment_date": "2021-01-09",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 14295000,
+     "raw": "14,295"
+    },
+    "distributions": {
+     "value": 3584000,
+     "raw": "3,584"
+    },
+    "nav": {
+     "value": 8817000,
+     "raw": "8,817"
+    },
+    "total_value": {
+     "value": 12401000,
+     "raw": "12,401"
+    },
+    "net_irr": {
+     "value": -5.3,
+     "raw": "-5.3%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Pickwell Equity Partners V",
+    "asset_class": "PE",
+    "commitment_date": "2023-05-22",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 5544000,
+     "raw": "5,544"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 4305000,
+     "raw": "4,305"
+    },
+    "total_value": {
+     "value": 4305000,
+     "raw": "4,305"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Polgarth Buyout Fund VIII",
+    "asset_class": "PE",
+    "commitment_date": "2009-11-14",
+    "commitment": {
+     "value": 10000000,
+     "raw": "10,000"
+    },
+    "contributed": {
+     "value": 10006000,
+     "raw": "10,006"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 22222000,
+     "raw": "22,222"
+    },
+    "total_value": {
+     "value": 22222000,
+     "raw": "22,222"
+    },
+    "net_irr": {
+     "value": 7.7,
+     "raw": "7.7%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Quarrington Growth Partners VI",
+    "asset_class": "PE",
+    "commitment_date": "2015-05-08",
+    "commitment": {
+     "value": 75000000,
+     "raw": "75,000"
+    },
+    "contributed": {
+     "value": 78301000,
+     "raw": "78,301"
+    },
+    "distributions": {
+     "value": 92625000,
+     "raw": "92,625"
+    },
+    "nav": {
+     "value": 22539000,
+     "raw": "22,539"
+    },
+    "total_value": {
+     "value": 115164000,
+     "raw": "115,164"
+    },
+    "net_irr": {
+     "value": 4.0,
+     "raw": "4.0%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Rushmere Co-Investment Fund",
+    "asset_class": "PE",
+    "commitment_date": "2016-03-15",
+    "commitment": {
+     "value": 150000000,
+     "raw": "150,000"
+    },
+    "contributed": {
+     "value": 155112000,
+     "raw": "155,112"
+    },
+    "distributions": {
+     "value": 206054000,
+     "raw": "206,054"
+    },
+    "nav": {
+     "value": 114641000,
+     "raw": "114,641"
+    },
+    "total_value": {
+     "value": 320695000,
+     "raw": "320,695"
+    },
+    "net_irr": {
+     "value": 15.1,
+     "raw": "15.1%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Saltcote Growth Partners XIV",
+    "asset_class": "PE",
+    "commitment_date": "2012-08-10",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 15243000,
+     "raw": "15,243"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 25081000,
+     "raw": "25,081"
+    },
+    "total_value": {
+     "value": 25081000,
+     "raw": "25,081"
+    },
+    "net_irr": {
+     "value": 6.8,
+     "raw": "6.8%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Stonecastle Ventures XII",
+    "asset_class": "PE",
+    "commitment_date": "2020-05-22",
+    "commitment": {
+     "value": 60000000,
+     "raw": "60,000"
+    },
+    "contributed": {
+     "value": 64543000,
+     "raw": "64,543"
+    },
+    "distributions": {
+     "value": 8506000,
+     "raw": "8,506"
+    },
+    "nav": {
+     "value": 65192000,
+     "raw": "65,192"
+    },
+    "total_value": {
+     "value": 73698000,
+     "raw": "73,698"
+    },
+    "net_irr": {
+     "value": 5.5,
+     "raw": "5.5%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Ullesthorpe Buyout Fund V",
+    "asset_class": "PE",
+    "commitment_date": "2015-06-18",
+    "commitment": {
+     "value": 100000000,
+     "raw": "100,000"
+    },
+    "contributed": {
+     "value": 115348000,
+     "raw": "115,348"
+    },
+    "distributions": {
+     "value": 164101000,
+     "raw": "164,101"
+    },
+    "nav": {
+     "value": 14469000,
+     "raw": "14,469"
+    },
+    "total_value": {
+     "value": 178570000,
+     "raw": "178,570"
+    },
+    "net_irr": {
+     "value": 9.0,
+     "raw": "9.0%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Varrow Co-Investment Fund",
+    "asset_class": "PE",
+    "commitment_date": "2020-04-22",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 22345000,
+     "raw": "22,345"
+    },
+    "distributions": {
+     "value": 8097000,
+     "raw": "8,097"
+    },
+    "nav": {
+     "value": 23481000,
+     "raw": "23,481"
+    },
+    "total_value": {
+     "value": 31578000,
+     "raw": "31,578"
+    },
+    "net_irr": {
+     "value": 11.4,
+     "raw": "11.4%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Varrow Senior Equity XV",
+    "asset_class": "PE",
+    "commitment_date": "2021-05-17",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 17592000,
+     "raw": "17,592"
+    },
+    "distributions": {
+     "value": 1734000,
+     "raw": "1,734"
+    },
+    "nav": {
+     "value": 15616000,
+     "raw": "15,616"
+    },
+    "total_value": {
+     "value": 17350000,
+     "raw": "17,350"
+    },
+    "net_irr": {
+     "value": -3.6,
+     "raw": "-3.6%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Wilmcote Co-Investment Fund VI",
+    "asset_class": "PE",
+    "commitment_date": "2012-01-15",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 13748000,
+     "raw": "13,748"
+    },
+    "distributions": {
+     "value": 25172000,
+     "raw": "25,172"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 25172000,
+     "raw": "25,172"
+    },
+    "net_irr": {
+     "value": 9.3,
+     "raw": "9.3%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Wraxall Capital Partners II",
+    "asset_class": "PE",
+    "commitment_date": "2017-12-26",
+    "commitment": {
+     "value": 20000000,
+     "raw": "20,000"
+    },
+    "contributed": {
+     "value": 22862000,
+     "raw": "22,862"
+    },
+    "distributions": {
+     "value": 12037000,
+     "raw": "12,037"
+    },
+    "nav": {
+     "value": 14227000,
+     "raw": "14,227"
+    },
+    "total_value": {
+     "value": 26264000,
+     "raw": "26,264"
+    },
+    "net_irr": {
+     "value": 5.2,
+     "raw": "5.2%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Yardley Mill Ventures",
+    "asset_class": "PE",
+    "commitment_date": "2011-08-26",
+    "commitment": {
+     "value": 150000000,
+     "raw": "150,000"
+    },
+    "contributed": {
+     "value": 163931000,
+     "raw": "163,931"
+    },
+    "distributions": {
+     "value": 305279000,
+     "raw": "305,279"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 305279000,
+     "raw": "305,279"
+    },
+    "net_irr": {
+     "value": 6.0,
+     "raw": "6.0%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Coldharbour Property Fund",
+    "asset_class": "RE",
+    "commitment_date": "2011-10-23",
+    "commitment": {
+     "value": 75000000,
+     "raw": "75,000"
+    },
+    "contributed": {
+     "value": 81335000,
+     "raw": "81,335"
+    },
+    "distributions": {
+     "value": 162658000,
+     "raw": "162,658"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 162658000,
+     "raw": "162,658"
+    },
+    "net_irr": {
+     "value": 10.0,
+     "raw": "10.0%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Dalbury Real Estate Partners X",
+    "asset_class": "RE",
+    "commitment_date": "2019-04-22",
+    "commitment": {
+     "value": 40000000,
+     "raw": "40,000"
+    },
+    "contributed": {
+     "value": 45540000,
+     "raw": "45,540"
+    },
+    "distributions": {
+     "value": 24464000,
+     "raw": "24,464"
+    },
+    "nav": {
+     "value": 29716000,
+     "raw": "29,716"
+    },
+    "total_value": {
+     "value": 54180000,
+     "raw": "54,180"
+    },
+    "net_irr": {
+     "value": 5.6,
+     "raw": "5.6%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Dewsbury Hall Realty Income Fund IV",
+    "asset_class": "RE",
+    "commitment_date": "2021-02-24",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Dunstable Property Fund XI",
+    "asset_class": "RE",
+    "commitment_date": "2024-01-26",
+    "commitment": {
+     "value": 150000000,
+     "raw": "150,000"
+    },
+    "contributed": {
+     "value": 22737000,
+     "raw": "22,737"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 13293000,
+     "raw": "13,293"
+    },
+    "total_value": {
+     "value": 13293000,
+     "raw": "13,293"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Elmridge Realty Income Fund",
+    "asset_class": "RE",
+    "commitment_date": "2019-05-07",
+    "commitment": {
+     "value": 150000000,
+     "raw": "150,000"
+    },
+    "contributed": {
+     "value": 153726000,
+     "raw": "153,726"
+    },
+    "distributions": {
+     "value": 96814000,
+     "raw": "96,814"
+    },
+    "nav": {
+     "value": 179413000,
+     "raw": "179,413"
+    },
+    "total_value": {
+     "value": 276227000,
+     "raw": "276,227"
+    },
+    "net_irr": {
+     "value": 17.9,
+     "raw": "17.9%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Farrowgate Property Fund V",
+    "asset_class": "RE",
+    "commitment_date": "2016-02-04",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 36493000,
+     "raw": "36,493"
+    },
+    "distributions": {
+     "value": 46317000,
+     "raw": "46,317"
+    },
+    "nav": {
+     "value": 13645000,
+     "raw": "13,645"
+    },
+    "total_value": {
+     "value": 59962000,
+     "raw": "59,962"
+    },
+    "net_irr": {
+     "value": 8.6,
+     "raw": "8.6%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Grisedale Real Estate Opportunity Fund VII",
+    "asset_class": "RE",
+    "commitment_date": "2015-05-02",
+    "commitment": {
+     "value": 5000000,
+     "raw": "5,000"
+    },
+    "contributed": {
+     "value": 5349000,
+     "raw": "5,349"
+    },
+    "distributions": {
+     "value": 5698000,
+     "raw": "5,698"
+    },
+    "nav": {
+     "value": 1947000,
+     "raw": "1,947"
+    },
+    "total_value": {
+     "value": 7645000,
+     "raw": "7,645"
+    },
+    "net_irr": {
+     "value": 5.3,
+     "raw": "5.3%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Hatherleigh Realty Income Fund",
+    "asset_class": "RE",
+    "commitment_date": "2016-03-14",
+    "commitment": {
+     "value": 20000000,
+     "raw": "20,000"
+    },
+    "contributed": {
+     "value": 21787000,
+     "raw": "21,787"
+    },
+    "distributions": {
+     "value": 20199000,
+     "raw": "20,199"
+    },
+    "nav": {
+     "value": 10540000,
+     "raw": "10,540"
+    },
+    "total_value": {
+     "value": 30739000,
+     "raw": "30,739"
+    },
+    "net_irr": {
+     "value": 5.8,
+     "raw": "5.8%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Hatherleigh Realty Income Fund IX",
+    "asset_class": "RE",
+    "commitment_date": "2014-11-20",
+    "commitment": {
+     "value": 5000000,
+     "raw": "5,000"
+    },
+    "contributed": {
+     "value": 4815000,
+     "raw": "4,815"
+    },
+    "distributions": {
+     "value": 3682000,
+     "raw": "3,682"
+    },
+    "nav": {
+     "value": 949000,
+     "raw": "949"
+    },
+    "total_value": {
+     "value": 4631000,
+     "raw": "4,631"
+    },
+    "net_irr": {
+     "value": 1.1,
+     "raw": "1.1%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Kettering Row Real Estate Partners X",
+    "asset_class": "RE",
+    "commitment_date": "2014-10-22",
+    "commitment": {
+     "value": 5000000,
+     "raw": "5,000"
+    },
+    "contributed": {
+     "value": 5752000,
+     "raw": "5,752"
+    },
+    "distributions": {
+     "value": 7413000,
+     "raw": "7,413"
+    },
+    "nav": {
+     "value": 286000,
+     "raw": "286"
+    },
+    "total_value": {
+     "value": 7699000,
+     "raw": "7,699"
+    },
+    "net_irr": {
+     "value": 3.5,
+     "raw": "3.5%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Kilnsey Property Fund II",
+    "asset_class": "RE",
+    "commitment_date": "2022-08-02",
+    "commitment": {
+     "value": 20000000,
+     "raw": "20,000"
+    },
+    "contributed": {
+     "value": 12790000,
+     "raw": "12,790"
+    },
+    "distributions": {
+     "value": 2394000,
+     "raw": "2,394"
+    },
+    "nav": {
+     "value": 15981000,
+     "raw": "15,981"
+    },
+    "total_value": {
+     "value": 18375000,
+     "raw": "18,375"
+    },
+    "net_irr": {
+     "value": 24.1,
+     "raw": "24.1%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Kilnsey Real Estate Partners III",
+    "asset_class": "RE",
+    "commitment_date": "2012-11-17",
+    "commitment": {
+     "value": 150000000,
+     "raw": "150,000"
+    },
+    "contributed": {
+     "value": 165200000,
+     "raw": "165,200"
+    },
+    "distributions": {
+     "value": 269853000,
+     "raw": "269,853"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 269853000,
+     "raw": "269,853"
+    },
+    "net_irr": {
+     "value": 5.4,
+     "raw": "5.4%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Lowther Real Estate Partners",
+    "asset_class": "RE",
+    "commitment_date": "2025-06-19",
+    "commitment": {
+     "value": 30000000,
+     "raw": "30,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Lynford Real Estate Partners",
+    "asset_class": "RE",
+    "commitment_date": "2018-08-13",
+    "commitment": {
+     "value": 10000000,
+     "raw": "10,000"
+    },
+    "contributed": {
+     "value": 10424000,
+     "raw": "10,424"
+    },
+    "distributions": {
+     "value": 4598000,
+     "raw": "4,598"
+    },
+    "nav": {
+     "value": 9735000,
+     "raw": "9,735"
+    },
+    "total_value": {
+     "value": 14333000,
+     "raw": "14,333"
+    },
+    "net_irr": {
+     "value": 11.4,
+     "raw": "11.4%"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Maidstone Property Fund XVI",
+    "asset_class": "RE",
+    "commitment_date": "2018-02-01",
+    "commitment": {
+     "value": 40000000,
+     "raw": "40,000"
+    },
+    "contributed": {
+     "value": 42730000,
+     "raw": "42,730"
+    },
+    "distributions": {
+     "value": 23908000,
+     "raw": "23,908"
+    },
+    "nav": {
+     "value": 28361000,
+     "raw": "28,361"
+    },
+    "total_value": {
+     "value": 52269000,
+     "raw": "52,269"
+    },
+    "net_irr": {
+     "value": 2.2,
+     "raw": "2.2%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Pennick Real Estate Partners V",
+    "asset_class": "RE",
+    "commitment_date": "2017-08-04",
+    "commitment": {
+     "value": 40000000,
+     "raw": "40,000"
+    },
+    "contributed": {
+     "value": 38786000,
+     "raw": "38,786"
+    },
+    "distributions": {
+     "value": 28949000,
+     "raw": "28,949"
+    },
+    "nav": {
+     "value": 32707000,
+     "raw": "32,707"
+    },
+    "total_value": {
+     "value": 61656000,
+     "raw": "61,656"
+    },
+    "net_irr": {
+     "value": 9.0,
+     "raw": "9.0%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Saltcote Property Fund VII",
+    "asset_class": "RE",
+    "commitment_date": "2025-05-08",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Stonecastle Real Estate Partners XII",
+    "asset_class": "RE",
+    "commitment_date": "2023-07-18",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 6059000,
+     "raw": "6,059"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 4490000,
+     "raw": "4,490"
+    },
+    "total_value": {
+     "value": 4490000,
+     "raw": "4,490"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Tidewell Realty Income Fund VIII",
+    "asset_class": "RE",
+    "commitment_date": "2020-04-10",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 24664000,
+     "raw": "24,664"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 19984000,
+     "raw": "19,984"
+    },
+    "total_value": {
+     "value": 19984000,
+     "raw": "19,984"
+    },
+    "net_irr": {
+     "value": -7.6,
+     "raw": "-7.6%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Upton Ferris Real Estate Opportunity Fund XV",
+    "asset_class": "RE",
+    "commitment_date": "2018-12-09",
+    "commitment": {
+     "value": 100000000,
+     "raw": "100,000"
+    },
+    "contributed": {
+     "value": 92950000,
+     "raw": "92,950"
+    },
+    "distributions": {
+     "value": 44853000,
+     "raw": "44,853"
+    },
+    "nav": {
+     "value": 54248000,
+     "raw": "54,248"
+    },
+    "total_value": {
+     "value": 99101000,
+     "raw": "99,101"
+    },
+    "net_irr": {
+     "value": 1.4,
+     "raw": "1.4%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Upton Ferris Realty Income Fund II",
+    "asset_class": "RE",
+    "commitment_date": "2012-01-26",
+    "commitment": {
+     "value": 5000000,
+     "raw": "5,000"
+    },
+    "contributed": {
+     "value": 5583000,
+     "raw": "5,583"
+    },
+    "distributions": {
+     "value": 3681000,
+     "raw": "3,681"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 3681000,
+     "raw": "3,681"
+    },
+    "net_irr": {
+     "value": -6.6,
+     "raw": "-6.6%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Wilmcote Realty Income Fund VIII",
+    "asset_class": "RE",
+    "commitment_date": "2024-03-09",
+    "commitment": {
+     "value": 50000000,
+     "raw": "50,000"
+    },
+    "contributed": {
+     "value": 9630000,
+     "raw": "9,630"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 6695000,
+     "raw": "6,695"
+    },
+    "total_value": {
+     "value": 6695000,
+     "raw": "6,695"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Brackwater Infrastructure Partners XI",
+    "asset_class": "IN",
+    "commitment_date": "2009-06-01",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 113659000,
+     "raw": "113,659"
+    },
+    "distributions": {
+     "value": 187163000,
+     "raw": "187,163"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 187163000,
+     "raw": "187,163"
+    },
+    "net_irr": {
+     "value": 5.8,
+     "raw": "5.8%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Calloway Energy Transition Partners XV",
+    "asset_class": "IN",
+    "commitment_date": "2014-06-09",
+    "commitment": {
+     "value": 75000000,
+     "raw": "75,000"
+    },
+    "contributed": {
+     "value": 75787000,
+     "raw": "75,787"
+    },
+    "distributions": {
+     "value": 102878000,
+     "raw": "102,878"
+    },
+    "nav": {
+     "value": 3815000,
+     "raw": "3,815"
+    },
+    "total_value": {
+     "value": 106693000,
+     "raw": "106,693"
+    },
+    "net_irr": {
+     "value": 5.3,
+     "raw": "5.3%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Calloway Infrastructure Fund XI",
+    "asset_class": "IN",
+    "commitment_date": "2019-06-25",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 24440000,
+     "raw": "24,440"
+    },
+    "distributions": {
+     "value": 5463000,
+     "raw": "5,463"
+    },
+    "nav": {
+     "value": 12950000,
+     "raw": "12,950"
+    },
+    "total_value": {
+     "value": 18413000,
+     "raw": "18,413"
+    },
+    "net_irr": {
+     "value": -9.5,
+     "raw": "-9.5%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Dunstable Energy Transition Partners II",
+    "asset_class": "IN",
+    "commitment_date": "2011-04-19",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 33092000,
+     "raw": "33,092"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 58942000,
+     "raw": "58,942"
+    },
+    "total_value": {
+     "value": 58942000,
+     "raw": "58,942"
+    },
+    "net_irr": {
+     "value": 10.1,
+     "raw": "10.1%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Edgecott Infrastructure Partners",
+    "asset_class": "IN",
+    "commitment_date": "2009-05-12",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 27021000,
+     "raw": "27,021"
+    },
+    "distributions": {
+     "value": 54781000,
+     "raw": "54,781"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 54781000,
+     "raw": "54,781"
+    },
+    "net_irr": {
+     "value": 8.5,
+     "raw": "8.5%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Hatherleigh Infrastructure Fund II",
+    "asset_class": "IN",
+    "commitment_date": "2021-11-12",
+    "commitment": {
+     "value": 10000000,
+     "raw": "10,000"
+    },
+    "contributed": {
+     "value": 6711000,
+     "raw": "6,711"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 5921000,
+     "raw": "5,921"
+    },
+    "total_value": {
+     "value": 5921000,
+     "raw": "5,921"
+    },
+    "net_irr": {
+     "value": -5.0,
+     "raw": "-5.0%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Inchcape Infrastructure Partners",
+    "asset_class": "IN",
+    "commitment_date": "2012-11-18",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 140568000,
+     "raw": "140,568"
+    },
+    "distributions": {
+     "value": 230317000,
+     "raw": "230,317"
+    },
+    "nav": {
+     "value": 8198000,
+     "raw": "8,198"
+    },
+    "total_value": {
+     "value": 238515000,
+     "raw": "238,515"
+    },
+    "net_irr": {
+     "value": 7.3,
+     "raw": "7.3%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Isleworth Energy Transition Partners XVI",
+    "asset_class": "IN",
+    "commitment_date": "2018-08-04",
+    "commitment": {
+     "value": 75000000,
+     "raw": "75,000"
+    },
+    "contributed": {
+     "value": 83231000,
+     "raw": "83,231"
+    },
+    "distributions": {
+     "value": 65231000,
+     "raw": "65,231"
+    },
+    "nav": {
+     "value": 52092000,
+     "raw": "52,092"
+    },
+    "total_value": {
+     "value": 117323000,
+     "raw": "117,323"
+    },
+    "net_irr": {
+     "value": 8.5,
+     "raw": "8.5%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Isleworth Infrastructure Fund III",
+    "asset_class": "IN",
+    "commitment_date": "2015-02-07",
+    "commitment": {
+     "value": 5000000,
+     "raw": "5,000"
+    },
+    "contributed": {
+     "value": 4964000,
+     "raw": "4,964"
+    },
+    "distributions": {
+     "value": 8287000,
+     "raw": "8,287"
+    },
+    "nav": {
+     "value": 965000,
+     "raw": "965"
+    },
+    "total_value": {
+     "value": 9252000,
+     "raw": "9,252"
+    },
+    "net_irr": {
+     "value": 9.9,
+     "raw": "9.9%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Isleworth Infrastructure Partners XIV",
+    "asset_class": "IN",
+    "commitment_date": "2019-05-02",
+    "commitment": {
+     "value": 150000000,
+     "raw": "150,000"
+    },
+    "contributed": {
+     "value": 139063000,
+     "raw": "139,063"
+    },
+    "distributions": {
+     "value": 72025000,
+     "raw": "72,025"
+    },
+    "nav": {
+     "value": 71735000,
+     "raw": "71,735"
+    },
+    "total_value": {
+     "value": 143760000,
+     "raw": "143,760"
+    },
+    "net_irr": {
+     "value": 2.2,
+     "raw": "2.2%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Kemberton Infrastructure Fund",
+    "asset_class": "IN",
+    "commitment_date": "2012-07-09",
+    "commitment": {
+     "value": 75000000,
+     "raw": "75,000"
+    },
+    "contributed": {
+     "value": 77158000,
+     "raw": "77,158"
+    },
+    "distributions": {
+     "value": 124364000,
+     "raw": "124,364"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 124364000,
+     "raw": "124,364"
+    },
+    "net_irr": {
+     "value": 7.0,
+     "raw": "7.0%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Larchmont Infrastructure Fund",
+    "asset_class": "IN",
+    "commitment_date": "2019-02-19",
+    "commitment": {
+     "value": 60000000,
+     "raw": "60,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Maidstone Energy Transition Partners",
+    "asset_class": "IN",
+    "commitment_date": "2013-12-27",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 128146000,
+     "raw": "128,146"
+    },
+    "distributions": {
+     "value": 124664000,
+     "raw": "124,664"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 124664000,
+     "raw": "124,664"
+    },
+    "net_irr": {
+     "value": 1.2,
+     "raw": "1.2%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Moorcroft Infrastructure Fund IV",
+    "asset_class": "IN",
+    "commitment_date": "2020-02-12",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 115800000,
+     "raw": "115,800"
+    },
+    "distributions": {
+     "value": 21512000,
+     "raw": "21,512"
+    },
+    "nav": {
+     "value": 42671000,
+     "raw": "42,671"
+    },
+    "total_value": {
+     "value": 64183000,
+     "raw": "64,183"
+    },
+    "net_irr": {
+     "value": -17.0,
+     "raw": "-17.0%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Northwick Energy Transition Partners XII",
+    "asset_class": "IN",
+    "commitment_date": "2019-04-09",
+    "commitment": {
+     "value": 50000000,
+     "raw": "50,000"
+    },
+    "contributed": {
+     "value": 50185000,
+     "raw": "50,185"
+    },
+    "distributions": {
+     "value": 33051000,
+     "raw": "33,051"
+    },
+    "nav": {
+     "value": 38079000,
+     "raw": "38,079"
+    },
+    "total_value": {
+     "value": 71130000,
+     "raw": "71,130"
+    },
+    "net_irr": {
+     "value": 8.7,
+     "raw": "8.7%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Orchard Bay Energy Transition Partners I",
+    "asset_class": "IN",
+    "commitment_date": "2015-09-25",
+    "commitment": {
+     "value": 40000000,
+     "raw": "40,000"
+    },
+    "contributed": {
+     "value": 39771000,
+     "raw": "39,771"
+    },
+    "distributions": {
+     "value": 49874000,
+     "raw": "49,874"
+    },
+    "nav": {
+     "value": 14964000,
+     "raw": "14,964"
+    },
+    "total_value": {
+     "value": 64838000,
+     "raw": "64,838"
+    },
+    "net_irr": {
+     "value": 8.2,
+     "raw": "8.2%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Rushmere Infrastructure Partners III",
+    "asset_class": "IN",
+    "commitment_date": "2012-09-01",
+    "commitment": {
+     "value": 30000000,
+     "raw": "30,000"
+    },
+    "contributed": {
+     "value": 28534000,
+     "raw": "28,534"
+    },
+    "distributions": {
+     "value": 47923000,
+     "raw": "47,923"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 47923000,
+     "raw": "47,923"
+    },
+    "net_irr": {
+     "value": 6.2,
+     "raw": "6.2%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Stonecastle Infrastructure Partners III",
+    "asset_class": "IN",
+    "commitment_date": "2014-04-19",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 33745000,
+     "raw": "33,745"
+    },
+    "distributions": {
+     "value": 55139000,
+     "raw": "55,139"
+    },
+    "nav": {
+     "value": 952000,
+     "raw": "952"
+    },
+    "total_value": {
+     "value": 56091000,
+     "raw": "56,091"
+    },
+    "net_irr": {
+     "value": 8.6,
+     "raw": "8.6%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Wraxall Infrastructure Partners",
+    "asset_class": "IN",
+    "commitment_date": "2024-06-18",
+    "commitment": {
+     "value": 40000000,
+     "raw": "40,000"
+    },
+    "contributed": {
+     "value": 5361000,
+     "raw": "5,361"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 2274000,
+     "raw": "2,274"
+    },
+    "total_value": {
+     "value": 2274000,
+     "raw": "2,274"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Abernook Direct Lending Fund V",
+    "asset_class": "AC",
+    "commitment_date": "2012-04-24",
+    "commitment": {
+     "value": 63791000,
+     "raw": "63,791"
+    },
+    "contributed": {
+     "value": 59418000,
+     "raw": "59,418"
+    },
+    "distributions": {
+     "value": 104239000,
+     "raw": "104,239"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 104239000,
+     "raw": "104,239"
+    },
+    "net_irr": {
+     "value": 7.2,
+     "raw": "7.2%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Abernook Mezzanine Partners XII",
+    "asset_class": "AC",
+    "commitment_date": "2009-09-07",
+    "commitment": {
+     "value": 5000000,
+     "raw": "5,000"
+    },
+    "contributed": {
+     "value": 4906000,
+     "raw": "4,906"
+    },
+    "distributions": {
+     "value": 12224000,
+     "raw": "12,224"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 12224000,
+     "raw": "12,224"
+    },
+    "net_irr": {
+     "value": 10.6,
+     "raw": "10.6%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Brockhurst Mezzanine Partners XVI",
+    "asset_class": "AC",
+    "commitment_date": "2015-06-27",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 25934000,
+     "raw": "25,934"
+    },
+    "distributions": {
+     "value": 26128000,
+     "raw": "26,128"
+    },
+    "nav": {
+     "value": 9752000,
+     "raw": "9,752"
+    },
+    "total_value": {
+     "value": 35880000,
+     "raw": "35,880"
+    },
+    "net_irr": {
+     "value": 2.1,
+     "raw": "2.1%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Dalbury Direct Lending Fund III",
+    "asset_class": "AC",
+    "commitment_date": "2019-03-10",
+    "commitment": {
+     "value": 10000000,
+     "raw": "10,000"
+    },
+    "contributed": {
+     "value": 10341000,
+     "raw": "10,341"
+    },
+    "distributions": {
+     "value": 4348000,
+     "raw": "4,348"
+    },
+    "nav": {
+     "value": 5060000,
+     "raw": "5,060"
+    },
+    "total_value": {
+     "value": 9408000,
+     "raw": "9,408"
+    },
+    "net_irr": {
+     "value": -0.2,
+     "raw": "-0.2%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Dewsbury Hall Credit Opportunities Fund",
+    "asset_class": "AC",
+    "commitment_date": "2022-03-10",
+    "commitment": {
+     "value": 30000000,
+     "raw": "30,000"
+    },
+    "contributed": {
+     "value": 21395000,
+     "raw": "21,395"
+    },
+    "distributions": {
+     "value": 400000,
+     "raw": "400"
+    },
+    "nav": {
+     "value": 18308000,
+     "raw": "18,308"
+    },
+    "total_value": {
+     "value": 18708000,
+     "raw": "18,708"
+    },
+    "net_irr": {
+     "value": -8.5,
+     "raw": "-8.5%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Edgecott Credit Opportunities Fund III",
+    "asset_class": "AC",
+    "commitment_date": "2013-01-17",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 140299000,
+     "raw": "140,299"
+    },
+    "distributions": {
+     "value": 223111000,
+     "raw": "223,111"
+    },
+    "nav": {
+     "value": 8385000,
+     "raw": "8,385"
+    },
+    "total_value": {
+     "value": 231496000,
+     "raw": "231,496"
+    },
+    "net_irr": {
+     "value": 6.7,
+     "raw": "6.7%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Hatherleigh Mezzanine Partners I",
+    "asset_class": "AC",
+    "commitment_date": "2023-02-26",
+    "commitment": {
+     "value": 75000000,
+     "raw": "75,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Isleworth Senior Debt Fund I",
+    "asset_class": "AC",
+    "commitment_date": "2021-04-12",
+    "commitment": {
+     "value": 63791000,
+     "raw": "63,791"
+    },
+    "contributed": {
+     "value": 49120000,
+     "raw": "49,120"
+    },
+    "distributions": {
+     "value": 962000,
+     "raw": "962"
+    },
+    "nav": {
+     "value": 50971000,
+     "raw": "50,971"
+    },
+    "total_value": {
+     "value": 51933000,
+     "raw": "51,933"
+    },
+    "net_irr": {
+     "value": 2.3,
+     "raw": "2.3%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Ivybridge Mezzanine Partners IX",
+    "asset_class": "AC",
+    "commitment_date": "2016-01-14",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 28788000,
+     "raw": "28,788"
+    },
+    "distributions": {
+     "value": 31020000,
+     "raw": "31,020"
+    },
+    "nav": {
+     "value": 8437000,
+     "raw": "8,437"
+    },
+    "total_value": {
+     "value": 39457000,
+     "raw": "39,457"
+    },
+    "net_irr": {
+     "value": 4.1,
+     "raw": "4.1%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Juniper Vale Direct Lending Fund IV",
+    "asset_class": "AC",
+    "commitment_date": "2013-09-05",
+    "commitment": {
+     "value": 30000000,
+     "raw": "30,000"
+    },
+    "contributed": {
+     "value": 28704000,
+     "raw": "28,704"
+    },
+    "distributions": {
+     "value": 33785000,
+     "raw": "33,785"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 33785000,
+     "raw": "33,785"
+    },
+    "net_irr": {
+     "value": 1.9,
+     "raw": "1.9%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Kilnsey Credit Opportunities Fund",
+    "asset_class": "AC",
+    "commitment_date": "2021-11-21",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 9706000,
+     "raw": "9,706"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 8282000,
+     "raw": "8,282"
+    },
+    "total_value": {
+     "value": 8282000,
+     "raw": "8,282"
+    },
+    "net_irr": {
+     "value": -7.0,
+     "raw": "-7.0%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Larchmont Mezzanine Partners IV",
+    "asset_class": "AC",
+    "commitment_date": "2015-08-12",
+    "commitment": {
+     "value": 75000000,
+     "raw": "75,000"
+    },
+    "contributed": {
+     "value": 76939000,
+     "raw": "76,939"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 95974000,
+     "raw": "95,974"
+    },
+    "total_value": {
+     "value": 95974000,
+     "raw": "95,974"
+    },
+    "net_irr": {
+     "value": 3.6,
+     "raw": "3.6%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Larchmont Mezzanine Partners VI",
+    "asset_class": "AC",
+    "commitment_date": "2022-08-08",
+    "commitment": {
+     "value": 30000000,
+     "raw": "30,000"
+    },
+    "contributed": {
+     "value": 15778000,
+     "raw": "15,778"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 9973000,
+     "raw": "9,973"
+    },
+    "total_value": {
+     "value": 9973000,
+     "raw": "9,973"
+    },
+    "net_irr": {
+     "value": -23.6,
+     "raw": "-23.6%"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "fund_name": "Northwick Credit Opportunities Fund XIV",
+    "asset_class": "AC",
+    "commitment_date": "2025-05-13",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 0,
+     "raw": "-"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Northwick Mezzanine Partners VI",
+    "asset_class": "AC",
+    "commitment_date": "2020-11-14",
+    "commitment": {
+     "value": 100000000,
+     "raw": "100,000"
+    },
+    "contributed": {
+     "value": 87480000,
+     "raw": "87,480"
+    },
+    "distributions": {
+     "value": 2787000,
+     "raw": "2,787"
+    },
+    "nav": {
+     "value": 76040000,
+     "raw": "76,040"
+    },
+    "total_value": {
+     "value": 78827000,
+     "raw": "78,827"
+    },
+    "net_irr": {
+     "value": -3.3,
+     "raw": "-3.3%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Pennick Senior Debt Fund IV",
+    "asset_class": "AC",
+    "commitment_date": "2024-12-19",
+    "commitment": {
+     "value": 5000000,
+     "raw": "5,000"
+    },
+    "contributed": {
+     "value": 472000,
+     "raw": "472"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 169000,
+     "raw": "169"
+    },
+    "total_value": {
+     "value": 169000,
+     "raw": "169"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Quarrington Direct Lending Fund",
+    "asset_class": "AC",
+    "commitment_date": "2020-06-12",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 10605000,
+     "raw": "10,605"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 13940000,
+     "raw": "13,940"
+    },
+    "total_value": {
+     "value": 13940000,
+     "raw": "13,940"
+    },
+    "net_irr": {
+     "value": 9.8,
+     "raw": "9.8%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Quarrington Senior Debt Fund I",
+    "asset_class": "AC",
+    "commitment_date": "2010-05-03",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 38679000,
+     "raw": "38,679"
+    },
+    "distributions": {
+     "value": 62328000,
+     "raw": "62,328"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 62328000,
+     "raw": "62,328"
+    },
+    "net_irr": {
+     "value": 6.0,
+     "raw": "6.0%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Redwater Senior Debt Fund XI",
+    "asset_class": "AC",
+    "commitment_date": "2012-02-26",
+    "commitment": {
+     "value": 50000000,
+     "raw": "50,000"
+    },
+    "contributed": {
+     "value": 50073000,
+     "raw": "50,073"
+    },
+    "distributions": {
+     "value": 103277000,
+     "raw": "103,277"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 103277000,
+     "raw": "103,277"
+    },
+    "net_irr": {
+     "value": 8.5,
+     "raw": "8.5%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Thrapston Mezzanine Partners XI",
+    "asset_class": "AC",
+    "commitment_date": "2023-03-01",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 13673000,
+     "raw": "13,673"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 10307000,
+     "raw": "10,307"
+    },
+    "total_value": {
+     "value": 10307000,
+     "raw": "10,307"
+    },
+    "net_irr": {
+     "value": -16.0,
+     "raw": "-16.0%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Upton Ferris Senior Debt Fund XIV",
+    "asset_class": "AC",
+    "commitment_date": "2010-04-17",
+    "commitment": {
+     "value": 10000000,
+     "raw": "10,000"
+    },
+    "contributed": {
+     "value": 9337000,
+     "raw": "9,337"
+    },
+    "distributions": {
+     "value": 19460000,
+     "raw": "19,460"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 19460000,
+     "raw": "19,460"
+    },
+    "net_irr": {
+     "value": 9.9,
+     "raw": "9.9%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Yardley Mill Mezzanine Partners I",
+    "asset_class": "AC",
+    "commitment_date": "2010-09-03",
+    "commitment": {
+     "value": 40000000,
+     "raw": "40,000"
+    },
+    "contributed": {
+     "value": 46194000,
+     "raw": "46,194"
+    },
+    "distributions": {
+     "value": 101269000,
+     "raw": "101,269"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 101269000,
+     "raw": "101,269"
+    },
+    "net_irr": {
+     "value": 8.3,
+     "raw": "8.3%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Ashcombe Agri Fund III",
+    "asset_class": "NR",
+    "commitment_date": "2016-04-23",
+    "commitment": {
+     "value": 63791000,
+     "raw": "63,791"
+    },
+    "contributed": {
+     "value": 71737000,
+     "raw": "71,737"
+    },
+    "distributions": {
+     "value": 66916000,
+     "raw": "66,916"
+    },
+    "nav": {
+     "value": 25141000,
+     "raw": "25,141"
+    },
+    "total_value": {
+     "value": 92057000,
+     "raw": "92,057"
+    },
+    "net_irr": {
+     "value": 6.6,
+     "raw": "6.6%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Coldharbour Timberland Partners IV",
+    "asset_class": "NR",
+    "commitment_date": "2013-06-16",
+    "commitment": {
+     "value": 10000000,
+     "raw": "10,000"
+    },
+    "contributed": {
+     "value": 11140000,
+     "raw": "11,140"
+    },
+    "distributions": {
+     "value": 16033000,
+     "raw": "16,033"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 16033000,
+     "raw": "16,033"
+    },
+    "net_irr": {
+     "value": 3.7,
+     "raw": "3.7%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Fennimore Agri Fund IX",
+    "asset_class": "NR",
+    "commitment_date": "2025-05-24",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 1513000,
+     "raw": "1,513"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 110000,
+     "raw": "110"
+    },
+    "total_value": {
+     "value": 110000,
+     "raw": "110"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Hatherleigh Timberland Partners XI",
+    "asset_class": "NR",
+    "commitment_date": "2014-11-02",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 129687000,
+     "raw": "129,687"
+    },
+    "distributions": {
+     "value": 164637000,
+     "raw": "164,637"
+    },
+    "nav": {
+     "value": 36953000,
+     "raw": "36,953"
+    },
+    "total_value": {
+     "value": 201590000,
+     "raw": "201,590"
+    },
+    "net_irr": {
+     "value": 7.6,
+     "raw": "7.6%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Hatherleigh Timberland Partners XV",
+    "asset_class": "NR",
+    "commitment_date": "2024-06-28",
+    "commitment": {
+     "value": 15000000,
+     "raw": "15,000"
+    },
+    "contributed": {
+     "value": 1594000,
+     "raw": "1,594"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 803000,
+     "raw": "803"
+    },
+    "total_value": {
+     "value": 803000,
+     "raw": "803"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Kemberton Permanent Crops Fund XI",
+    "asset_class": "NR",
+    "commitment_date": "2019-08-11",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 131595000,
+     "raw": "131,595"
+    },
+    "distributions": {
+     "value": 57875000,
+     "raw": "57,875"
+    },
+    "nav": {
+     "value": 127171000,
+     "raw": "127,171"
+    },
+    "total_value": {
+     "value": 185046000,
+     "raw": "185,046"
+    },
+    "net_irr": {
+     "value": 11.3,
+     "raw": "11.3%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Lowther Permanent Crops Fund",
+    "asset_class": "NR",
+    "commitment_date": "2009-05-21",
+    "commitment": {
+     "value": 30000000,
+     "raw": "30,000"
+    },
+    "contributed": {
+     "value": 33146000,
+     "raw": "33,146"
+    },
+    "distributions": {
+     "value": 70388000,
+     "raw": "70,388"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 70388000,
+     "raw": "70,388"
+    },
+    "net_irr": {
+     "value": 8.3,
+     "raw": "8.3%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Maidstone Permanent Crops Fund XIV",
+    "asset_class": "NR",
+    "commitment_date": "2012-09-04",
+    "commitment": {
+     "value": 12050000,
+     "raw": "12,050"
+    },
+    "contributed": {
+     "value": 12841000,
+     "raw": "12,841"
+    },
+    "distributions": {
+     "value": 22798000,
+     "raw": "22,798"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 22798000,
+     "raw": "22,798"
+    },
+    "net_irr": {
+     "value": 10.7,
+     "raw": "10.7%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Orchard Bay Permanent Crops Fund V",
+    "asset_class": "NR",
+    "commitment_date": "2009-06-10",
+    "commitment": {
+     "value": 122000000,
+     "raw": "122,000"
+    },
+    "contributed": {
+     "value": 126250000,
+     "raw": "126,250"
+    },
+    "distributions": {
+     "value": 334552000,
+     "raw": "334,552"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 334552000,
+     "raw": "334,552"
+    },
+    "net_irr": {
+     "value": 12.2,
+     "raw": "12.2%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Overcombe Agri Fund VII",
+    "asset_class": "NR",
+    "commitment_date": "2009-06-01",
+    "commitment": {
+     "value": 10000000,
+     "raw": "10,000"
+    },
+    "contributed": {
+     "value": 10987000,
+     "raw": "10,987"
+    },
+    "distributions": {
+     "value": 23761000,
+     "raw": "23,761"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 23761000,
+     "raw": "23,761"
+    },
+    "net_irr": {
+     "value": 8.3,
+     "raw": "8.3%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Redwater Agri Fund VII",
+    "asset_class": "NR",
+    "commitment_date": "2022-04-21",
+    "commitment": {
+     "value": 60000000,
+     "raw": "60,000"
+    },
+    "contributed": {
+     "value": 34858000,
+     "raw": "34,858"
+    },
+    "distributions": {
+     "value": 1903000,
+     "raw": "1,903"
+    },
+    "nav": {
+     "value": 41138000,
+     "raw": "41,138"
+    },
+    "total_value": {
+     "value": 43041000,
+     "raw": "43,041"
+    },
+    "net_irr": {
+     "value": 11.1,
+     "raw": "11.1%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Tidewell Permanent Crops Fund VII",
+    "asset_class": "NR",
+    "commitment_date": "2010-09-15",
+    "commitment": {
+     "value": 40000000,
+     "raw": "40,000"
+    },
+    "contributed": {
+     "value": 41457000,
+     "raw": "41,457"
+    },
+    "distributions": {
+     "value": 104061000,
+     "raw": "104,061"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 104061000,
+     "raw": "104,061"
+    },
+    "net_irr": {
+     "value": 11.0,
+     "raw": "11.0%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Ullesthorpe Agri Fund IX",
+    "asset_class": "NR",
+    "commitment_date": "2011-05-16",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 26628000,
+     "raw": "26,628"
+    },
+    "distributions": {
+     "value": 37060000,
+     "raw": "37,060"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 37060000,
+     "raw": "37,060"
+    },
+    "net_irr": {
+     "value": 4.1,
+     "raw": "4.1%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Ullesthorpe Agri Fund VI",
+    "asset_class": "NR",
+    "commitment_date": "2021-03-07",
+    "commitment": {
+     "value": 100000000,
+     "raw": "100,000"
+    },
+    "contributed": {
+     "value": 85096000,
+     "raw": "85,096"
+    },
+    "distributions": {
+     "value": 25178000,
+     "raw": "25,178"
+    },
+    "nav": {
+     "value": 71432000,
+     "raw": "71,432"
+    },
+    "total_value": {
+     "value": 96610000,
+     "raw": "96,610"
+    },
+    "net_irr": {
+     "value": 4.5,
+     "raw": "4.5%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Upton Ferris Natural Resources Fund VII",
+    "asset_class": "NR",
+    "commitment_date": "2017-12-16",
+    "commitment": {
+     "value": 40000000,
+     "raw": "40,000"
+    },
+    "contributed": {
+     "value": 38132000,
+     "raw": "38,132"
+    },
+    "distributions": {
+     "value": 28531000,
+     "raw": "28,531"
+    },
+    "nav": {
+     "value": 23540000,
+     "raw": "23,540"
+    },
+    "total_value": {
+     "value": 52071000,
+     "raw": "52,071"
+    },
+    "net_irr": {
+     "value": 7.0,
+     "raw": "7.0%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Varrow Permanent Crops Fund",
+    "asset_class": "NR",
+    "commitment_date": "2018-04-03",
+    "commitment": {
+     "value": 35000000,
+     "raw": "35,000"
+    },
+    "contributed": {
+     "value": 39754000,
+     "raw": "39,754"
+    },
+    "distributions": {
+     "value": 23275000,
+     "raw": "23,275"
+    },
+    "nav": {
+     "value": 31012000,
+     "raw": "31,012"
+    },
+    "total_value": {
+     "value": 54287000,
+     "raw": "54,287"
+    },
+    "net_irr": {
+     "value": 8.3,
+     "raw": "8.3%"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "fund_name": "Vellacott Permanent Crops Fund II",
+    "asset_class": "NR",
+    "commitment_date": "2010-10-05",
+    "commitment": {
+     "value": 25000000,
+     "raw": "25,000"
+    },
+    "contributed": {
+     "value": 25823000,
+     "raw": "25,823"
+    },
+    "distributions": {
+     "value": 0,
+     "raw": "-"
+    },
+    "nav": {
+     "value": 0,
+     "raw": "-"
+    },
+    "total_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "NM"
+    },
+    "source": {
+     "page": 4
+    }
+   }
+  ],
+  "totals": {
+   "schedulePages": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "commitment": {
+    "value": 7387555000,
+    "raw": "7,387,555"
+   },
+   "contributed": {
+    "value": 6147982000,
+    "raw": "6,147,982"
+   },
+   "distributions": {
+    "value": 6058339000,
+    "raw": "6,058,339"
+   },
+   "nav": {
+    "value": 2947730000,
+    "raw": "2,947,730"
+   },
+   "total_value": {
+    "value": 9006069000,
+    "raw": "9,006,069"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Granite Coast Public Employees' Retirement System",
+  "period_end": "2025-06-30",
+  "accounting_method": "n/a",
+  "fund_type": "Pension plan private markets program"
+ },
+ "meta": {
+  "doc_id": "lp-06-text-long-grouped",
+  "pdf": "lp-06-text-long-grouped.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (lp_schedule.py)",
+  "seed": 6005,
+  "task": {
+   "target": "fund_positions"
+  },
+  "dimensions": {
+   "family": "lp_schedule",
+   "style": "lp_excel",
+   "layout": "summary",
+   "numfmt": "thousands_header",
+   "accounting": "n/a",
+   "gains": "realized",
+   "multi_fund": "single",
+   "target": "fund_positions",
+   "scanned": false,
+   "length": "long",
+   "flags": [
+    "dollar_col",
+    "grouped",
+    "lettered",
+    "repeat_header",
+    "rules"
+   ]
+  },
+  "edge_case": "",
+  "units": 1000,
+  "units_label": "thousands_header",
+  "currency": "USD",
+  "text_layer": true,
+  "page_count": 4,
+  "target_page_count": 4,
+  "expected_row_count": 150,
+  "visible_fields": [
+   "asset_class",
+   "commitment",
+   "commitment_date",
+   "contributed",
+   "distributions",
+   "fund_name",
+   "nav",
+   "net_irr",
+   "total_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "period_end": "2025-06-30",
+  "group_subtotals": [
+   {
+    "group": "Private Equity",
+    "rows": 70,
+    "commitment": 3317032000,
+    "contributed": 2684317000,
+    "distributions": 2427880000,
+    "nav": 1539284000,
+    "total_value": 3967164000
+   },
+   {
+    "group": "Real Estate",
+    "rows": 22,
+    "commitment": 1020000000,
+    "contributed": 786350000,
+    "distributions": 745481000,
+    "nav": 421990000,
+    "total_value": 1167471000
+   },
+   {
+    "group": "Infrastructure",
+    "rows": 19,
+    "commitment": 1218000000,
+    "contributed": 1127236000,
+    "distributions": 1182672000,
+    "nav": 313558000,
+    "total_value": 1496230000
+   },
+   {
+    "group": "Alternative Credit",
+    "rows": 22,
+    "commitment": 975682000,
+    "contributed": 727841000,
+    "distributions": 725338000,
+    "nav": 315598000,
+    "total_value": 1040936000
+   },
+   {
+    "group": "Natural Resources",
+    "rows": 17,
+    "commitment": 856841000,
+    "contributed": 822238000,
+    "distributions": 976968000,
+    "nav": 357300000,
+    "total_value": 1334268000
+   }
+  ],
+  "plan": "Granite Coast Public Employees' Retirement System"
+ }
+}

@@ -1,0 +1,845 @@
+{
+ "fund_positions": {
+  "positions": [
+   {
+    "fund_name": "Abernook Property Fund I",
+    "vintage": 2021,
+    "commitment": {
+     "value": 56739344,
+     "raw": "56,739,344"
+    },
+    "net_irr": {
+     "value": -11.4,
+     "raw": "-11.4"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ashcombe Real Estate Partners XV",
+    "vintage": 2009,
+    "commitment": {
+     "value": 79638338,
+     "raw": "79,638,338"
+    },
+    "net_irr": {
+     "value": 13.4,
+     "raw": "13.4"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Barrowdale Realty Income Fund XVI",
+    "vintage": 2022,
+    "commitment": {
+     "value": 75917417,
+     "raw": "75,917,417"
+    },
+    "net_irr": {
+     "value": -52.2,
+     "raw": "-52.2"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Coldharbour Energy Transition Partners III, L.P.",
+    "vintage": 2018,
+    "commitment": {
+     "value": 47415922,
+     "raw": "47,415,922"
+    },
+    "net_irr": {
+     "value": 1.8,
+     "raw": "1.8"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Coldharbour Opportunities Fund",
+    "vintage": 2016,
+    "commitment": {
+     "value": 31926166,
+     "raw": "31,926,166"
+    },
+    "net_irr": {
+     "value": 5.0,
+     "raw": "5.00"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Cranmore Ventures XI",
+    "vintage": 2025,
+    "commitment": {
+     "value": 45864178,
+     "raw": "45,864,178"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Dalbury Property Fund IX",
+    "vintage": 2025,
+    "commitment": {
+     "value": 42550759,
+     "raw": "42,550,759"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Dewsbury Hall Senior Debt Fund",
+    "vintage": 2024,
+    "commitment": {
+     "value": 62759803,
+     "raw": "62,759,803"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Edgecott Senior Equity IX",
+    "vintage": 2017,
+    "commitment": {
+     "value": 100198440,
+     "raw": "100,198,440"
+    },
+    "net_irr": {
+     "value": 6.1,
+     "raw": "6.1"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Elmridge Direct Lending Fund XII, L.P.",
+    "vintage": 2025,
+    "commitment": {
+     "value": 34003301,
+     "raw": "34,003,301"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Glenholm Growth Partners II, L.P.",
+    "vintage": 2014,
+    "commitment": {
+     "value": 32839846,
+     "raw": "32,839,846"
+    },
+    "net_irr": {
+     "value": 1.0,
+     "raw": "1.00"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Glenholm Infrastructure Partners IX, L.P.",
+    "vintage": 2009,
+    "commitment": {
+     "value": 11257923,
+     "raw": "11,257,923"
+    },
+    "net_irr": {
+     "value": 5.5,
+     "raw": "5.5"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Gorsefield Property Fund VII, L.P.",
+    "vintage": 2012,
+    "commitment": {
+     "value": 7044618,
+     "raw": "7,044,618"
+    },
+    "net_irr": {
+     "value": 6.3,
+     "raw": "6.3"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Grisedale Equity Partners IV, L.P.",
+    "vintage": 2013,
+    "commitment": {
+     "value": 114666268,
+     "raw": "114,666,268"
+    },
+    "net_irr": {
+     "value": 6.9,
+     "raw": "6.9"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Hatherleigh Infrastructure Fund VI",
+    "vintage": 2013,
+    "commitment": {
+     "value": 12250023,
+     "raw": "12,250,023"
+    },
+    "net_irr": {
+     "value": 4.6,
+     "raw": "4.6"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Hatherleigh Infrastructure Fund XIV",
+    "vintage": 2020,
+    "commitment": {
+     "value": 42005515,
+     "raw": "42,005,515"
+    },
+    "net_irr": {
+     "value": -0.1,
+     "raw": "-0.1"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Hollisbrook Energy Transition Partners XV",
+    "vintage": 2014,
+    "commitment": {
+     "value": 28029251,
+     "raw": "28,029,251"
+    },
+    "net_irr": {
+     "value": 6.7,
+     "raw": "6.7"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Inchcape Energy Transition Partners VII, L.P.",
+    "vintage": 2025,
+    "commitment": {
+     "value": 63211315,
+     "raw": "63,211,315"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Inchcape Energy Transition Partners XIV",
+    "vintage": 2009,
+    "commitment": {
+     "value": 14728789,
+     "raw": "14,728,789"
+    },
+    "net_irr": {
+     "value": 8.9,
+     "raw": "8.9"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Inchcape Opportunities Fund VI",
+    "vintage": 2020,
+    "commitment": {
+     "value": 4620294,
+     "raw": "4,620,294"
+    },
+    "net_irr": {
+     "value": -17.4,
+     "raw": "-17.4"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Isleworth Senior Debt Fund VII, L.P.",
+    "vintage": 2023,
+    "commitment": {
+     "value": 43847148,
+     "raw": "43,847,148"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ivybridge Real Estate Partners VI, L.P.",
+    "vintage": 2019,
+    "commitment": {
+     "value": 91994410,
+     "raw": "91,994,410"
+    },
+    "net_irr": {
+     "value": 12.0,
+     "raw": "12.00"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Kettering Row Infrastructure Partners, L.P.",
+    "vintage": 2024,
+    "commitment": {
+     "value": 25958647,
+     "raw": "25,958,647"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Kilnsey Co-Investment Fund V",
+    "vintage": 2022,
+    "commitment": {
+     "value": 47280851,
+     "raw": "47,280,851"
+    },
+    "net_irr": {
+     "value": -10.0,
+     "raw": "-10.00"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Larchmont Equity Partners",
+    "vintage": 2014,
+    "commitment": {
+     "value": 7980373,
+     "raw": "7,980,373"
+    },
+    "net_irr": {
+     "value": 5.8,
+     "raw": "5.8"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Larchmont Infrastructure Fund XI",
+    "vintage": 2018,
+    "commitment": {
+     "value": 59937219,
+     "raw": "59,937,219"
+    },
+    "net_irr": {
+     "value": 4.0,
+     "raw": "4.00"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Lynford Co-Investment Fund XVI",
+    "vintage": 2019,
+    "commitment": {
+     "value": 16454507,
+     "raw": "16,454,507"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Lynford Senior Debt Fund IX",
+    "vintage": 2022,
+    "commitment": {
+     "value": 39194142,
+     "raw": "39,194,142"
+    },
+    "net_irr": {
+     "value": -9.1,
+     "raw": "-9.1"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Netherby Real Estate Partners XVI",
+    "vintage": 2022,
+    "commitment": {
+     "value": 38568833,
+     "raw": "38,568,833"
+    },
+    "net_irr": {
+     "value": -9.3,
+     "raw": "-9.3"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Northwick Senior Equity I",
+    "vintage": 2018,
+    "commitment": {
+     "value": 56536747,
+     "raw": "56,536,747"
+    },
+    "net_irr": {
+     "value": -7.9,
+     "raw": "-7.9"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ottery Direct Lending Fund II, L.P.",
+    "vintage": 2016,
+    "commitment": {
+     "value": 62311484,
+     "raw": "62,311,484"
+    },
+    "net_irr": {
+     "value": 12.7,
+     "raw": "12.7"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ottery Infrastructure Fund XIV",
+    "vintage": 2025,
+    "commitment": {
+     "value": 26339019,
+     "raw": "26,339,019"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Overcombe Infrastructure Partners XV",
+    "vintage": 2012,
+    "commitment": {
+     "value": 25767528,
+     "raw": "25,767,528"
+    },
+    "net_irr": {
+     "value": 2.3,
+     "raw": "2.3"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Pennick Capital Partners XII, L.P.",
+    "vintage": 2016,
+    "commitment": {
+     "value": 81788141,
+     "raw": "81,788,141"
+    },
+    "net_irr": {
+     "value": 7.1,
+     "raw": "7.1"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Polgarth Senior Equity, L.P.",
+    "vintage": 2025,
+    "commitment": {
+     "value": 64366895,
+     "raw": "64,366,895"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Quarrington Mezzanine Partners XI, L.P.",
+    "vintage": 2018,
+    "commitment": {
+     "value": 25485505,
+     "raw": "25,485,505"
+    },
+    "net_irr": {
+     "value": 3.2,
+     "raw": "3.2"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Rushmere Equity Partners",
+    "vintage": 2025,
+    "commitment": {
+     "value": 161340443,
+     "raw": "161,340,443"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Saltcote Buyout Fund XV, L.P.",
+    "vintage": 2016,
+    "commitment": {
+     "value": 16431491,
+     "raw": "16,431,491"
+    },
+    "net_irr": {
+     "value": 11.1,
+     "raw": "11.1"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Thrapston Growth Partners XV, L.P.",
+    "vintage": 2012,
+    "commitment": {
+     "value": 53917530,
+     "raw": "53,917,530"
+    },
+    "net_irr": {
+     "value": 7.6,
+     "raw": "7.6"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Tidewell Equity Partners X, L.P.",
+    "vintage": 2010,
+    "commitment": {
+     "value": 60040534,
+     "raw": "60,040,534"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Ullesthorpe Senior Equity XV, L.P.",
+    "vintage": 2024,
+    "commitment": {
+     "value": 47310490,
+     "raw": "47,310,490"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Upton Ferris Credit Opportunities Fund XIV, L.P.",
+    "vintage": 2010,
+    "commitment": {
+     "value": 63299540,
+     "raw": "63,299,540"
+    },
+    "net_irr": {
+     "value": 5.2,
+     "raw": "5.2"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Upton Ferris Opportunities Fund IV, L.P.",
+    "vintage": 2020,
+    "commitment": {
+     "value": 15920842,
+     "raw": "15,920,842"
+    },
+    "net_irr": {
+     "value": 2.5,
+     "raw": "2.5"
+    },
+    "source": {
+     "page": 1
+    }
+   },
+   {
+    "fund_name": "Upton Ferris Property Fund VII",
+    "vintage": 2020,
+    "commitment": {
+     "value": 9598959,
+     "raw": "9,598,959"
+    },
+    "net_irr": {
+     "value": -15.4,
+     "raw": "-15.4"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Varrow Equity Partners XVI, L.P.",
+    "vintage": 2019,
+    "commitment": {
+     "value": 136514348,
+     "raw": "136,514,348"
+    },
+    "net_irr": {
+     "value": 7.3,
+     "raw": "7.3"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Vellacott Property Fund, L.P.",
+    "vintage": 2012,
+    "commitment": {
+     "value": 45683255,
+     "raw": "45,683,255"
+    },
+    "net_irr": {
+     "value": 8.0,
+     "raw": "8.00"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Vellacott Real Estate Opportunity Fund",
+    "vintage": 2010,
+    "commitment": {
+     "value": 17218087,
+     "raw": "17,218,087"
+    },
+    "net_irr": {
+     "value": 8.2,
+     "raw": "8.2"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Wilmcote Infrastructure Partners III, L.P.",
+    "vintage": 2023,
+    "commitment": {
+     "value": 105052009,
+     "raw": "105,052,009"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Wraxall Real Estate Partners III",
+    "vintage": 2024,
+    "commitment": {
+     "value": 31551110,
+     "raw": "31,551,110"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Yardley Mill Agri Fund XV",
+    "vintage": 2017,
+    "commitment": {
+     "value": 81386647,
+     "raw": "81,386,647"
+    },
+    "net_irr": {
+     "value": 9.9,
+     "raw": "9.9"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Yardley Mill Growth Partners V",
+    "vintage": 2023,
+    "commitment": {
+     "value": 150010801,
+     "raw": "150,010,801"
+    },
+    "net_irr": {
+     "value": null,
+     "raw": "N/A"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "fund_name": "Yardley Mill Infrastructure Fund XVI",
+    "vintage": 2019,
+    "commitment": {
+     "value": 39700781,
+     "raw": "39,700,781"
+    },
+    "net_irr": {
+     "value": 6.5,
+     "raw": "6.5"
+    },
+    "source": {
+     "page": 2
+    }
+   }
+  ],
+  "totals": {
+   "schedulePages": [
+    1,
+    2
+   ],
+   "commitment": {
+    "value": 2656455826,
+    "raw": "2,656,455,826"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Westmarch Municipal Pension Fund",
+  "period_end": "2025-03-31",
+  "accounting_method": "n/a",
+  "fund_type": "Pension plan private markets program"
+ },
+ "meta": {
+  "doc_id": "lp-04-text-performance",
+  "pdf": "lp-04-text-performance.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (lp_schedule.py)",
+  "seed": 6003,
+  "task": {
+   "target": "fund_positions"
+  },
+  "dimensions": {
+   "family": "lp_schedule",
+   "style": "lp_excel",
+   "layout": "performance",
+   "numfmt": "dollars",
+   "accounting": "n/a",
+   "gains": "realized",
+   "multi_fund": "single",
+   "target": "fund_positions",
+   "scanned": false,
+   "length": "medium",
+   "flags": [
+    "perf_target",
+    "repeat_header"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "currency": "USD",
+  "text_layer": true,
+  "page_count": 2,
+  "target_page_count": 2,
+  "expected_row_count": 52,
+  "visible_fields": [
+   "commitment",
+   "fund_name",
+   "net_irr",
+   "vintage"
+  ],
+  "page_numbering": "1-based physical page index",
+  "period_end": "2025-03-31",
+  "group_subtotals": [],
+  "plan": "Westmarch Municipal Pension Fund"
+ }
+}

@@ -23,7 +23,10 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import audited
 import dense_cn
+import lp_schedule
+import trust_portfolio
 from reportlab.lib.utils import simpleSplit
 from reportlab.pdfbase.pdfmetrics import stringWidth
 from reportlab.pdfgen import canvas
@@ -1399,7 +1402,18 @@ def make_specs(seed: int) -> list[Spec]:
              "A single crammed 6pt page SOI. The same company/instrument pair appears in several geography blocks with "
              "different amounts (identity must include context), with footnote markers on names and instruments."),
     ]
-    return specs + edge
+    gap = [
+        Spec("gap-1-scan-wide-venture-sector", {"style": "wide_typewriter", "hierarchy": "sector", "numfmt": "dollars_first",
+             "length": "short", "fund_type": "venture", "extras": "none"}, {"scan"}, seed * 100000 + base + 3),
+        Spec("gap-2-scan-classic-venture-long-millions", {"style": "classic_serif", "hierarchy": "geo_sector",
+             "numfmt": "millions", "length": "long", "fund_type": "venture", "extras": "footnotes"},
+             {"footnotes", "scan"}, seed * 100000 + base + 4),
+    ]
+    return specs + edge + gap
+
+
+FAMILIES = [(lp_schedule, lp_schedule.make_lp_specs), (trust_portfolio, trust_portfolio.make_tr_specs),
+            (audited, audited.make_au_specs)]
 
 
 def main():
@@ -1432,6 +1446,16 @@ def main():
             scan_pdf(pdf, s.seed, False, dpi=dense_cn.SCAN_DPI)
         (gtdir / f"{s.doc_id}.json").write_text(json.dumps(gt, indent=1, ensure_ascii=False))
         print(f"{s.doc_id}: {total} pages, SOI {npages}, {nrows} rows")
+    for mod, make_specs_ in FAMILIES:
+        for s in make_specs_(a.seed):
+            if a.only and a.only not in s.doc_id:
+                continue
+            pdf = out / f"{s.doc_id}.pdf"
+            gt, total, npages, nrows = mod.make_doc(s, pdf)
+            if s.dims["scanned"]:
+                scan_pdf(pdf, s.seed, False)
+            (gtdir / f"{s.doc_id}.json").write_text(json.dumps(gt, indent=1, ensure_ascii=False))
+            print(f"{s.doc_id}: {total} pages, target {npages}, {nrows} rows")
 
 
 if __name__ == "__main__":

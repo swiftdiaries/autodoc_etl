@@ -1,0 +1,1112 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Elsing Analytics, Inc.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 24202000,
+     "raw": "$24,202,000"
+    },
+    "fair_value": {
+     "value": 41702000,
+     "raw": "$41,702,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Sandon Manufacturing Co.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 14331000,
+     "raw": "14,331,000"
+    },
+    "fair_value": {
+     "value": 12598000,
+     "raw": "12,598,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Alconbury Analytics, Inc.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 2273000,
+     "raw": "2,273,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Kexby Industries Corp.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 582000,
+     "raw": "582,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Langtoft Health Partners, LLC",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 2756000,
+     "raw": "2,756,000"
+    },
+    "fair_value": {
+     "value": 3520000,
+     "raw": "3,520,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Pilsdon Holdings, Inc.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 1153000,
+     "raw": "1,153,000"
+    },
+    "fair_value": {
+     "value": 1177000,
+     "raw": "1,177,000"
+    },
+    "realized_gain_loss": {
+     "value": 88000,
+     "raw": "88,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Hinton Parva Services Group, LLC",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 2199000,
+     "raw": "2,199,000"
+    },
+    "fair_value": {
+     "value": 3127000,
+     "raw": "3,127,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Dinmore Health Partners, LLC",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 10591000,
+     "raw": "10,591,000"
+    },
+    "fair_value": {
+     "value": 12389000,
+     "raw": "12,389,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Ickwell Health Partners, LLC",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 3330000,
+     "raw": "3,330,000"
+    },
+    "fair_value": {
+     "value": 2643000,
+     "raw": "2,643,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Kexby Software, Inc.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 5588000,
+     "raw": "5,588,000"
+    },
+    "fair_value": {
+     "value": 4616000,
+     "raw": "4,616,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Pilsdon Analytics, Inc.",
+    "instrument_type": "Common stocks",
+    "total_cost": {
+     "value": 3738000,
+     "raw": "3,738,000"
+    },
+    "fair_value": {
+     "value": 4502000,
+     "raw": "4,502,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Dinmore Manufacturing Co.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 4725000,
+     "raw": "4,725,000"
+    },
+    "fair_value": {
+     "value": 9110000,
+     "raw": "9,110,000"
+    },
+    "realized_gain_loss": {
+     "value": 176000,
+     "raw": "176,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Coxwold Software, Inc.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 2192000,
+     "raw": "2,192,000"
+    },
+    "fair_value": {
+     "value": 4329000,
+     "raw": "4,329,000"
+    },
+    "realized_gain_loss": {
+     "value": 247000,
+     "raw": "247,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Dalby Industries Corp.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": -336000,
+     "raw": "(336,000)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Alconbury Analytics, Inc.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 4351000,
+     "raw": "4,351,000"
+    },
+    "fair_value": {
+     "value": 5748000,
+     "raw": "5,748,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Ripley Hythe Industries Corp.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 1382000,
+     "raw": "1,382,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Fernhill Holdings, Inc.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 7570000,
+     "raw": "7,570,000"
+    },
+    "fair_value": {
+     "value": 6792000,
+     "raw": "6,792,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Cawston Manufacturing Co.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 20826000,
+     "raw": "20,826,000"
+    },
+    "fair_value": {
+     "value": 16331000,
+     "raw": "16,331,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Alconbury Holdings, Inc.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 2319000,
+     "raw": "2,319,000"
+    },
+    "fair_value": {
+     "value": 3058000,
+     "raw": "3,058,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Dalby Manufacturing Co.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 4126000,
+     "raw": "4,126,000"
+    },
+    "fair_value": {
+     "value": 7885000,
+     "raw": "7,885,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Dinmore Holdings, Inc.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 448000,
+     "raw": "448,000"
+    },
+    "fair_value": {
+     "value": 417000,
+     "raw": "417,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Quenby Industries Corp.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 11977000,
+     "raw": "11,977,000"
+    },
+    "fair_value": {
+     "value": 17182000,
+     "raw": "17,182,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Abbotsley Services Group, LLC",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 3428000,
+     "raw": "3,428,000"
+    },
+    "fair_value": {
+     "value": 3498000,
+     "raw": "3,498,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Langtoft Services Group, LLC",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 2351000,
+     "raw": "2,351,000"
+    },
+    "fair_value": {
+     "value": 3525000,
+     "raw": "3,525,000"
+    },
+    "realized_gain_loss": {
+     "value": 206000,
+     "raw": "206,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Hethel Manufacturing Co.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 1022000,
+     "raw": "1,022,000"
+    },
+    "fair_value": {
+     "value": 1461000,
+     "raw": "1,461,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Dinmore Industries Corp.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 7496000,
+     "raw": "7,496,000"
+    },
+    "fair_value": {
+     "value": 6590000,
+     "raw": "6,590,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Quenby Holdings, Inc.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 3517000,
+     "raw": "3,517,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Ripley Hythe Manufacturing Co.",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 14114000,
+     "raw": "14,114,000"
+    },
+    "fair_value": {
+     "value": 21726000,
+     "raw": "21,726,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Langtoft Health Partners, LLC",
+    "instrument_type": "Preferred stocks",
+    "total_cost": {
+     "value": 49386000,
+     "raw": "49,386,000"
+    },
+    "fair_value": {
+     "value": 40113000,
+     "raw": "40,113,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Hethel Analytics, Inc.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 6020000,
+     "raw": "6,020,000"
+    },
+    "fair_value": {
+     "value": 7637000,
+     "raw": "7,637,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Oxcombe Health Partners, LLC",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 12243000,
+     "raw": "12,243,000"
+    },
+    "fair_value": {
+     "value": 14972000,
+     "raw": "14,972,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Exelby Services Group, LLC",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 572000,
+     "raw": "572,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Langtoft Services Group, LLC",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 33517000,
+     "raw": "33,517,000"
+    },
+    "fair_value": {
+     "value": 31215000,
+     "raw": "31,215,000"
+    },
+    "realized_gain_loss": {
+     "value": 7296000,
+     "raw": "7,296,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dinmore Analytics, Inc.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 3789000,
+     "raw": "3,789,000"
+    },
+    "fair_value": {
+     "value": 6836000,
+     "raw": "6,836,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Hinton Parva Analytics, Inc.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 3853000,
+     "raw": "3,853,000"
+    },
+    "fair_value": {
+     "value": 7132000,
+     "raw": "7,132,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Exelby Software, Inc.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 13769000,
+     "raw": "13,769,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fernhill Software, Inc.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 1438000,
+     "raw": "1,438,000"
+    },
+    "fair_value": {
+     "value": 1573000,
+     "raw": "1,573,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Wansford Industries Corp.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 3175000,
+     "raw": "3,175,000"
+    },
+    "fair_value": {
+     "value": 3203000,
+     "raw": "3,203,000"
+    },
+    "realized_gain_loss": {
+     "value": 2669000,
+     "raw": "2,669,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Coxwold Analytics, Inc.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": -144000,
+     "raw": "(144,000)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cawston Industries Corp.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 13464000,
+     "raw": "13,464,000"
+    },
+    "fair_value": {
+     "value": 11084000,
+     "raw": "11,084,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bisley Software, Inc.",
+    "instrument_type": "Senior secured loans",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 3429000,
+     "raw": "3,429,000"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bisley Services Group, LLC",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 278000,
+     "raw": "278,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bisley Analytics, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 107000,
+     "raw": "107,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Benthall Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 1165000,
+     "raw": "1,165,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Elsing Industries Corp.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 134000,
+     "raw": "134,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pilsdon Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 131000,
+     "raw": "131,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cawston Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 128000,
+     "raw": "128,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ickwell Industries Corp.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 284000,
+     "raw": "284,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fernhill Industries Corp.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 498000,
+     "raw": "498,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Hinton Parva Services Group, LLC",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 163000,
+     "raw": "163,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fernhill Manufacturing Co.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "—"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fernhill Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 87000,
+     "raw": "87,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pilsdon Software, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "—"
+    },
+    "fair_value": {
+     "value": 242000,
+     "raw": "242,000"
+    },
+    "realized_gain_loss": {
+     "value": 0,
+     "raw": "—"
+    },
+    "source": {
+     "page": 4
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    3,
+    4
+   ],
+   "totalCost": {
+    "value": 281718000,
+    "raw": "$281,718,000"
+   },
+   "totalFairValue": {
+    "value": 320908000,
+    "raw": "$320,908,000"
+   },
+   "totalPartnersCapital": {
+    "value": 334255000,
+    "raw": "$334,255,000"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Cranmore Senior Equity X",
+  "general_partner": "Cranmore GP, LLC",
+  "audit_firm": "Tallis Greer LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Equity",
+  "period_end": "2025-03-31",
+  "total_partners_capital": 334255000,
+  "total_investments_fair_value": 320908000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "au-02-text-gaap-direct-realized",
+  "pdf": "au-02-text-gaap-direct-realized.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (audited.py)",
+  "seed": 8001,
+  "task": {
+   "target": "holdings"
+  },
+  "dimensions": {
+   "family": "audited",
+   "style": "condensed_serif",
+   "fund_type": "buyout",
+   "accounting": "us_gaap",
+   "gains": "realized",
+   "multi_fund": "single",
+   "target": "holdings",
+   "scanned": false,
+   "numfmt": "dollars_full",
+   "length": "medium",
+   "hierarchy": "type_industry",
+   "flags": [
+    "cost_col",
+    "footnotes",
+    "realized_col"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "currency": "USD",
+  "text_layer": true,
+  "page_count": 5,
+  "soi_page_count": 2,
+  "expected_row_count": 53,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "fair_value",
+   "total_cost",
+   "realized_gain_loss"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "fv": 320908000,
+   "cash": 12251000,
+   "recv": 3031000,
+   "assets": 336190000,
+   "liab": 1935000,
+   "na": 334255000
+  },
+  "net_assets_label": "Total partners' capital (net assets)",
+  "funds_in_document": [
+   {
+    "name": "Cranmore Senior Equity X",
+    "role": "single",
+    "soi_pages": [
+     3,
+     4
+    ],
+    "rows": 53,
+    "net_assets": 334255000,
+    "total_fair_value": 320908000
+   }
+  ],
+  "unfunded_commitments": null,
+  "other_rows": 0,
+  "exited_rows": 10
+ }
+}

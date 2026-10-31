@@ -1,0 +1,940 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Wendling Partners VII",
+    "instrument_type": "Fund interest",
+    "geography": "Western Europe",
+    "fair_value": {
+     "value": 7066000,
+     "raw": "7,066"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Rhosneigr Equity III",
+    "instrument_type": "Fund interest",
+    "geography": "Global",
+    "fair_value": {
+     "value": 1724000,
+     "raw": "1,724"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Delamere Equity V",
+    "instrument_type": "Fund interest",
+    "geography": "Global",
+    "fair_value": {
+     "value": 1507000,
+     "raw": "1,507"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ravello Buyout Fund VII",
+    "instrument_type": "Fund interest",
+    "geography": "Global",
+    "fair_value": {
+     "value": 1156000,
+     "raw": "1,156"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Galloway Bay Equity IV",
+    "instrument_type": "Fund interest",
+    "geography": "Global",
+    "fair_value": {
+     "value": 758000,
+     "raw": "758"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Wolvercote III",
+    "instrument_type": "Fund interest",
+    "geography": "Europe",
+    "fair_value": {
+     "value": 72000,
+     "raw": "72"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Corvalis Growth",
+    "instrument_type": "Fund interest",
+    "geography": "Switzerland",
+    "fair_value": {
+     "value": 20993000,
+     "raw": "20,993"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Quintara Capital XI",
+    "instrument_type": "Fund interest",
+    "geography": "Austria",
+    "fair_value": {
+     "value": 14460000,
+     "raw": "14,460"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ellerby Buyout Fund XVII",
+    "instrument_type": "Fund interest",
+    "geography": "Switzerland",
+    "fair_value": {
+     "value": 2354000,
+     "raw": "2,354"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ellerby Partners",
+    "instrument_type": "Fund interest",
+    "geography": "DACH",
+    "fair_value": {
+     "value": 1663000,
+     "raw": "1,663"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Lumenor Partners",
+    "instrument_type": "Fund interest",
+    "geography": "Switzerland",
+    "fair_value": {
+     "value": 1217000,
+     "raw": "1,217"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Finchmere Partners XI",
+    "instrument_type": "Fund interest",
+    "geography": "Austria",
+    "fair_value": {
+     "value": 1132000,
+     "raw": "1,132"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Wendling Partners V",
+    "instrument_type": "Fund interest",
+    "geography": "Austria",
+    "fair_value": {
+     "value": 1031000,
+     "raw": "1,031"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Isarvale Growth XII",
+    "instrument_type": "Fund interest",
+    "geography": "Germany",
+    "fair_value": {
+     "value": 628000,
+     "raw": "628"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ostrava Growth Fund V",
+    "instrument_type": "Fund interest",
+    "geography": "Germany",
+    "fair_value": {
+     "value": 508000,
+     "raw": "508"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Harrowden Capital",
+    "instrument_type": "Fund interest",
+    "geography": "Switzerland",
+    "fair_value": {
+     "value": 303000,
+     "raw": "303"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Solvane Growth VI",
+    "instrument_type": "Fund interest",
+    "geography": "Austria",
+    "fair_value": {
+     "value": 229000,
+     "raw": "229"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Galloway Bay Capital II",
+    "instrument_type": "Fund interest",
+    "geography": "Spain",
+    "fair_value": {
+     "value": 8495000,
+     "raw": "8,495"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Quintara Buyout Fund VII",
+    "instrument_type": "Fund interest",
+    "geography": "Italy",
+    "fair_value": {
+     "value": 7670000,
+     "raw": "7,670"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Brisante Capital VIII",
+    "instrument_type": "Fund interest",
+    "geography": "Portugal",
+    "fair_value": {
+     "value": 7574000,
+     "raw": "7,574"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Draycote Fund",
+    "instrument_type": "Fund interest",
+    "geography": "Portugal",
+    "fair_value": {
+     "value": 3811000,
+     "raw": "3,811"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Belcaro Buyout Fund VIII",
+    "instrument_type": "Fund interest",
+    "geography": "Spain",
+    "fair_value": {
+     "value": 3655000,
+     "raw": "3,655"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Harrowden Capital II",
+    "instrument_type": "Fund interest",
+    "geography": "Portugal",
+    "fair_value": {
+     "value": 579000,
+     "raw": "579"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ilkerton VII",
+    "instrument_type": "Fund interest",
+    "geography": "Spain",
+    "fair_value": {
+     "value": 577000,
+     "raw": "577"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Esterhal Capital XI",
+    "instrument_type": "Fund interest",
+    "geography": "Italy",
+    "fair_value": {
+     "value": 458000,
+     "raw": "458"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Lumenor Growth III",
+    "instrument_type": "Fund interest",
+    "geography": "Italy",
+    "fair_value": {
+     "value": 333000,
+     "raw": "333"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Belcaro Growth III",
+    "instrument_type": "Fund interest",
+    "geography": "Italy",
+    "fair_value": {
+     "value": 269000,
+     "raw": "269"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Lumenor Equity VIII",
+    "instrument_type": "Fund interest",
+    "geography": "Spain",
+    "fair_value": {
+     "value": 36000,
+     "raw": "36"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Vastera Fund XII",
+    "instrument_type": "Fund interest",
+    "geography": "Denmark",
+    "fair_value": {
+     "value": 4394000,
+     "raw": "4,394"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Tregarth Equity",
+    "instrument_type": "Fund interest",
+    "geography": "Sweden",
+    "fair_value": {
+     "value": 4129000,
+     "raw": "4,129"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Rhosneigr Capital",
+    "instrument_type": "Fund interest",
+    "geography": "Sweden",
+    "fair_value": {
+     "value": 493000,
+     "raw": "493"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Pallant",
+    "instrument_type": "Fund interest",
+    "geography": "North America",
+    "fair_value": {
+     "value": 21909000,
+     "raw": "21,909"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Belcaro",
+    "instrument_type": "Fund interest",
+    "geography": "USA",
+    "fair_value": {
+     "value": 6915000,
+     "raw": "6,915"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Lumenor Fund XVII",
+    "instrument_type": "Fund interest",
+    "geography": "North America",
+    "fair_value": {
+     "value": 4252000,
+     "raw": "4,252"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ravello V",
+    "instrument_type": "Fund interest",
+    "geography": "USA",
+    "fair_value": {
+     "value": 260000,
+     "raw": "260"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Grantley XVII",
+    "instrument_type": "Fund interest",
+    "geography": "Global",
+    "fair_value": {
+     "value": 4868000,
+     "raw": "4,868"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Sorrento Partners Growth VI",
+    "instrument_type": "Fund interest",
+    "geography": "Europe",
+    "fair_value": {
+     "value": 649000,
+     "raw": "649"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Uskmouth",
+    "instrument_type": "Fund interest",
+    "geography": "DACH",
+    "fair_value": {
+     "value": 5093000,
+     "raw": "5,093"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ysolde Buyout Fund",
+    "instrument_type": "Fund interest",
+    "geography": "Italy",
+    "fair_value": {
+     "value": 49000,
+     "raw": "49"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Kastelholm VII",
+    "instrument_type": "Fund interest",
+    "geography": "USA",
+    "fair_value": {
+     "value": 1280000,
+     "raw": "1,280"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Belcaro Partners X",
+    "instrument_type": "Fund interest",
+    "geography": "Western Europe",
+    "fair_value": {
+     "value": 14128000,
+     "raw": "14,128"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Kastelholm Growth III",
+    "instrument_type": "Fund interest",
+    "geography": "Western Europe",
+    "fair_value": {
+     "value": 4351000,
+     "raw": "4,351"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Sorrento Partners Fund IV",
+    "instrument_type": "Fund interest",
+    "geography": "Global",
+    "fair_value": {
+     "value": 3394000,
+     "raw": "3,394"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Esterhal Fund VIII",
+    "instrument_type": "Fund interest",
+    "geography": "Global",
+    "fair_value": {
+     "value": 2936000,
+     "raw": "2,936"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ilkerton Growth",
+    "instrument_type": "Fund interest",
+    "geography": "Europe",
+    "fair_value": {
+     "value": 732000,
+     "raw": "732"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Marisco Capital V",
+    "instrument_type": "Fund interest",
+    "geography": "Germany",
+    "fair_value": {
+     "value": 1152000,
+     "raw": "1,152"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Arbrook Growth II",
+    "instrument_type": "Fund interest",
+    "geography": "Portugal",
+    "fair_value": {
+     "value": 2489000,
+     "raw": "2,489"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ravello Equity II",
+    "instrument_type": "Fund interest",
+    "geography": "Spain",
+    "fair_value": {
+     "value": 1140000,
+     "raw": "1,140"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Cimarron Vale Equity",
+    "instrument_type": "Fund interest",
+    "geography": "Nordic",
+    "fair_value": {
+     "value": 505000,
+     "raw": "505"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Dunlin Foods",
+    "instrument_type": "Co-investment",
+    "geography": "Global",
+    "fair_value": {
+     "value": 4233000,
+     "raw": "4,233"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Quayside Healthcare",
+    "instrument_type": "Co-investment",
+    "geography": "Western Europe",
+    "fair_value": {
+     "value": 1256000,
+     "raw": "1,256"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Corrigan Logistics",
+    "instrument_type": "Co-investment",
+    "geography": "Europe",
+    "fair_value": {
+     "value": 125000,
+     "raw": "125"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Kittiwake Foods",
+    "instrument_type": "Co-investment",
+    "geography": "Switzerland",
+    "fair_value": {
+     "value": 9926000,
+     "raw": "9,926"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Nettlebed Education",
+    "instrument_type": "Co-investment",
+    "geography": "Austria",
+    "fair_value": {
+     "value": 486000,
+     "raw": "486"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Merriott Engineering",
+    "instrument_type": "Co-investment",
+    "geography": "Spain",
+    "fair_value": {
+     "value": 13747000,
+     "raw": "13,747"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Fairlop Logistics",
+    "instrument_type": "Co-investment",
+    "geography": "Spain",
+    "fair_value": {
+     "value": 11981000,
+     "raw": "11,981"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Merriott Healthcare",
+    "instrument_type": "Co-investment",
+    "geography": "Italy",
+    "fair_value": {
+     "value": 1675000,
+     "raw": "1,675"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Dunlin Education",
+    "instrument_type": "Co-investment",
+    "geography": "Denmark",
+    "fair_value": {
+     "value": 7263000,
+     "raw": "7,263"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Lanyard Education",
+    "instrument_type": "Co-investment",
+    "geography": "Finland",
+    "fair_value": {
+     "value": 2261000,
+     "raw": "2,261"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Kittiwake Education",
+    "instrument_type": "Co-investment",
+    "geography": "Finland",
+    "fair_value": {
+     "value": 1446000,
+     "raw": "1,446"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Lanyard Foods",
+    "instrument_type": "Co-investment",
+    "geography": "USA",
+    "fair_value": {
+     "value": 3855000,
+     "raw": "3,855"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Hartfield Education",
+    "instrument_type": "Co-investment",
+    "geography": "North America",
+    "fair_value": {
+     "value": 78000,
+     "raw": "78"
+    },
+    "source": {
+     "page": 3
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    2,
+    3
+   ],
+   "totalFairValue": {
+    "value": 233708000,
+    "raw": "233,708"
+   },
+   "totalPartnersCapital": {
+    "value": 240051000,
+    "raw": "240,051"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Hollinsway Private Equity Trust PLC",
+  "general_partner": "Hollinsway Asset Management Limited",
+  "audit_firm": "Brantwood & Clegg LLP",
+  "accounting_method": "IFRS",
+  "fund_type": "Fund of Funds",
+  "period_end": "2024-12-31",
+  "total_partners_capital": 240051000,
+  "total_investments_fair_value": 233708000,
+  "geography": "Europe",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "tr-04-scan-eur-short",
+  "pdf": "tr-04-scan-eur-short.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (trust_portfolio.py)",
+  "seed": 7003,
+  "task": {
+   "target": "holdings"
+  },
+  "dimensions": {
+   "family": "trust_portfolio",
+   "style": "trust_dense",
+   "numfmt": "eur_thousands",
+   "currency": "EUR",
+   "accounting": "ifrs",
+   "gains": "unrealized",
+   "multi_fund": "single",
+   "target": "holdings",
+   "scanned": true,
+   "length": "medium",
+   "fund_type": "fof",
+   "flags": [
+    "coinvest",
+    "scan",
+    "tabs"
+   ]
+  },
+  "edge_case": "",
+  "units": 1000,
+  "units_label": "€'000",
+  "currency": "EUR",
+  "text_layer": false,
+  "page_count": 4,
+  "soi_page_count": 2,
+  "expected_row_count": 62,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "geography",
+   "fair_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "fv": 233708000,
+   "cash": 6994000,
+   "recv": 1632000,
+   "pay": 1060000,
+   "rcf": 1223000,
+   "na": 240051000
+  },
+  "soi_group_subtotals": [
+   {
+    "group": "Buyout Funds – Pan European",
+    "rows": 6,
+    "cost": 0,
+    "fair_value": 12283000
+   },
+   {
+    "group": "Buyout Funds – DACH",
+    "rows": 11,
+    "cost": 0,
+    "fair_value": 44518000
+   },
+   {
+    "group": "Buyout Funds – Southern Europe",
+    "rows": 11,
+    "cost": 0,
+    "fair_value": 33457000
+   },
+   {
+    "group": "Buyout Funds – Nordic",
+    "rows": 3,
+    "cost": 0,
+    "fair_value": 9016000
+   },
+   {
+    "group": "Buyout Funds – North America",
+    "rows": 4,
+    "cost": 0,
+    "fair_value": 33336000
+   },
+   {
+    "group": "Growth Funds – Pan European",
+    "rows": 2,
+    "cost": 0,
+    "fair_value": 5517000
+   },
+   {
+    "group": "Growth Funds – DACH",
+    "rows": 1,
+    "cost": 0,
+    "fair_value": 5093000
+   },
+   {
+    "group": "Growth Funds – Southern Europe",
+    "rows": 1,
+    "cost": 0,
+    "fair_value": 49000
+   },
+   {
+    "group": "Growth Funds – North America",
+    "rows": 1,
+    "cost": 0,
+    "fair_value": 1280000
+   },
+   {
+    "group": "Secondary Funds – Pan European",
+    "rows": 5,
+    "cost": 0,
+    "fair_value": 25541000
+   },
+   {
+    "group": "Secondary Funds – DACH",
+    "rows": 1,
+    "cost": 0,
+    "fair_value": 1152000
+   },
+   {
+    "group": "Secondary Funds – Southern Europe",
+    "rows": 2,
+    "cost": 0,
+    "fair_value": 3629000
+   },
+   {
+    "group": "Secondary Funds – Nordic",
+    "rows": 1,
+    "cost": 0,
+    "fair_value": 505000
+   },
+   {
+    "group": "Direct – Co-investments – Pan European",
+    "rows": 3,
+    "cost": 0,
+    "fair_value": 5614000
+   },
+   {
+    "group": "Direct – Co-investments – DACH",
+    "rows": 2,
+    "cost": 0,
+    "fair_value": 10412000
+   },
+   {
+    "group": "Direct – Co-investments – Southern Europe",
+    "rows": 3,
+    "cost": 0,
+    "fair_value": 27403000
+   },
+   {
+    "group": "Direct – Co-investments – Nordic",
+    "rows": 3,
+    "cost": 0,
+    "fair_value": 10970000
+   },
+   {
+    "group": "Direct – Co-investments – North America",
+    "rows": 2,
+    "cost": 0,
+    "fair_value": 3933000
+   }
+  ],
+  "net_assets_label": "Net assets (IFRS statement of financial position)",
+  "prose_realisations": [],
+  "prose_only_exits": []
+ }
+}

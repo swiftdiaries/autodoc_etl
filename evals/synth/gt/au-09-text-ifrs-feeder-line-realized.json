@@ -1,0 +1,129 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Silverdale Global Master Fund, L.P.",
+    "instrument_type": "Investment in master fund",
+    "total_cost": {
+     "value": 52561000,
+     "raw": "52,561"
+    },
+    "fair_value": {
+     "value": 70827000,
+     "raw": "70,827"
+    },
+    "source": {
+     "page": 3
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    3
+   ],
+   "totalCost": {
+    "value": 52561000,
+    "raw": "52,561"
+   },
+   "totalFairValue": {
+    "value": 70827000,
+    "raw": "70,827"
+   },
+   "totalPartnersCapital": {
+    "value": 72120000,
+    "raw": "72,120"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Silverdale Access Feeder Fund ICAV",
+  "general_partner": "Silverdale GP, LLC",
+  "audit_firm": "Pemberton Quill LLP",
+  "accounting_method": "IFRS",
+  "fund_type": "Private Equity",
+  "period_end": "2025-03-31",
+  "total_partners_capital": 72120000,
+  "total_investments_fair_value": 70827000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "au-09-text-ifrs-feeder-line-realized",
+  "pdf": "au-09-text-ifrs-feeder-line-realized.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (audited.py)",
+  "seed": 8008,
+  "task": {
+   "target": "holdings",
+   "fund": "Silverdale Access Feeder Fund ICAV"
+  },
+  "dimensions": {
+   "family": "audited",
+   "style": "condensed_kpmg",
+   "fund_type": "buyout",
+   "accounting": "ifrs",
+   "gains": "realized",
+   "multi_fund": "feeder_line",
+   "target": "holdings",
+   "scanned": false,
+   "numfmt": "eur_thousands",
+   "length": "short",
+   "hierarchy": "type_industry",
+   "flags": [
+    "cost_col",
+    "realized_col"
+   ]
+  },
+  "edge_case": "",
+  "units": 1000,
+  "units_label": "euro thousands",
+  "currency": "EUR",
+  "text_layer": true,
+  "page_count": 8,
+  "soi_page_count": 1,
+  "expected_row_count": 1,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "fair_value",
+   "total_cost"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "fv": 70827000,
+   "cash": 1551000,
+   "recv": 72000,
+   "assets": 72450000,
+   "liab": 330000,
+   "na": 72120000
+  },
+  "net_assets_label": "Net assets attributable to holders of redeemable participating shares",
+  "funds_in_document": [
+   {
+    "name": "Silverdale Access Feeder Fund ICAV",
+    "role": "feeder",
+    "soi_pages": [
+     3
+    ],
+    "rows": 1,
+    "net_assets": 72120000,
+    "total_fair_value": 70827000
+   },
+   {
+    "name": "Silverdale Global Master Fund, L.P.",
+    "role": "master",
+    "soi_pages": [
+     6,
+     7
+    ],
+    "rows": 41,
+    "net_assets": 148329000,
+    "total_fair_value": 141962000
+   }
+  ],
+  "unfunded_commitments": null,
+  "other_rows": 0,
+  "exited_rows": 0,
+  "feeder_share_of_master": 0.4775
+ }
+}

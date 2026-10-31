@@ -1,0 +1,337 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Corvane Social Pte. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Consumer internet",
+    "total_cost": {
+     "value": 6548755,
+     "raw": "6,548,755"
+    },
+    "fair_value": {
+     "value": 9250593,
+     "raw": "9,250,593"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Social Pte. Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Consumer internet",
+    "total_cost": {
+     "value": 8880823,
+     "raw": "8,880,823"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Social Pte. Ltd.",
+    "instrument_type": "Convertible notes",
+    "sector": "Consumer internet",
+    "total_cost": {
+     "value": 11005324,
+     "raw": "11,005,324"
+    },
+    "fair_value": {
+     "value": 10096885,
+     "raw": "10,096,885"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Quillon Market, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Consumer internet",
+    "total_cost": {
+     "value": 21298022,
+     "raw": "21,298,022"
+    },
+    "fair_value": {
+     "value": 19820144,
+     "raw": "19,820,144"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yewdale Vitals, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Digital health",
+    "total_cost": {
+     "value": 9290085,
+     "raw": "9,290,085"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yewdale Vitals, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Digital health",
+    "total_cost": {
+     "value": 7367359,
+     "raw": "7,367,359"
+    },
+    "fair_value": {
+     "value": 6400905,
+     "raw": "6,400,905"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yewdale Vitals, Inc.",
+    "instrument_type": "Convertible notes",
+    "sector": "Digital health",
+    "total_cost": {
+     "value": 13429960,
+     "raw": "13,429,960"
+    },
+    "fair_value": {
+     "value": 12613160,
+     "raw": "12,613,160"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lindqvist Ledger Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 3941393,
+     "raw": "3,941,393"
+    },
+    "fair_value": {
+     "value": 2710327,
+     "raw": "2,710,327"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lindqvist Ledger Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 4591051,
+     "raw": "4,591,051"
+    },
+    "fair_value": {
+     "value": 4315978,
+     "raw": "4,315,978"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ulverton Pay Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 12885463,
+     "raw": "12,885,463"
+    },
+    "fair_value": {
+     "value": 5030599,
+     "raw": "5,030,599"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ulverton Pay Ltd.",
+    "instrument_type": "Warrants",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 1406896,
+     "raw": "1,406,896"
+    },
+    "fair_value": {
+     "value": 2922218,
+     "raw": "2,922,218"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Thornby Photonics Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 9677552,
+     "raw": "9,677,552"
+    },
+    "fair_value": {
+     "value": 20073206,
+     "raw": "20,073,206"
+    },
+    "source": {
+     "page": 4
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4
+   ],
+   "totalCost": {
+    "value": 110322683,
+    "raw": "110,322,683"
+   },
+   "totalFairValue": {
+    "value": 93234015,
+    "raw": "93,234,015"
+   },
+   "totalPartnersCapital": {
+    "value": 102234343,
+    "raw": "102,234,343"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Larkspur Ventures II, L.P.",
+  "general_partner": "Larkspur Capital GP II, LLC",
+  "audit_firm": "Askew, Rane & Co. LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Venture Capital",
+  "period_end": "2025-12-31",
+  "total_partners_capital": 102234343,
+  "total_investments_fair_value": 93234015,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "gap-1-scan-wide-venture-sector",
+  "pdf": "gap-1-scan-wide-venture-sector.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 24,
+  "dimensions": {
+   "style": "wide_typewriter",
+   "hierarchy": "sector",
+   "numfmt": "dollars_first",
+   "length": "short",
+   "fund_type": "venture",
+   "extras": "none",
+   "scanned": true,
+   "orientation_soi": "landscape",
+   "flags": [
+    "scan"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "text_layer": false,
+  "page_count": 8,
+  "soi_page_count": 1,
+  "expected_row_count": 12,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 110322683,
+   "total_fv": 93234015,
+   "cash": 7901972,
+   "assets": 103227526,
+   "liab": 993183,
+   "pc": 102234343,
+   "income": 1578398,
+   "exp": 1555570,
+   "nii": 22828,
+   "R": -175885,
+   "U": -1227097,
+   "ops": -1380154
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Consumer internet",
+    "cost": 47732924,
+    "fair_value": 39167622,
+    "pct_of_partners_capital": 0.383116
+   },
+   {
+    "sector": "Digital health",
+    "cost": 30087404,
+    "fair_value": 19014065,
+    "pct_of_partners_capital": 0.185985
+   },
+   {
+    "sector": "Fintech",
+    "cost": 22824803,
+    "fair_value": 14979122,
+    "pct_of_partners_capital": 0.146518
+   },
+   {
+    "sector": "Semiconductors",
+    "cost": 9677552,
+    "fair_value": 20073206,
+    "pct_of_partners_capital": 0.196345
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Equity": {
+    "1": 0,
+    "2": 0,
+    "3": 63285774,
+    "NAV": 0
+   },
+   "Debt": {
+    "1": 0,
+    "2": 0,
+    "3": 27026023,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 2922218,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}

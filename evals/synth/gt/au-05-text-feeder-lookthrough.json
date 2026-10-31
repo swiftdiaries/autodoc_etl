@@ -1,0 +1,524 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Polgarth Growth Partners, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 49896000,
+     "raw": "$49,896,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lowther Ventures III",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 8451000,
+     "raw": "8,451,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Netherby Growth Partners VIII",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 1253000,
+     "raw": "1,253,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Moorcroft Equity Partners IX, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 18416000,
+     "raw": "18,416,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ashwell Growth Partners XVI, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 2500000,
+     "raw": "2,500,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Wilmcote Buyout Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 15011000,
+     "raw": "15,011,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Moorcroft Senior Equity I, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 6334000,
+     "raw": "6,334,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Yardley Mill Ventures IX, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 8293000,
+     "raw": "8,293,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Gorsefield Senior Equity IV",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 8308000,
+     "raw": "8,308,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Tidewell Opportunities Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 16342000,
+     "raw": "16,342,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Abernook Ventures IV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 2127000,
+     "raw": "2,127,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ashcombe Growth Partners VII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 13350000,
+     "raw": "13,350,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Cranmore Buyout Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 33436000,
+     "raw": "33,436,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Tidewell Buyout Fund",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 13314000,
+     "raw": "13,314,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Wraxall Equity Partners, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 9562000,
+     "raw": "9,562,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Edgecott Capital Partners XV",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 2786000,
+     "raw": "2,786,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 2681000,
+     "raw": "2,681,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Isleworth Capital Partners X, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 11373000,
+     "raw": "11,373,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kettering Row Equity Partners",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 12743000,
+     "raw": "12,743,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Foxcote Co-Investment Fund III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 31017000,
+     "raw": "31,017,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Thrapston Equity Partners IV",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 54812000,
+     "raw": "54,812,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Edgecott Co-Investment Fund XI",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 42249000,
+     "raw": "42,249,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ullesthorpe Growth Partners VIII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 2059000,
+     "raw": "2,059,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Marchbank Capital Partners V",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 5997000,
+     "raw": "5,997,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 3752000,
+     "raw": "3,752,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Nantwell Capital Partners",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 23362000,
+     "raw": "23,362,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Abernook Growth Partners",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 7195000,
+     "raw": "7,195,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Harwood Lane Capital Partners X",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 16731000,
+     "raw": "16,731,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Juniper Vale Mid-Market Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 20167000,
+     "raw": "20,167,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Juniper Vale Senior Equity, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 4009000,
+     "raw": "4,009,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ashwell Senior Equity IX",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 146856000,
+     "raw": "146,856,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Gorsefield Buyout Fund I, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 5237000,
+     "raw": "5,237,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Vellacott Ventures II",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 26570000,
+     "raw": "26,570,000"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 398000,
+     "raw": "398,000"
+    },
+    "source": {
+     "page": 6
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    6,
+    7
+   ],
+   "totalCost": {
+    "value": 572842000,
+    "raw": "$572,842,000"
+   },
+   "totalFairValue": {
+    "value": 626587000,
+    "raw": "$626,587,000"
+   },
+   "totalPartnersCapital": {
+    "value": 641949000,
+    "raw": "$641,949,000"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Silverdale Global Master Fund, L.P.",
+  "general_partner": "Silverdale GP, LLC",
+  "audit_firm": "Tallis Greer LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Fund of Funds",
+  "period_end": "2025-12-31",
+  "total_partners_capital": 641949000,
+  "total_investments_fair_value": 626587000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "au-05-text-feeder-lookthrough",
+  "pdf": "au-05-text-feeder-lookthrough.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (audited.py)",
+  "seed": 8004,
+  "task": {
+   "target": "holdings",
+   "fund": "Silverdale Access Feeder Fund, L.P.",
+   "look_through": true
+  },
+  "dimensions": {
+   "family": "audited",
+   "style": "condensed_kpmg",
+   "fund_type": "fof",
+   "accounting": "us_gaap",
+   "gains": "unrealized",
+   "multi_fund": "look_through",
+   "target": "holdings",
+   "scanned": false,
+   "numfmt": "dollars_full",
+   "length": "medium",
+   "hierarchy": "domicile_strategy",
+   "flags": [
+    "footnotes",
+    "unfunded"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "currency": "USD",
+  "text_layer": true,
+  "page_count": 8,
+  "soi_page_count": 2,
+  "expected_row_count": 34,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "fair_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "fv": 626587000,
+   "cash": 12466000,
+   "recv": 5813000,
+   "assets": 644866000,
+   "liab": 2917000,
+   "na": 641949000
+  },
+  "net_assets_label": "Total partners' capital (net assets)",
+  "funds_in_document": [
+   {
+    "name": "Silverdale Access Feeder Fund, L.P.",
+    "role": "feeder",
+    "soi_pages": [
+     3
+    ],
+    "rows": 1,
+    "net_assets": 266585000,
+    "total_fair_value": 261466000
+   },
+   {
+    "name": "Silverdale Global Master Fund, L.P.",
+    "role": "master",
+    "soi_pages": [
+     6,
+     7
+    ],
+    "rows": 34,
+    "net_assets": 641949000,
+    "total_fair_value": 626587000
+   }
+  ],
+  "unfunded_commitments": [
+   15118000,
+   2155000,
+   640000,
+   0,
+   0,
+   7066000,
+   0,
+   0,
+   3290000,
+   7333000,
+   0,
+   1444000,
+   13691000,
+   0,
+   2520000,
+   1190000,
+   2500000,
+   5101000,
+   4438000,
+   1995000,
+   20270000,
+   23768000,
+   266000,
+   0,
+   5103000,
+   8054000,
+   0,
+   0,
+   0,
+   2353000,
+   71209000,
+   0,
+   5844000,
+   339000
+  ],
+  "other_rows": 3,
+  "exited_rows": 0,
+  "feeder_share_of_master": 0.4073
+ }
+}

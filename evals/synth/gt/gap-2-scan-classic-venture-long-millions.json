@@ -1,0 +1,2865 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Corvane Genomics Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Biotechnology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 26700000,
+     "raw": "26.7"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Genomics Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Biotechnology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 19600000,
+     "raw": "19.6"
+    },
+    "fair_value": {
+     "value": 36000000,
+     "raw": "36.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Genomics Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Biotechnology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 2200000,
+     "raw": "2.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Embry Biosciences Technologies, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Biotechnology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 9500000,
+     "raw": "9.5"
+    },
+    "fair_value": {
+     "value": 20700000,
+     "raw": "20.7"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Embry Therapeutics Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Biotechnology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 34900000,
+     "raw": "34.9"
+    },
+    "fair_value": {
+     "value": 104000000,
+     "raw": "104.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Marlowe Pharma Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Biotechnology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 14900000,
+     "raw": "14.9"
+    },
+    "fair_value": {
+     "value": 32600000,
+     "raw": "32.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Oakhaven Therapeutics Corp.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Biotechnology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 39600000,
+     "raw": "39.6"
+    },
+    "fair_value": {
+     "value": 65600000,
+     "raw": "65.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Oakhaven Therapeutics Corp.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Biotechnology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 49300000,
+     "raw": "49.3"
+    },
+    "fair_value": {
+     "value": 73500000,
+     "raw": "73.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Oakhaven Therapeutics Corp.",
+    "instrument_type": "Warrants",
+    "sector": "Biotechnology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 3700000,
+     "raw": "3.7"
+    },
+    "fair_value": {
+     "value": 8400000,
+     "raw": "8.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Battery, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 7800000,
+     "raw": "7.8"
+    },
+    "fair_value": {
+     "value": 12000000,
+     "raw": "12.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Battery, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 10300000,
+     "raw": "10.3"
+    },
+    "fair_value": {
+     "value": 22800000,
+     "raw": "22.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Battery, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1600000,
+     "raw": "1.6"
+    },
+    "fair_value": {
+     "value": 3200000,
+     "raw": "3.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Solar Holdings, LLC",
+    "instrument_type": "Common stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 6800000,
+     "raw": "6.8"
+    },
+    "fair_value": {
+     "value": 14300000,
+     "raw": "14.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Marlowe Solar, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 17400000,
+     "raw": "17.4"
+    },
+    "fair_value": {
+     "value": 21300000,
+     "raw": "21.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Mereton Battery Technologies, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 14800000,
+     "raw": "14.8"
+    },
+    "fair_value": {
+     "value": 20700000,
+     "raw": "20.7"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Mereton Battery Technologies, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 12900000,
+     "raw": "12.9"
+    },
+    "fair_value": {
+     "value": 5800000,
+     "raw": "5.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Mereton Battery Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 24500000,
+     "raw": "24.5"
+    },
+    "fair_value": {
+     "value": 14800000,
+     "raw": "14.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rosewick Battery Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 4600000,
+     "raw": "4.6"
+    },
+    "fair_value": {
+     "value": 12900000,
+     "raw": "12.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rosewick Battery Holdings, LLC",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 6500000,
+     "raw": "6.5"
+    },
+    "fair_value": {
+     "value": 5300000,
+     "raw": "5.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rosewick Battery Holdings, LLC",
+    "instrument_type": "Warrants",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 400000,
+     "raw": "0.4"
+    },
+    "fair_value": {
+     "value": 700000,
+     "raw": "0.7"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stanmoor Solar Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 4700000,
+     "raw": "4.7"
+    },
+    "fair_value": {
+     "value": 9300000,
+     "raw": "9.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stanmoor Solar Holdings, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 3900000,
+     "raw": "3.9"
+    },
+    "fair_value": {
+     "value": 5800000,
+     "raw": "5.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Thornby Carbon, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2000000,
+     "raw": "2.0"
+    },
+    "fair_value": {
+     "value": 1900000,
+     "raw": "1.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Thornby Carbon, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2300000,
+     "raw": "2.3"
+    },
+    "fair_value": {
+     "value": 1300000,
+     "raw": "1.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Underhill Hydrogen Technologies, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 5800000,
+     "raw": "5.8"
+    },
+    "fair_value": {
+     "value": 2600000,
+     "raw": "2.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Media, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 28100000,
+     "raw": "28.1"
+    },
+    "fair_value": {
+     "value": 30600000,
+     "raw": "30.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Media, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 20600000,
+     "raw": "20.6"
+    },
+    "fair_value": {
+     "value": 23400000,
+     "raw": "23.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Media, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2100000,
+     "raw": "2.1"
+    },
+    "fair_value": {
+     "value": 4300000,
+     "raw": "4.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Everly Media Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 4000000,
+     "raw": "4.0"
+    },
+    "fair_value": {
+     "value": 4900000,
+     "raw": "4.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Everly Media Holdings, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 7700000,
+     "raw": "7.7"
+    },
+    "fair_value": {
+     "value": 15200000,
+     "raw": "15.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Everly Media Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1000000,
+     "raw": "1.0"
+    },
+    "fair_value": {
+     "value": 200000,
+     "raw": "0.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Garrow Play Technologies, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2200000,
+     "raw": "2.2"
+    },
+    "fair_value": {
+     "value": 1000000,
+     "raw": "1.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Kestrel Play Technologies, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 98600000,
+     "raw": "98.6"
+    },
+    "fair_value": {
+     "value": 114100000,
+     "raw": "114.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Northfold Media Group, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 4700000,
+     "raw": "4.7"
+    },
+    "fair_value": {
+     "value": 4400000,
+     "raw": "4.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Oakhaven Market Corp.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 12100000,
+     "raw": "12.1"
+    },
+    "fair_value": {
+     "value": 11100000,
+     "raw": "11.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Radnor Play Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 9100000,
+     "raw": "9.1"
+    },
+    "fair_value": {
+     "value": 16400000,
+     "raw": "16.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Radnor Play Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 14300000,
+     "raw": "14.3"
+    },
+    "fair_value": {
+     "value": 15200000,
+     "raw": "15.2"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Valdane Media Corp.",
+    "instrument_type": "Convertible notes",
+    "sector": "Consumer internet",
+    "geography": "United States",
+    "total_cost": {
+     "value": 38600000,
+     "raw": "38.6"
+    },
+    "fair_value": {
+     "value": 40500000,
+     "raw": "40.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Amberly Security Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 34600000,
+     "raw": "34.6"
+    },
+    "fair_value": {
+     "value": 59800000,
+     "raw": "59.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ashgrove Security Technologies, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 17100000,
+     "raw": "17.1"
+    },
+    "fair_value": {
+     "value": 15500000,
+     "raw": "15.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ashgrove Security Technologies, Inc.",
+    "instrument_type": "Convertible notes",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 40800000,
+     "raw": "40.8"
+    },
+    "fair_value": {
+     "value": 40400000,
+     "raw": "40.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ashgrove Security Technologies, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 3600000,
+     "raw": "3.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ashgrove Shield, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 6400000,
+     "raw": "6.4"
+    },
+    "fair_value": {
+     "value": 5800000,
+     "raw": "5.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Bracken Identity Holdings, Inc.",
+    "instrument_type": "Convertible notes",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 140800000,
+     "raw": "140.8"
+    },
+    "fair_value": {
+     "value": 143900000,
+     "raw": "143.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Brindle Security Holdings, LLC",
+    "instrument_type": "Common stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 16500000,
+     "raw": "16.5"
+    },
+    "fair_value": {
+     "value": 27700000,
+     "raw": "27.7"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Brindle Security Holdings, LLC",
+    "instrument_type": "Warrants",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 800000,
+     "raw": "0.8"
+    },
+    "fair_value": {
+     "value": 1500000,
+     "raw": "1.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Shield Technologies, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 11800000,
+     "raw": "11.8"
+    },
+    "fair_value": {
+     "value": 11000000,
+     "raw": "11.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Orrin Identity Technologies, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2400000,
+     "raw": "2.4"
+    },
+    "fair_value": {
+     "value": 1000000,
+     "raw": "1.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Orrin Identity Technologies, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2600000,
+     "raw": "2.6"
+    },
+    "fair_value": {
+     "value": 7200000,
+     "raw": "7.2"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Orrin Security Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 39100000,
+     "raw": "39.1"
+    },
+    "fair_value": {
+     "value": 42900000,
+     "raw": "42.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Orrin Security Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 17600000,
+     "raw": "17.6"
+    },
+    "fair_value": {
+     "value": 123100000,
+     "raw": "123.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Penhallow Security Group, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 3100000,
+     "raw": "3.1"
+    },
+    "fair_value": {
+     "value": 1500000,
+     "raw": "1.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Penhallow Security Group, Inc.",
+    "instrument_type": "Convertible notes",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 11400000,
+     "raw": "11.4"
+    },
+    "fair_value": {
+     "value": 12100000,
+     "raw": "12.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Sedley Identity Corp.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2300000,
+     "raw": "2.3"
+    },
+    "fair_value": {
+     "value": 900000,
+     "raw": "0.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Sedley Identity Corp.",
+    "instrument_type": "Convertible notes",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2700000,
+     "raw": "2.7"
+    },
+    "fair_value": {
+     "value": 2700000,
+     "raw": "2.7"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Sedley Identity Corp.",
+    "instrument_type": "Warrants",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 500000,
+     "raw": "0.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Wellness Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Digital health",
+    "geography": "United States",
+    "total_cost": {
+     "value": 16400000,
+     "raw": "16.4"
+    },
+    "fair_value": {
+     "value": 28800000,
+     "raw": "28.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Wellness Holdings, LLC",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Digital health",
+    "geography": "United States",
+    "total_cost": {
+     "value": 20200000,
+     "raw": "20.2"
+    },
+    "fair_value": {
+     "value": 33400000,
+     "raw": "33.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Lindqvist Telecare Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Digital health",
+    "geography": "United States",
+    "total_cost": {
+     "value": 24400000,
+     "raw": "24.4"
+    },
+    "fair_value": {
+     "value": 22100000,
+     "raw": "22.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Lindqvist Telecare Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Digital health",
+    "geography": "United States",
+    "total_cost": {
+     "value": 43800000,
+     "raw": "43.8"
+    },
+    "fair_value": {
+     "value": 20800000,
+     "raw": "20.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Thornby Wellness Technologies, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Digital health",
+    "geography": "United States",
+    "total_cost": {
+     "value": 15300000,
+     "raw": "15.3"
+    },
+    "fair_value": {
+     "value": 13000000,
+     "raw": "13.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Yewdale Vitals Group, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Digital health",
+    "geography": "United States",
+    "total_cost": {
+     "value": 16200000,
+     "raw": "16.2"
+    },
+    "fair_value": {
+     "value": 25000000,
+     "raw": "25.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Yewdale Vitals Group, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Digital health",
+    "geography": "United States",
+    "total_cost": {
+     "value": 14900000,
+     "raw": "14.9"
+    },
+    "fair_value": {
+     "value": 54300000,
+     "raw": "54.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Yewdale Vitals Group, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Digital health",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 1800000,
+     "raw": "1.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Carrow Platform Technologies, Inc.",
+    "instrument_type": "Convertible notes",
+    "sector": "Enterprise software",
+    "geography": "United States",
+    "total_cost": {
+     "value": 22300000,
+     "raw": "22.3"
+    },
+    "fair_value": {
+     "value": 21400000,
+     "raw": "21.4"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Carrow Software Holdings, Inc.",
+    "instrument_type": "Convertible notes",
+    "sector": "Enterprise software",
+    "geography": "United States",
+    "total_cost": {
+     "value": 19600000,
+     "raw": "19.6"
+    },
+    "fair_value": {
+     "value": 20700000,
+     "raw": "20.7"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Platform Corp.",
+    "instrument_type": "Warrants",
+    "sector": "Enterprise software",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 2800000,
+     "raw": "2.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Workflow Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Enterprise software",
+    "geography": "United States",
+    "total_cost": {
+     "value": 9900000,
+     "raw": "9.9"
+    },
+    "fair_value": {
+     "value": 8000000,
+     "raw": "8.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Rosewick Platform Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Enterprise software",
+    "geography": "United States",
+    "total_cost": {
+     "value": 15800000,
+     "raw": "15.8"
+    },
+    "fair_value": {
+     "value": 12900000,
+     "raw": "12.9"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ulverton Labs Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Enterprise software",
+    "geography": "United States",
+    "total_cost": {
+     "value": 700000,
+     "raw": "0.7"
+    },
+    "fair_value": {
+     "value": 1500000,
+     "raw": "1.5"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bracken Wallet Group, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 14000000,
+     "raw": "14.0"
+    },
+    "fair_value": {
+     "value": 21600000,
+     "raw": "21.6"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Corvane Credit, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 8000000,
+     "raw": "8.0"
+    },
+    "fair_value": {
+     "value": 6100000,
+     "raw": "6.1"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Corvane Pay Group, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 55200000,
+     "raw": "55.2"
+    },
+    "fair_value": {
+     "value": 31100000,
+     "raw": "31.1"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Dunmore Ledger, Inc.",
+    "instrument_type": "Convertible notes",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 16700000,
+     "raw": "16.7"
+    },
+    "fair_value": {
+     "value": 17200000,
+     "raw": "17.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Pay Corp.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 10400000,
+     "raw": "10.4"
+    },
+    "fair_value": {
+     "value": 10700000,
+     "raw": "10.7"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Pay Corp.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 8200000,
+     "raw": "8.2"
+    },
+    "fair_value": {
+     "value": 14000000,
+     "raw": "14.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Pay Corp.",
+    "instrument_type": "Convertible notes",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 21200000,
+     "raw": "21.2"
+    },
+    "fair_value": {
+     "value": 21200000,
+     "raw": "21.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Pay Group, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 25200000,
+     "raw": "25.2"
+    },
+    "fair_value": {
+     "value": 97300000,
+     "raw": "97.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Orrin Credit Technologies, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 5500000,
+     "raw": "5.5"
+    },
+    "fair_value": {
+     "value": 7700000,
+     "raw": "7.7"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Orrin Credit Technologies, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 15300000,
+     "raw": "15.3"
+    },
+    "fair_value": {
+     "value": 35200000,
+     "raw": "35.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Pellam Ledger Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 27900000,
+     "raw": "27.9"
+    },
+    "fair_value": {
+     "value": 27600000,
+     "raw": "27.6"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Pellam Ledger Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 27200000,
+     "raw": "27.2"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Pellam Ledger Holdings, Inc.",
+    "instrument_type": "Convertible notes",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 59500000,
+     "raw": "59.5"
+    },
+    "fair_value": {
+     "value": 57300000,
+     "raw": "57.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Underhill Pay Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 71100000,
+     "raw": "71.1"
+    },
+    "fair_value": {
+     "value": 72400000,
+     "raw": "72.4"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Valdane Ledger Corp.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 42600000,
+     "raw": "42.6"
+    },
+    "fair_value": {
+     "value": 132500000,
+     "raw": "132.5"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Yarrow Ledger Corp.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 13800000,
+     "raw": "13.8"
+    },
+    "fair_value": {
+     "value": 22900000,
+     "raw": "22.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Yarrow Ledger Corp.",
+    "instrument_type": "Common stock",
+    "sector": "Fintech",
+    "geography": "United States",
+    "total_cost": {
+     "value": 27200000,
+     "raw": "27.2"
+    },
+    "fair_value": {
+     "value": 29900000,
+     "raw": "29.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ashgrove Silicon Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 27700000,
+     "raw": "27.7"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ashgrove Silicon Holdings, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 21500000,
+     "raw": "21.5"
+    },
+    "fair_value": {
+     "value": 28900000,
+     "raw": "28.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ashgrove Silicon Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 2700000,
+     "raw": "2.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Brindle Micro Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 7300000,
+     "raw": "7.3"
+    },
+    "fair_value": {
+     "value": 6200000,
+     "raw": "6.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Brindle Micro Holdings, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 18100000,
+     "raw": "18.1"
+    },
+    "fair_value": {
+     "value": 11200000,
+     "raw": "11.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Penhallow Silicon Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 20200000,
+     "raw": "20.2"
+    },
+    "fair_value": {
+     "value": 10200000,
+     "raw": "10.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Penhallow Silicon Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 31800000,
+     "raw": "31.8"
+    },
+    "fair_value": {
+     "value": 29700000,
+     "raw": "29.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Penhallow Silicon Holdings, LLC",
+    "instrument_type": "Warrants",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1300000,
+     "raw": "1.3"
+    },
+    "fair_value": {
+     "value": 2000000,
+     "raw": "2.0"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Battery ULC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Climate technology",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 15600000,
+     "raw": "15.6"
+    },
+    "fair_value": {
+     "value": 85900000,
+     "raw": "85.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Battery ULC",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Climate technology",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 22200000,
+     "raw": "22.2"
+    },
+    "fair_value": {
+     "value": 43100000,
+     "raw": "43.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Battery ULC",
+    "instrument_type": "Convertible notes",
+    "sector": "Climate technology",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 17100000,
+     "raw": "17.1"
+    },
+    "fair_value": {
+     "value": 16700000,
+     "raw": "16.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Tamsin Shield ULC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 15100000,
+     "raw": "15.1"
+    },
+    "fair_value": {
+     "value": 17100000,
+     "raw": "17.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Tamsin Shield ULC",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 18900000,
+     "raw": "18.9"
+    },
+    "fair_value": {
+     "value": 58100000,
+     "raw": "58.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Tamsin Shield ULC",
+    "instrument_type": "Common stock",
+    "sector": "Cybersecurity",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 17600000,
+     "raw": "17.6"
+    },
+    "fair_value": {
+     "value": 10600000,
+     "raw": "10.6"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Cullen Wellness ULC",
+    "instrument_type": "Common stock",
+    "sector": "Digital health",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 9000000,
+     "raw": "9.0"
+    },
+    "fair_value": {
+     "value": 8200000,
+     "raw": "8.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Fallowfield Vitals ULC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Digital health",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 19800000,
+     "raw": "19.8"
+    },
+    "fair_value": {
+     "value": 32400000,
+     "raw": "32.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Brindle Credit ULC",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Fintech",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 2900000,
+     "raw": "2.9"
+    },
+    "fair_value": {
+     "value": 3600000,
+     "raw": "3.6"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ivelow Micro ULC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Semiconductors",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 12400000,
+     "raw": "12.4"
+    },
+    "fair_value": {
+     "value": 9100000,
+     "raw": "9.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ivelow Micro ULC",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Semiconductors",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 7600000,
+     "raw": "7.6"
+    },
+    "fair_value": {
+     "value": 3200000,
+     "raw": "3.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ivelow Micro ULC",
+    "instrument_type": "Warrants",
+    "sector": "Semiconductors",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 3300000,
+     "raw": "3.3"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Cullen Genomics S.A.S.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Biotechnology",
+    "geography": "France",
+    "total_cost": {
+     "value": 5900000,
+     "raw": "5.9"
+    },
+    "fair_value": {
+     "value": 3700000,
+     "raw": "3.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Norcastle Biosciences S.A.S.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Biotechnology",
+    "geography": "France",
+    "total_cost": {
+     "value": 11700000,
+     "raw": "11.7"
+    },
+    "fair_value": {
+     "value": 23600000,
+     "raw": "23.6"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Everly Software S.A.S.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Enterprise software",
+    "geography": "France",
+    "total_cost": {
+     "value": 10200000,
+     "raw": "10.2"
+    },
+    "fair_value": {
+     "value": 9500000,
+     "raw": "9.5"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Everly Software S.A.S.",
+    "instrument_type": "Warrants",
+    "sector": "Enterprise software",
+    "geography": "France",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 1500000,
+     "raw": "1.5"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Corvane Pay S.A.S.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Fintech",
+    "geography": "France",
+    "total_cost": {
+     "value": 22600000,
+     "raw": "22.6"
+    },
+    "fair_value": {
+     "value": 8700000,
+     "raw": "8.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Corvane Pay S.A.S.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Fintech",
+    "geography": "France",
+    "total_cost": {
+     "value": 16700000,
+     "raw": "16.7"
+    },
+    "fair_value": {
+     "value": 9800000,
+     "raw": "9.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Norcastle Ledger S.A.S.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Fintech",
+    "geography": "France",
+    "total_cost": {
+     "value": 11200000,
+     "raw": "11.2"
+    },
+    "fair_value": {
+     "value": 9600000,
+     "raw": "9.6"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Yarrow Photonics S.A.S.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Semiconductors",
+    "geography": "France",
+    "total_cost": {
+     "value": 4200000,
+     "raw": "4.2"
+    },
+    "fair_value": {
+     "value": 5600000,
+     "raw": "5.6"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Kestrel Genomics GmbH",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Biotechnology",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 8300000,
+     "raw": "8.3"
+    },
+    "fair_value": {
+     "value": 3900000,
+     "raw": "3.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Kestrel Genomics GmbH",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Biotechnology",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 20900000,
+     "raw": "20.9"
+    },
+    "fair_value": {
+     "value": 14000000,
+     "raw": "14.0"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Kestrel Genomics GmbH",
+    "instrument_type": "Warrants",
+    "sector": "Biotechnology",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 800000,
+     "raw": "0.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Brindle Hydrogen GmbH",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Climate technology",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 26600000,
+     "raw": "26.6"
+    },
+    "fair_value": {
+     "value": 27200000,
+     "raw": "27.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Brindle Hydrogen GmbH",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Climate technology",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 65900000,
+     "raw": "65.9"
+    },
+    "fair_value": {
+     "value": 32500000,
+     "raw": "32.5"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Brindle Hydrogen GmbH",
+    "instrument_type": "Convertible notes",
+    "sector": "Climate technology",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 63900000,
+     "raw": "63.9"
+    },
+    "fair_value": {
+     "value": 64400000,
+     "raw": "64.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ulverton Hydrogen GmbH",
+    "instrument_type": "Convertible notes",
+    "sector": "Climate technology",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 52200000,
+     "raw": "52.2"
+    },
+    "fair_value": {
+     "value": 49500000,
+     "raw": "49.5"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Wexford Media GmbH",
+    "instrument_type": "Convertible notes",
+    "sector": "Consumer internet",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 71100000,
+     "raw": "71.1"
+    },
+    "fair_value": {
+     "value": 75400000,
+     "raw": "75.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Dunmore Health GmbH",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Digital health",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 12100000,
+     "raw": "12.1"
+    },
+    "fair_value": {
+     "value": 14300000,
+     "raw": "14.3"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Dunmore Health GmbH",
+    "instrument_type": "Warrants",
+    "sector": "Digital health",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 700000,
+     "raw": "0.7"
+    },
+    "fair_value": {
+     "value": 400000,
+     "raw": "0.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Kestrel Telecare GmbH",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Digital health",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 52200000,
+     "raw": "52.2"
+    },
+    "fair_value": {
+     "value": 49700000,
+     "raw": "49.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Kestrel Telecare GmbH",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Digital health",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 96100000,
+     "raw": "96.1"
+    },
+    "fair_value": {
+     "value": 34000000,
+     "raw": "34.0"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Kestrel Telecare GmbH",
+    "instrument_type": "Common stock",
+    "sector": "Digital health",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 56600000,
+     "raw": "56.6"
+    },
+    "fair_value": {
+     "value": 18900000,
+     "raw": "18.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Everly Platform GmbH",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Enterprise software",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 3800000,
+     "raw": "3.8"
+    },
+    "fair_value": {
+     "value": 5100000,
+     "raw": "5.1"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Everly Platform GmbH",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Enterprise software",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 3800000,
+     "raw": "3.8"
+    },
+    "fair_value": {
+     "value": 6000000,
+     "raw": "6.0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Everly Platform GmbH",
+    "instrument_type": "Warrants",
+    "sector": "Enterprise software",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 500000,
+     "raw": "0.5"
+    },
+    "fair_value": {
+     "value": 800000,
+     "raw": "0.8"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Pay GmbH",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Fintech",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 21700000,
+     "raw": "21.7"
+    },
+    "fair_value": {
+     "value": 4300000,
+     "raw": "4.3"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Wexford Micro GmbH",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Semiconductors",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 10300000,
+     "raw": "10.3"
+    },
+    "fair_value": {
+     "value": 5000000,
+     "raw": "5.0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Hartsmoor Pharma Pvt. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Biotechnology",
+    "geography": "India",
+    "total_cost": {
+     "value": 18100000,
+     "raw": "18.1"
+    },
+    "fair_value": {
+     "value": 7800000,
+     "raw": "7.8"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Hartsmoor Pharma Pvt. Ltd.",
+    "instrument_type": "Warrants",
+    "sector": "Biotechnology",
+    "geography": "India",
+    "total_cost": {
+     "value": 1200000,
+     "raw": "1.2"
+    },
+    "fair_value": {
+     "value": 2500000,
+     "raw": "2.5"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Dunmore Vitals Pvt. Ltd.",
+    "instrument_type": "Convertible notes",
+    "sector": "Digital health",
+    "geography": "India",
+    "total_cost": {
+     "value": 20000000,
+     "raw": "20.0"
+    },
+    "fair_value": {
+     "value": 21100000,
+     "raw": "21.1"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Dunmore Vitals Pvt. Ltd.",
+    "instrument_type": "Warrants",
+    "sector": "Digital health",
+    "geography": "India",
+    "total_cost": {
+     "value": 800000,
+     "raw": "0.8"
+    },
+    "fair_value": {
+     "value": 1200000,
+     "raw": "1.2"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yarrow Hydrogen Pte. Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Climate technology",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 6400000,
+     "raw": "6.4"
+    },
+    "fair_value": {
+     "value": 3600000,
+     "raw": "3.6"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Hartsmoor Telecare Pte. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Digital health",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 2800000,
+     "raw": "2.8"
+    },
+    "fair_value": {
+     "value": 3000000,
+     "raw": "3.0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Penhallow Platform Pte. Ltd.",
+    "instrument_type": "Warrants",
+    "sector": "Enterprise software",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 5800000,
+     "raw": "5.8"
+    },
+    "fair_value": {
+     "value": 2900000,
+     "raw": "2.9"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Ironvale Pay Pte. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Fintech",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 7900000,
+     "raw": "7.9"
+    },
+    "fair_value": {
+     "value": 5100000,
+     "raw": "5.1"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Ironvale Pay Pte. Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Fintech",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 10100000,
+     "raw": "10.1"
+    },
+    "fair_value": {
+     "value": 3000000,
+     "raw": "3.0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Ironvale Pay Pte. Ltd.",
+    "instrument_type": "Convertible notes",
+    "sector": "Fintech",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 7700000,
+     "raw": "7.7"
+    },
+    "fair_value": {
+     "value": 7500000,
+     "raw": "7.5"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Bracken Therapeutics Ltd.",
+    "instrument_type": "Convertible notes",
+    "sector": "Biotechnology",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 72700000,
+     "raw": "72.7"
+    },
+    "fair_value": {
+     "value": 72700000,
+     "raw": "72.7"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Mereton Hydrogen Ltd.",
+    "instrument_type": "Convertible notes",
+    "sector": "Climate technology",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 47200000,
+     "raw": "47.2"
+    },
+    "fair_value": {
+     "value": 45500000,
+     "raw": "45.5"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Bexley Sentinel Ltd.",
+    "instrument_type": "Convertible notes",
+    "sector": "Cybersecurity",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 19600000,
+     "raw": "19.6"
+    },
+    "fair_value": {
+     "value": 17900000,
+     "raw": "17.9"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Greywell Wellness Ltd.",
+    "instrument_type": "Convertible notes",
+    "sector": "Digital health",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 9300000,
+     "raw": "9.3"
+    },
+    "fair_value": {
+     "value": 9600000,
+     "raw": "9.6"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Stanmoor Software Ltd.",
+    "instrument_type": "Convertible notes",
+    "sector": "Enterprise software",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 163400000,
+     "raw": "163.4"
+    },
+    "fair_value": {
+     "value": 142000000,
+     "raw": "142.0"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Fenwick Pay Ltd.",
+    "instrument_type": "Warrants",
+    "sector": "Fintech",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 4400000,
+     "raw": "4.4"
+    },
+    "fair_value": {
+     "value": 9600000,
+     "raw": "9.6"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Rosewick Silicon Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 36200000,
+     "raw": "36.2"
+    },
+    "fair_value": {
+     "value": 17200000,
+     "raw": "17.2"
+    },
+    "source": {
+     "page": 10
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "totalCost": {
+    "value": 2955000000,
+    "raw": "2,955.0"
+   },
+   "totalFairValue": {
+    "value": 3383900000,
+    "raw": "3,383.9"
+   },
+   "totalPartnersCapital": {
+    "value": 3555400000,
+    "raw": "3,555.4"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Mossgate Ventures V, L.P.",
+  "general_partner": "Mossgate Capital GP V, LLC",
+  "audit_firm": "Harrow & Lyle LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Venture Capital",
+  "period_end": "2025-09-30",
+  "total_partners_capital": 3555400000,
+  "total_investments_fair_value": 3383900000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "gap-2-scan-classic-venture-long-millions",
+  "pdf": "gap-2-scan-classic-venture-long-millions.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 25,
+  "dimensions": {
+   "style": "classic_serif",
+   "hierarchy": "geo_sector",
+   "numfmt": "millions",
+   "length": "long",
+   "fund_type": "venture",
+   "extras": "footnotes",
+   "scanned": true,
+   "orientation_soi": "portrait",
+   "flags": [
+    "footnotes",
+    "scan"
+   ]
+  },
+  "edge_case": "",
+  "units": 1000000,
+  "units_label": "millions",
+  "text_layer": false,
+  "page_count": 14,
+  "soi_page_count": 7,
+  "expected_row_count": 150,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector",
+   "geography"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 2955000000,
+   "total_fv": 3383900000,
+   "cash": 148800000,
+   "assets": 3599600000,
+   "liab": 44200000,
+   "pc": 3555400000,
+   "income": 92900000,
+   "exp": 82700000,
+   "nii": 10200000,
+   "R": 132100000,
+   "U": 400500000,
+   "ops": 542800000
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Biotechnology",
+    "cost": 337000000,
+    "fair_value": 472000000,
+    "pct_of_partners_capital": 0.132756
+   },
+   {
+    "sector": "Climate technology",
+    "cost": 443400000,
+    "fair_value": 523100000,
+    "pct_of_partners_capital": 0.147128
+   },
+   {
+    "sector": "Consumer internet",
+    "cost": 314200000,
+    "fair_value": 356700000,
+    "pct_of_partners_capital": 0.100326
+   },
+   {
+    "sector": "Cybersecurity",
+    "cost": 421200000,
+    "fair_value": 604800000,
+    "pct_of_partners_capital": 0.170107
+   },
+   {
+    "sector": "Digital health",
+    "cost": 430600000,
+    "fair_value": 392000000,
+    "pct_of_partners_capital": 0.110255
+   },
+   {
+    "sector": "Enterprise software",
+    "cost": 255800000,
+    "fair_value": 235100000,
+    "pct_of_partners_capital": 0.066125
+   },
+   {
+    "sector": "Fintech",
+    "cost": 554200000,
+    "fair_value": 665900000,
+    "pct_of_partners_capital": 0.187293
+   },
+   {
+    "sector": "Semiconductors",
+    "cost": 198600000,
+    "fair_value": 134300000,
+    "pct_of_partners_capital": 0.037774
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Equity": {
+    "1": 0,
+    "2": 0,
+    "3": 2338200000,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 58400000,
+    "NAV": 0
+   },
+   "Debt": {
+    "1": 0,
+    "2": 437400000,
+    "3": 549900000,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}

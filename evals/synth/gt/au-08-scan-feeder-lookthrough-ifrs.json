@@ -1,0 +1,563 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Ashcombe Capital Partners VII, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 9815000,
+     "raw": "9,815"
+    },
+    "fair_value": {
+     "value": 14931000,
+     "raw": "14,931"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Varrow Ventures, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2251000,
+     "raw": "2,251"
+    },
+    "fair_value": {
+     "value": 3423000,
+     "raw": "3,423"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Redwater Mid-Market Fund X, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 15629000,
+     "raw": "15,629"
+    },
+    "fair_value": {
+     "value": 17882000,
+     "raw": "17,882"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Grisedale Ventures XIV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 26856000,
+     "raw": "26,856"
+    },
+    "fair_value": {
+     "value": 24412000,
+     "raw": "24,412"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ullesthorpe Co-Investment Fund I, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 18058000,
+     "raw": "18,058"
+    },
+    "fair_value": {
+     "value": 23709000,
+     "raw": "23,709"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ullesthorpe Mid-Market Fund VI, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 38455000,
+     "raw": "38,455"
+    },
+    "fair_value": {
+     "value": 35389000,
+     "raw": "35,389"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 1516000,
+     "raw": "1,516"
+    },
+    "fair_value": {
+     "value": 1936000,
+     "raw": "1,936"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Maidstone Capital Partners VIII, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 12581000,
+     "raw": "12,581"
+    },
+    "fair_value": {
+     "value": 13910000,
+     "raw": "13,910"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Abernook Ventures III, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 1874000,
+     "raw": "1,874"
+    },
+    "fair_value": {
+     "value": 2967000,
+     "raw": "2,967"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Elmridge Opportunities Fund, Ltd.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 31543000,
+     "raw": "31,543"
+    },
+    "fair_value": {
+     "value": 32750000,
+     "raw": "32,750"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ullesthorpe Senior Equity III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 7484000,
+     "raw": "7,484"
+    },
+    "fair_value": {
+     "value": 8694000,
+     "raw": "8,694"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Marchbank Co-Investment Fund XV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 21224000,
+     "raw": "21,224"
+    },
+    "fair_value": {
+     "value": 23468000,
+     "raw": "23,468"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Coldharbour Co-Investment Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2558000,
+     "raw": "2,558"
+    },
+    "fair_value": {
+     "value": 2936000,
+     "raw": "2,936"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 216000,
+     "raw": "216"
+    },
+    "fair_value": {
+     "value": 234000,
+     "raw": "234"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ashwell Infrastructure Fund",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 26933000,
+     "raw": "26,933"
+    },
+    "fair_value": {
+     "value": 32868000,
+     "raw": "32,868"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Dunstable Energy Transition Partners VII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6320000,
+     "raw": "6,320"
+    },
+    "fair_value": {
+     "value": 10666000,
+     "raw": "10,666"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Wilmcote Infrastructure Partners XII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 5660000,
+     "raw": "5,660"
+    },
+    "fair_value": {
+     "value": 10091000,
+     "raw": "10,091"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Nantwell Energy Transition Partners IV",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 12405000,
+     "raw": "12,405"
+    },
+    "fair_value": {
+     "value": 15012000,
+     "raw": "15,012"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Wraxall Infrastructure Partners XV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 6496000,
+     "raw": "6,496"
+    },
+    "fair_value": {
+     "value": 6858000,
+     "raw": "6,858"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Netherby Infrastructure Partners XIV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 10243000,
+     "raw": "10,243"
+    },
+    "fair_value": {
+     "value": 16911000,
+     "raw": "16,911"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Redwater Energy Transition Partners VIII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 4344000,
+     "raw": "4,344"
+    },
+    "fair_value": {
+     "value": 3950000,
+     "raw": "3,950"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Juniper Vale Infrastructure Partners",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 17289000,
+     "raw": "17,289"
+    },
+    "fair_value": {
+     "value": 21158000,
+     "raw": "21,158"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Polgarth Ventures I",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 4653000,
+     "raw": "4,653"
+    },
+    "fair_value": {
+     "value": 8004000,
+     "raw": "8,004"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kilnsey Buyout Fund VII",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 11497000,
+     "raw": "11,497"
+    },
+    "fair_value": {
+     "value": 16459000,
+     "raw": "16,459"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kilnsey Mid-Market Fund XI",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 66826000,
+     "raw": "66,826"
+    },
+    "fair_value": {
+     "value": 61127000,
+     "raw": "61,127"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Harwood Lane Equity Partners III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 2652000,
+     "raw": "2,652"
+    },
+    "fair_value": {
+     "value": 4375000,
+     "raw": "4,375"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Pennick Opportunities Fund XI, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 23617000,
+     "raw": "23,617"
+    },
+    "fair_value": {
+     "value": 30392000,
+     "raw": "30,392"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Brockhurst Opportunities Fund V",
+    "instrument_type": "Investments in private investment companies",
+    "total_cost": {
+     "value": 26971000,
+     "raw": "26,971"
+    },
+    "fair_value": {
+     "value": 48259000,
+     "raw": "48,259"
+    },
+    "source": {
+     "page": 6
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    6
+   ],
+   "totalCost": {
+    "value": 415966000,
+    "raw": "415,966"
+   },
+   "totalFairValue": {
+    "value": 492771000,
+    "raw": "492,771"
+   },
+   "totalPartnersCapital": {
+    "value": 498970000,
+    "raw": "498,970"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Brackenridge Master Fund, L.P.",
+  "general_partner": "Brackenridge GP, LLC",
+  "audit_firm": "Harrow & Lyle LLP",
+  "accounting_method": "IFRS",
+  "fund_type": "Fund of Funds",
+  "period_end": "2025-12-31",
+  "total_partners_capital": 498970000,
+  "total_investments_fair_value": 492771000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "au-08-scan-feeder-lookthrough-ifrs",
+  "pdf": "au-08-scan-feeder-lookthrough-ifrs.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (audited.py)",
+  "seed": 8007,
+  "task": {
+   "target": "holdings",
+   "fund": "Brackenridge Offshore Feeder Fund ICAV",
+   "look_through": true
+  },
+  "dimensions": {
+   "family": "audited",
+   "style": "condensed_serif",
+   "fund_type": "fof",
+   "accounting": "ifrs",
+   "gains": "unrealized",
+   "multi_fund": "look_through",
+   "target": "holdings",
+   "scanned": true,
+   "numfmt": "eur_thousands",
+   "length": "short",
+   "hierarchy": "domicile_strategy",
+   "flags": [
+    "cost_col",
+    "unfunded"
+   ]
+  },
+  "edge_case": "",
+  "units": 1000,
+  "units_label": "euro thousands",
+  "currency": "EUR",
+  "text_layer": false,
+  "page_count": 8,
+  "soi_page_count": 1,
+  "expected_row_count": 28,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "fair_value",
+   "total_cost"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "fv": 492771000,
+   "cash": 7738000,
+   "recv": 136000,
+   "assets": 500645000,
+   "liab": 1675000,
+   "na": 498970000
+  },
+  "net_assets_label": "Net assets attributable to holders of redeemable participating shares",
+  "funds_in_document": [
+   {
+    "name": "Brackenridge Offshore Feeder Fund ICAV",
+    "role": "feeder",
+    "soi_pages": [
+     3
+    ],
+    "rows": 1,
+    "net_assets": 187437000,
+    "total_fair_value": 180428000
+   },
+   {
+    "name": "Brackenridge Master Fund, L.P.",
+    "role": "master",
+    "soi_pages": [
+     6
+    ],
+    "rows": 28,
+    "net_assets": 498970000,
+    "total_fair_value": 492771000
+   }
+  ],
+  "unfunded_commitments": [
+   4936000,
+   0,
+   7227000,
+   12555000,
+   7573000,
+   14218000,
+   469000,
+   0,
+   0,
+   2686000,
+   4905000,
+   0,
+   671000,
+   0,
+   18697000,
+   4980000,
+   0,
+   1913000,
+   3659000,
+   7993000,
+   0,
+   1864000,
+   0,
+   3803000,
+   5719000,
+   0,
+   3292000,
+   0
+  ],
+  "other_rows": 2,
+  "exited_rows": 0,
+  "feeder_share_of_master": 0.3616
+ }
+}

@@ -1,0 +1,473 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Kilnsey Ventures",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 15273000,
+     "raw": "$15,273,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Juniper Vale Mid-Market Fund IV",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 9672000,
+     "raw": "9,672,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Ashcombe Opportunities Fund VI",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 42066000,
+     "raw": "42,066,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Redwater Buyout Fund",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 17302000,
+     "raw": "17,302,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Coldharbour Senior Equity VII",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 6160000,
+     "raw": "6,160,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Maidstone Growth Partners X, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 22954000,
+     "raw": "22,954,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 1344000,
+     "raw": "1,344,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Calloway Mezzanine Partners",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 8434000,
+     "raw": "8,434,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Eastling Mezzanine Partners V",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 23282000,
+     "raw": "23,282,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Rushmere Mezzanine Partners III, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 12157000,
+     "raw": "12,157,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Northwick Credit Opportunities Fund X, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 26715000,
+     "raw": "26,715,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Fennimore Direct Lending Fund XVI, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 18436000,
+     "raw": "18,436,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Quarrington Senior Debt Fund VI, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 9917000,
+     "raw": "9,917,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Wraxall Mezzanine Partners, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 24980000,
+     "raw": "24,980,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Netherby Mezzanine Partners II",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 7440000,
+     "raw": "7,440,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Upton Ferris Ventures IV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 22124000,
+     "raw": "22,124,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Foxcote Senior Equity",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 12010000,
+     "raw": "12,010,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Pennick Ventures XIV",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 236531000,
+     "raw": "236,531,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Fennimore Equity Partners VII",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 5653000,
+     "raw": "5,653,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Abernook Buyout Fund, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 7236000,
+     "raw": "7,236,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Calloway Capital Partners IX",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 11544000,
+     "raw": "11,544,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Foxcote Capital Partners, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 20591000,
+     "raw": "20,591,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Grisedale Opportunities Fund",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 5821000,
+     "raw": "5,821,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Edgecott Growth Partners XIV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 10123000,
+     "raw": "10,123,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Vellacott Buyout Fund",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 50840000,
+     "raw": "50,840,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Northwick Opportunities Fund VI, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 21282000,
+     "raw": "21,282,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Gorsefield Growth Partners V",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 2185000,
+     "raw": "2,185,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Calloway Opportunities Fund III",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 10776000,
+     "raw": "10,776,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Brackwater Buyout Fund VIII, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 4913000,
+     "raw": "4,913,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Orchard Bay Mid-Market Fund XIV, L.P.",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 8772000,
+     "raw": "8,772,000"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Other",
+    "instrument_type": "Investments in private investment companies",
+    "fair_value": {
+     "value": 4824000,
+     "raw": "4,824,000"
+    },
+    "source": {
+     "page": 3
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    3
+   ],
+   "totalCost": {
+    "value": 599484000,
+    "raw": "$599,484,000"
+   },
+   "totalFairValue": {
+    "value": 681357000,
+    "raw": "$681,357,000"
+   },
+   "totalPartnersCapital": {
+    "value": 714611000,
+    "raw": "$714,611,000"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Hollisbrook Private Markets Fund, L.P.",
+  "general_partner": "Hollisbrook GP, LLC",
+  "audit_firm": "Askew, Rane & Co. LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Fund of Funds",
+  "period_end": "2025-03-31",
+  "total_partners_capital": 714611000,
+  "total_investments_fair_value": 681357000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "au-01-text-gaap-fof",
+  "pdf": "au-01-text-gaap-fof.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (audited.py)",
+  "seed": 8000,
+  "task": {
+   "target": "holdings"
+  },
+  "dimensions": {
+   "family": "audited",
+   "style": "condensed_kpmg",
+   "fund_type": "fof",
+   "accounting": "us_gaap",
+   "gains": "unrealized",
+   "multi_fund": "single",
+   "target": "holdings",
+   "scanned": false,
+   "numfmt": "dollars_full",
+   "length": "short",
+   "hierarchy": "domicile_strategy",
+   "flags": [
+    "footnotes",
+    "unfunded"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "currency": "USD",
+  "text_layer": true,
+  "page_count": 5,
+  "soi_page_count": 1,
+  "expected_row_count": 31,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "fair_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "fv": 681357000,
+   "cash": 30813000,
+   "recv": 6395000,
+   "assets": 718565000,
+   "liab": 3954000,
+   "na": 714611000
+  },
+  "net_assets_label": "Total partners' capital (net assets)",
+  "funds_in_document": [
+   {
+    "name": "Hollisbrook Private Markets Fund, L.P.",
+    "role": "single",
+    "soi_pages": [
+     3
+    ],
+    "rows": 31,
+    "net_assets": 714611000,
+    "total_fair_value": 681357000
+   }
+  ],
+  "unfunded_commitments": [
+   5109000,
+   0,
+   2401000,
+   2961000,
+   870000,
+   0,
+   620000,
+   508000,
+   0,
+   0,
+   5064000,
+   0,
+   3604000,
+   0,
+   835000,
+   0,
+   0,
+   0,
+   0,
+   2329000,
+   2610000,
+   10375000,
+   3155000,
+   0,
+   18878000,
+   4164000,
+   0,
+   5230000,
+   905000,
+   3908000,
+   0
+  ],
+  "other_rows": 2,
+  "exited_rows": 0
+ }
+}

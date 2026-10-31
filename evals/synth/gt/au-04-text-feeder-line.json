@@ -1,0 +1,130 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Ottercombe Master Partners, L.P.",
+    "instrument_type": "Investment in master fund",
+    "total_cost": {
+     "value": 208850000,
+     "raw": "$208,850,000"
+    },
+    "fair_value": {
+     "value": 221131000,
+     "raw": "$221,131,000"
+    },
+    "source": {
+     "page": 3
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    3
+   ],
+   "totalCost": {
+    "value": 208850000,
+    "raw": "$208,850,000"
+   },
+   "totalFairValue": {
+    "value": 221131000,
+    "raw": "$221,131,000"
+   },
+   "totalPartnersCapital": {
+    "value": 224285000,
+    "raw": "$224,285,000"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Ottercombe Partners (Onshore) Feeder, L.P.",
+  "general_partner": "Ottercombe GP, LLC",
+  "audit_firm": "Doverell & Marsh LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Equity",
+  "period_end": "2024-12-31",
+  "total_partners_capital": 224285000,
+  "total_investments_fair_value": 221131000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "au-04-text-feeder-line",
+  "pdf": "au-04-text-feeder-line.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (audited.py)",
+  "seed": 8003,
+  "task": {
+   "target": "holdings",
+   "fund": "Ottercombe Partners (Onshore) Feeder, L.P."
+  },
+  "dimensions": {
+   "family": "audited",
+   "style": "condensed_serif",
+   "fund_type": "buyout",
+   "accounting": "us_gaap",
+   "gains": "unrealized",
+   "multi_fund": "feeder_line",
+   "target": "holdings",
+   "scanned": false,
+   "numfmt": "dollars_full",
+   "length": "short",
+   "hierarchy": "type_industry",
+   "flags": [
+    "cost_col",
+    "footnotes"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "currency": "USD",
+  "text_layer": true,
+  "page_count": 9,
+  "soi_page_count": 1,
+  "expected_row_count": 1,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "fair_value",
+   "total_cost"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "fv": 221131000,
+   "cash": 2501000,
+   "recv": 1573000,
+   "assets": 225205000,
+   "liab": 920000,
+   "na": 224285000
+  },
+  "net_assets_label": "Total partners' capital (net assets)",
+  "funds_in_document": [
+   {
+    "name": "Ottercombe Partners (Onshore) Feeder, L.P.",
+    "role": "feeder",
+    "soi_pages": [
+     3
+    ],
+    "rows": 1,
+    "net_assets": 224285000,
+    "total_fair_value": 221131000
+   },
+   {
+    "name": "Ottercombe Master Partners, L.P.",
+    "role": "master",
+    "soi_pages": [
+     6,
+     7,
+     8
+    ],
+    "rows": 70,
+    "net_assets": 597975000,
+    "total_fair_value": 572951000
+   }
+  ],
+  "unfunded_commitments": null,
+  "other_rows": 0,
+  "exited_rows": 0,
+  "feeder_share_of_master": 0.3698
+ }
+}
