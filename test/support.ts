@@ -56,6 +56,21 @@ export function script(code: string): AssistantMessage {
 
 export const DONE = fauxAssistantMessage([fauxText("done")]);
 
+/** The agent's turn that records the system prompt in effect (base text plus named sections, latest wins), then answers `done`. */
+export function doneSeeingSystem(seen: { system?: string }): FauxResponseStep {
+	return (request) => {
+		const sections: Record<string, string | null> = {};
+		const base: string[] = [];
+		for (const message of request.messages) {
+			if (message.role !== "system") continue;
+			base.push(typeof message.content === "string" ? message.content : message.content.map((block) => block.text).join("\n"));
+			Object.assign(sections, message.sections ?? {});
+		}
+		seen.system = [...base, ...Object.values(sections).filter((text): text is string => text !== null)].join("\n");
+		return DONE;
+	};
+}
+
 /** The agent's final turn, recording what the last script printed: the model is the only reader of a tool result. */
 export function doneAfter(seen: { output?: string }): FauxResponseStep {
 	return (request) => {

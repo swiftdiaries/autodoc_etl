@@ -9,7 +9,7 @@ export type Target = "holdings" | "fund_attrs";
  * Per-conversation job record. Written in the creating commit, read by every op to find its sandbox. `revisions`
  * counts the answers given without a result; the host's wait loop reads it to decide whether to send the agent back.
  */
-export const Job = defineDoc<{ pdfPath?: string; target?: Target; sandbox?: SandboxSpec; result?: JsonValue; revisions?: number }>({
+export const Job = defineDoc<{ pdfPath?: string; target?: Target; scope?: string; sandbox?: SandboxSpec; result?: JsonValue; revisions?: number }>({
 	kind: "autodoc.job",
 	version: 1,
 	scope: "conversation",
@@ -119,12 +119,18 @@ export const OutputSchemas = {
 };
 export type OutputSchemaName = keyof typeof OutputSchemas;
 
-/** A script that passed validation, kept for few-shot retrieval on later documents. */
+/**
+ * A script that passed validation, kept for few-shot retrieval on later documents. A PDF is untrusted input and can
+ * steer the agent into writing instructions into its script, so the script is stored stripped of comments and long
+ * strings, and only jobs in the same `scope` ever see it.
+ */
 export type StoredPipeline = {
 	script: string;
 	target: Target;
+	scope: string;
 	profile: DocProfile;
 };
+export const DEFAULT_SCOPE = "default";
 
 /** The pipeline library, shared by every job in the session. Newest last; capped so the doc stays small. */
 export const Pipelines = defineDoc<{ pipelines: StoredPipeline[] }>({

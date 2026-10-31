@@ -1,12 +1,13 @@
 import { createHash } from "node:crypto";
 import type { JsonValue } from "@earendil-works/chord";
 import type { Context } from "@earendil-works/chord/context";
-import { hasApi, type ImageContent, type TextContent, Type, type Usage } from "@earendil-works/pi-ai";
+import { hasApi, type ImageContent, type Static, type TextContent, Type, type Usage } from "@earendil-works/pi-ai";
 import { defineDoc, defineTool, type ModelRef, type ToolExecutionApi, type ToolRegistration } from "@earendil-works/pi-durable";
 import { Check, Errors } from "typebox/value";
-import { OutputSchemas, type OutputSchemaName, type RawHoldingRow } from "../domain.ts";
+import { OutputSchemas, type OutputSchemaName, type RawHoldingRow, type RawTotals } from "../domain.ts";
 import type { SandboxRegistry } from "../sandbox/provider.ts";
 import { jobSandbox } from "./doc-ops.ts";
+import { parseMoney } from "./money.ts";
 import { parseRef, Workspace } from "./workspace.ts";
 
 /** A ref (resolved to content on the host) or a small JSON value built by the script. */
@@ -68,16 +69,35 @@ async function itemContent(workspace: Workspace, item: unknown): Promise<TextCon
 	return typeof content === "string" ? { type: "text", text: `[${item as string}]\n${content}` } : content;
 }
 
-/** Provenance is the op's to fill: the ref says which page and table, the model only says which row. */
-function finish(schema: OutputSchemaName, output: JsonValue, item: unknown): JsonValue {
-	if (schema === "any") return (output as { result: JsonValue }).result ?? null;
-	if (schema !== "holding_rows") return output;
+type UnitOf = (page: number) => number;
+
+const defined = (fields: Record<string, JsonValue | undefined>): Record<string, JsonValue> =>
+	Object.fromEntries(Object.entries(fields).filter((entry): entry is [string, JsonValue] => entry[1] !== undefined));
+
+/**
+ * Provenance and numbers are the op's to fill, never the model's: the ref says which page and table, the model only
+ * says which row, and the printed cells become Money here with the page's unit from `inspect_pdf`.
+ */
+function finish(schema: OutputSchemaName, output: JsonValue, item: unknown, unitOf: UnitOf): JsonValue {
 	const ref = parseRef(item);
 	const page = ref?.page ?? 0;
-	return (output as { rows: RawHoldingRow[] }).rows.map(({ row, ...rest }) => ({
-		...rest,
-		source: { page, ...(ref?.kind === "table" ? { table: item as string } : {}), ...(row === undefined ? {} : { row }) },
-	}));
+	const money = (raw: string | undefined) => (raw === undefined ? undefined : parseMoney(raw, unitOf(page)));
+	switch (schema) {
+		case "any":
+			return (output as { result: JsonValue }).result ?? null;
+		case "holding_rows":
+			return (output as { rows: RawHoldingRow[] }).rows.map(({ row, ...rest }) => ({
+				...rest,
+				...defined({ total_cost: money(rest.total_cost_raw), fair_value: money(rest.fair_value_raw), unrealized_gain_loss: money(rest.unrealized_gain_loss_raw) }),
+				source: { page, ...(ref?.kind === "table" ? { table: item as string } : {}), ...(row === undefined ? {} : { row }) },
+			}));
+		case "totals": {
+			const raw = output as Static<typeof RawTotals>;
+			return { ...raw, ...defined({ totalCost: money(raw.total_cost_raw), totalFairValue: money(raw.total_fair_value_raw), totalPartnersCapital: money(raw.total_partners_capital_raw) }) };
+		}
+		default:
+			return output;
+	}
 }
 
 /**
@@ -85,7 +105,7 @@ function finish(schema: OutputSchemaName, output: JsonValue, item: unknown): Jso
  * the cache doc, not a nested task, is what makes a repeat free. At-least-once: a crash after the response and
  * before its commit pays twice.
  */
-export async function callModel(api: ToolExecutionApi, workspace: Workspace, deps: LlmOpDeps, call: ModelCall, context: Context): Promise<ModelResult> {
+export async function callModel(api: ToolExecutionApi, workspace: Workspace, deps: LlmOpDeps, call: ModelCall, context: Context, unitOf: UnitOf = () => 1): Promise<ModelResult> {
 	const schemaName = call.schema ?? "any";
 	const schema = OutputSchemas[schemaName];
 	const modelRef = { provider: deps.extractModel.provider, modelId: call.model ?? deps.extractModel.modelId };
@@ -125,7 +145,7 @@ export async function callModel(api: ToolExecutionApi, workspace: Workspace, dep
 		const problems = [...Errors(schema, raw)].slice(0, 3).map((error) => `${error.instancePath || "/"}: ${error.message}`);
 		throw new Error(`model output does not match schema ${schemaName}: ${problems.join("; ")}`);
 	}
-	const output = finish(schemaName, raw as JsonValue, call.item);
+	const output = finish(schemaName, raw as JsonValue, call.item, unitOf);
 
 	await api.commit(async (tx) => {
 		const doc = await tx.doc(LlmCache, api.conversationId);
@@ -187,12 +207,13 @@ class Batch {
 		readonly workspace: Workspace,
 		readonly deps: LlmOpDeps,
 		readonly op: string,
+		readonly unitOf: UnitOf,
 		readonly context: Context,
 	) {}
 
 	async one(call: Omit<ModelCall, "op">): Promise<Settled> {
 		try {
-			const result = await callModel(this.api, this.workspace, this.deps, { op: this.op, ...call }, this.context);
+			const result = await callModel(this.api, this.workspace, this.deps, { op: this.op, ...call }, this.context, this.unitOf);
 			this.usage = addUsage(this.usage, result.usage);
 			if (result.cached) this.cached++;
 			return { value: result.output };
@@ -247,7 +268,9 @@ function mergeRecords(records: readonly Record<string, JsonValue>[]): Record<str
 export function createLlmOps(deps: LlmOpDeps): ToolRegistration[] {
 	const open = async (api: ToolExecutionApi, op: string, context: Context) => {
 		const { workspace } = await jobSandbox(api, deps.sandboxes, context);
-		return new Batch(api, workspace, deps, op, context);
+		const profile = await workspace.profile();
+		const unitOf: UnitOf = (page) => profile?.pages.find((candidate) => candidate.n === page)?.unit ?? 1;
+		return new Batch(api, workspace, deps, op, unitOf, context);
 	};
 
 	const llmMap = defineTool({

@@ -3,7 +3,8 @@ import type { Context } from "@earendil-works/chord/context";
 import { Type } from "@earendil-works/pi-ai";
 import { defineTool, type ToolExecutionApi, type ToolTaskInput } from "@earendil-works/pi-durable";
 import { Check, Errors } from "typebox/value";
-import { type DocProfile, type Holding, HoldingsResult, Job, MAX_STORED_PIPELINES, Pipelines, type Target, TargetSchemas } from "../domain.ts";
+import { DEFAULT_SCOPE, type DocProfile, type Holding, HoldingsResult, Job, MAX_STORED_PIPELINES, Pipelines, type Target, TargetSchemas } from "../domain.ts";
+import { sanitizeScript } from "../library.ts";
 import { Workspace } from "./workspace.ts";
 
 const Issue = Type.Object({
@@ -114,10 +115,10 @@ export function normalizeResult(target: Target, result: unknown): unknown {
 	};
 }
 
-async function workspaceOf(api: ToolExecutionApi, context: Context): Promise<{ workspace: Workspace; target: Target }> {
+async function workspaceOf(api: ToolExecutionApi, context: Context): Promise<{ workspace: Workspace; target: Target; scope: string }> {
 	const job = await api.snapshot(Job, api.conversationId, context);
 	if (job?.sandbox === undefined || job.target === undefined) throw new Error("no job on this conversation");
-	return { workspace: new Workspace(job.sandbox.hostDir), target: job.target };
+	return { workspace: new Workspace(job.sandbox.hostDir), target: job.target, scope: job.scope ?? DEFAULT_SCOPE };
 }
 
 /** The codemode script this nested call runs in: walk up to the model-issued call and read its `code` argument. */
@@ -165,7 +166,7 @@ export const emitResult = defineTool({
 	structuredOutputSchema: Type.Object({ accepted: Type.Boolean(), issues: Type.Array(Issue) }),
 	callers: ["tools"],
 	execute: async (args, api, context) => {
-		const { workspace, target } = await workspaceOf(api, context);
+		const { workspace, target, scope } = await workspaceOf(api, context);
 		if (args.target !== target) {
 			return { output: [{ type: "text", text: `this job's target is ${target}` }], structuredOutput: { accepted: false, issues: [{ severity: "high", type: "target", field: "target", message: `this job extracts ${target}` }] } };
 		}
@@ -179,7 +180,7 @@ export const emitResult = defineTool({
 				(await tx.doc(Job, api.conversationId)).result = result;
 				if (script !== undefined && profile !== undefined) {
 					const library = await tx.doc(Pipelines);
-					library.pipelines.push({ script, target, profile });
+					library.pipelines.push({ script: sanitizeScript(script), target, scope, profile });
 					if (library.pipelines.length > MAX_STORED_PIPELINES) library.pipelines.splice(0, library.pipelines.length - MAX_STORED_PIPELINES);
 				}
 			}, context);

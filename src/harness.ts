@@ -5,13 +5,15 @@ import type { JsonValue } from "@earendil-works/chord";
 import type { Context } from "@earendil-works/chord/context";
 import type { Models } from "@earendil-works/pi-ai/models";
 import { CodemodeSandbox } from "@earendil-works/pi-codemode";
-import { type ConversationId, createRegistry, defineExtension, Harness, type ModelRef, type Storage } from "@earendil-works/pi-durable";
+import { AssistantEntry, type ConversationId, createRegistry, defineExtension, Harness, type ModelRef, type Storage, UsageDoc } from "@earendil-works/pi-durable";
 import { createCodemodeExtension } from "@earendil-works/pi-durable/codemode";
-import { Job, Requests, type Target } from "./domain.ts";
+import { DEFAULT_SCOPE, Job, Requests, type Target } from "./domain.ts";
+import type { Similarity } from "./library.ts";
 import { createDocOps } from "./ops/doc-ops.ts";
 import { createLlmOps } from "./ops/llm-ops.ts";
 import { parseMoney } from "./ops/money.ts";
 import { checkOps } from "./ops/validate.ts";
+import { autodocSection } from "./prompt.ts";
 import { SandboxRegistry, type SandboxProvider } from "./sandbox/provider.ts";
 
 export interface AutodocOptions {
@@ -28,6 +30,8 @@ export interface AutodocOptions {
 	maxRevisions?: number;
 	/** Model requests in flight per LLM op. Default 4. */
 	concurrency?: number;
+	/** Ranks stored pipelines for few-shot reuse. Default `layoutSimilarity` in domain.ts. */
+	similarity?: Similarity;
 }
 
 export interface JobRequest {
@@ -35,12 +39,23 @@ export interface JobRequest {
 	target: Target;
 	/** Resubmitting the same id returns the same job. */
 	requestId: string;
+	/** Pipeline library partition this job reads from and writes to. Default "default". */
+	scope?: string;
+}
+
+export interface JobStats {
+	usdCost: number;
+	/** Model answers in the job's conversation. */
+	turns: number;
+	/** Codemode scripts the agent ran. */
+	scripts: number;
 }
 
 export interface JobHandle {
 	readonly conversationId: ConversationId;
 	/** The result `emit_result` accepted. Rejects when the agent gives up before one is committed. */
 	wait(context: Context): Promise<JsonValue>;
+	stats(context: Context): Promise<JobStats>;
 }
 
 export interface Autodoc {
@@ -77,6 +92,7 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 			name: "autodoc",
 			// Ops reach their sandbox through `sandboxes` and the Job doc, not the Harness `env`; there is no shell tool.
 			tools: [...createDocOps({ sandboxes }), ...createLlmOps({ sandboxes, extractModel, concurrency: options.concurrency }), ...checkOps],
+			sections: [autodocSection(options.similarity === undefined ? {} : { similarity: options.similarity })],
 		}),
 	);
 
@@ -95,6 +111,7 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 					Object.assign(await tx.doc(Job, conversationId), {
 						pdfPath: request.pdfPath,
 						target: request.target,
+						scope: request.scope ?? DEFAULT_SCOPE,
 						sandbox: { provider: options.defaultSandbox, hostDir, allowedHosts: [] },
 					});
 					(await tx.doc(Requests)).byRequestId[request.requestId] = conversationId;
@@ -134,6 +151,17 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 							(await tx.doc(Job, conversation.id)).revisions = revisions + 1;
 						}, waitContext);
 					}
+				},
+				async stats(statsContext) {
+					const usage = await harness.snapshot(UsageDoc, conversation.id, statsContext);
+					const usdCost = [...Object.values(usage?.models ?? {}), ...Object.values(usage?.tools ?? {})].reduce((total, entry) => total + entry.cost.total, 0);
+					const page = await conversation.entries({ order: "ascending" }, 10_000, undefined, statsContext);
+					const answers = page.items.filter((entry) => AssistantEntry.is(entry));
+					const scripts = answers.flatMap((entry) => entry.model ?? []).reduce((count, message) => {
+						if (message.role !== "assistant") return count;
+						return count + message.content.filter((block) => block.type === "toolCall" && block.name === "codemode").length;
+					}, 0);
+					return { usdCost, turns: answers.length, scripts };
 				},
 			};
 		},
