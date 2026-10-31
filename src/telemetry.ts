@@ -32,9 +32,17 @@ export function startSpan(name: string, kind: SpanKind, attributes: Attributes, 
 	return tracer().startSpan(name, { attributes: { "langsmith.span.kind": kind, ...attributes } }, ctx);
 }
 
+/** Error messages can quote document cells or model output, so they follow the same content gate as prompts. */
 export function failSpan(span: Span, error: unknown): void {
-	span.recordException(error instanceof Error ? error : new Error(String(error)));
-	span.setStatus({ code: SpanStatusCode.ERROR, message: error instanceof Error ? error.message : String(error) });
+	const name = error instanceof Error ? error.name : "Error";
+	const message = error instanceof Error ? error.message : String(error);
+	if (captureContent()) {
+		span.recordException(error instanceof Error ? error : new Error(message));
+		span.setStatus({ code: SpanStatusCode.ERROR, message });
+		return;
+	}
+	span.setAttributes({ "error.type": name, ...contentAttrs("autodoc.error", message) });
+	span.setStatus({ code: SpanStatusCode.ERROR, message: name });
 }
 
 /** Run `fn` with `span` active (so nested `inSpan` calls parent to it), end it, and mark failures. */

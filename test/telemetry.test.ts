@@ -111,10 +111,18 @@ describe("a traced job", () => {
 		expect(agent.attributes["gen_ai.usage.total_tokens"]).toEqual(expect.any(Number));
 	}, 120_000);
 
-	it("marks a failed job as an error with the exception recorded", async () => {
+	it("marks a failed job as an error, keeping the message out unless AUTODOC_TRACE_CONTENT=1", async () => {
 		const spans = await runJob("trace-3");
 		const job = named(spans, "job ")[0]!;
 		expect(job.status.code).toBe(2);
+		expect(job.attributes).toMatchObject({ "error.type": "Error", "autodoc.error.size": expect.any(Number), "autodoc.error.sha": expect.any(String) });
+		expect(job.events.some((event) => event.name === "exception")).toBe(false);
+		expect(JSON.stringify({ attributes: spans.map((span) => span.attributes), status: spans.map((span) => span.status) })).not.toMatch(/no accepted result/);
+	}, 120_000);
+
+	it("records the failed job's exception when AUTODOC_TRACE_CONTENT=1", async () => {
+		process.env.AUTODOC_TRACE_CONTENT = "1";
+		const job = named(await runJob("trace-3c"), "job ")[0]!;
 		expect(job.events.some((event) => event.name === "exception")).toBe(true);
 		expect(job.status.message).toMatch(/no accepted result/);
 	}, 120_000);
