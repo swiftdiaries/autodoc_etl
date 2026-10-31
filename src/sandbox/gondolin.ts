@@ -12,6 +12,8 @@ export interface GondolinOptions {
 	vmm?: "qemu" | "krun";
 	memory?: string;
 	cpus?: number;
+	/** Default `cow`, which writes a qcow2 overlay under /tmp; `readonly` needs no overlay, and the ops only write to the mount. */
+	rootfsMode?: "readonly" | "memory" | "cow";
 }
 
 /** Guest paths never reach the agent: every path an op takes or returns is workspace-relative. */
@@ -39,6 +41,7 @@ export function gondolinProvider(options: GondolinOptions = {}): SandboxProvider
 				},
 				...(options.memory === undefined ? {} : { memory: options.memory }),
 				...(options.cpus === undefined ? {} : { cpus: options.cpus }),
+				...(options.rootfsMode === undefined ? {} : { rootfs: { mode: options.rootfsMode } }),
 				vfs: { mounts: { [GUEST_WORKSPACE]: new RealFSProvider(spec.hostDir) } },
 			});
 			return {
