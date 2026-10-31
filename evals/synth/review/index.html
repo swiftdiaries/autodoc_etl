@@ -1,0 +1,212 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Synth eval review</title>
+<style>
+	:root { --pass:#1a7f37; --fail:#cf222e; --warn:#fff3b0; --line:#d0d7de; --mut:#6e7781; }
+	* { box-sizing: border-box; }
+	body { margin:0; font:13px/1.35 system-ui,sans-serif; height:100vh; display:flex; flex-direction:column; }
+	header { padding:6px 10px; border-bottom:1px solid var(--line); display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+	header select { max-width:340px; }
+	#metrics { padding:4px 10px; border-bottom:1px solid var(--line); background:#f6f8fa; display:flex; gap:14px; flex-wrap:wrap; }
+	#metrics span b { font-variant-numeric:tabular-nums; }
+	.bad { color:var(--fail); } .good { color:var(--pass); }
+	main { flex:1; display:flex; min-height:0; }
+	#pdfpane { flex:1 1 40%; border-right:1px solid var(--line); display:flex; flex-direction:column; }
+	#pdfpane iframe { flex:1; border:0; }
+	#right { flex:1 1 60%; display:flex; flex-direction:column; min-width:0; }
+	#rows { flex:1; overflow:auto; }
+	table { border-collapse:collapse; width:100%; }
+	th { position:sticky; top:0; background:#fff; text-align:left; border-bottom:1px solid var(--line); padding:3px 6px; z-index:1; }
+	td { padding:2px 6px; border-bottom:1px solid #eaeef2; vertical-align:top; }
+	tr.r { cursor:pointer; } tr.r.sel td { background:#ddf4ff; }
+	tr.pr td { border-bottom:1px solid var(--line); }
+	td.who { color:var(--mut); width:34px; }
+	td.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+	.m { background:var(--warn); }
+	.st-pass { border-left:4px solid var(--pass); } .st-fail { border-left:4px solid var(--fail); }
+	.flag { font-size:11px; padding:0 4px; border-radius:3px; background:#eee; margin-left:4px; }
+	.flag.gt { background:#ffd8b5; }
+	#panel { border-top:2px solid var(--line); padding:8px 10px; display:flex; flex-direction:column; gap:6px; background:#f6f8fa; }
+	#panel .line { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+	button { padding:4px 10px; border:1px solid var(--line); border-radius:5px; background:#fff; cursor:pointer; }
+	button.pass.on { background:var(--pass); color:#fff; } button.fail.on { background:var(--fail); color:#fff; }
+	button.gt.on { background:#bc4c00; color:#fff; } button.def.on { background:#6e7781; color:#fff; }
+	input[type=text], textarea { border:1px solid var(--line); border-radius:4px; padding:3px 6px; font:inherit; }
+	textarea { width:100%; height:42px; }
+	#status { color:var(--mut); } kbd { background:#fff; border:1px solid var(--line); border-radius:3px; padding:0 3px; }
+	details { padding:2px 10px; } .none { padding:20px; color:var(--mut); }
+</style>
+<header>
+	<button id="prevdoc">&larr; doc</button>
+	<select id="docsel"></select>
+	<button id="nextdoc">doc &rarr;</button>
+	<span id="docprog" class="mut"></span>
+	<span>Doc verdict:
+		<button class="pass" data-v="pass">Pass</button>
+		<button class="fail" data-v="fail">Fail</button>
+		<button class="def" data-v="defer">Defer</button>
+	</span>
+	<input type="text" id="docnote" placeholder="doc note" size="40">
+	<label><input type="checkbox" id="onlydiff"> only mismatches/unannotated</label>
+	<span id="status"></span>
+</header>
+<div id="metrics"></div>
+<details id="extra"><summary>Totals, run, fund attrs</summary><pre id="extrabody" style="margin:4px 0"></pre></details>
+<main>
+	<div id="pdfpane"><iframe id="pdf"></iframe></div>
+	<div id="right">
+		<div id="rows"></div>
+		<div id="panel">
+			<div class="line">
+				<b id="rowlabel">no row</b>
+				<button class="pass" data-s="pass">Pass <kbd>1</kbd></button>
+				<button class="fail" data-s="fail">Fail <kbd>2</kbd></button>
+				<button class="gt" id="gterr">GT error <kbd>3</kbd></button>
+				<input type="text" id="tag" list="taglist" placeholder="failure mode tag" size="24">
+				<datalist id="taglist"></datalist>
+				<span style="color:var(--mut)"><kbd>j</kbd>/<kbd>k</kbd> or arrows next/prev, <kbd>n</kbd> next unannotated, <kbd>Esc</kbd> leave field</span>
+			</div>
+			<textarea id="note" placeholder="row note"></textarea>
+		</div>
+	</div>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let docs = [], cur = null, sel = 0, ann = null, tags = [], view = [], timer = null;
+
+const pct = v => v == null ? "-" : (v * 100).toFixed(1) + "%";
+
+async function api(p, o) { const r = await fetch(p, o); return r.json(); }
+
+async function init() {
+	docs = await api("/api/docs");
+	tags = await api("/api/tags");
+	$("#docsel").innerHTML = docs.map(d => `<option value="${esc(d.id)}">${esc(d.id)}${d.missing_prediction ? "" : " [pred]"}${d.verdict ? " (" + d.verdict + ")" : ""}</option>`).join("");
+	const want = location.hash.slice(1) || docs.find(d => !d.missing_prediction)?.id || docs[0].id;
+	load(want);
+}
+
+async function load(id) {
+	await flush();
+	cur = await api("/api/doc/" + encodeURIComponent(id));
+	ann = cur.annotation; ann.rows ||= {};
+	location.hash = id; $("#docsel").value = id;
+	$("#docnote").value = ann.note || "";
+	renderMetrics(); sel = 0; render(); select(0);
+	$("#pdf").src = cur.pdf ? `/pdf/${encodeURIComponent(id)}#page=1` : "about:blank";
+	const i = docs.findIndex(d => d.id === id);
+	$("#docprog").textContent = `${i + 1}/${docs.length}, ${docs.filter(d => d.verdict).length} judged`;
+}
+
+function renderMetrics() {
+	const m = cur.metrics, r = cur.run;
+	if (!cur.has_pred) $("#metrics").innerHTML = `<b class="bad">no prediction</b>` + (m ? ` <span>score.py: all row metrics zero</span>` : "");
+	else if (m) {
+		const f = (k, n) => `<span>${n || k} <b class="${m[k] < 0.9 ? "bad" : "good"}">${pct(m[k])}</b></span>`;
+		$("#metrics").innerHTML = ["precision","recall","f1"].map(k => f(k)).join("") + f("field_accuracy","field") + f("provenance_accuracy","provenance") +
+			f("numeric_exact","numeric") + f("raw_exact","raw") + f("completeness") + f("totals_ok","totals") +
+			`<span>reconciled <b>${m.reconciled}</b></span>` +
+			(r ? `<span>cost <b>$${(r.usd_cost ?? 0).toFixed(3)}</b></span><span>latency <b>${((r.latency_ms ?? 0) / 1000).toFixed(1)}s</b></span><span>turns <b>${r.turns}</b></span>` : "");
+	} else $("#metrics").innerHTML = "<span>no score.py report entry</span>";
+	$("#extrabody").textContent = JSON.stringify({ gt_totals: cur.gt_totals, pred_totals: cur.pred_totals, run: cur.run, fund_attrs: cur.fund_attrs }, null, 2);
+}
+
+function cell(h, k) { return h ? esc((h[k] || {}).raw ?? "") : ""; }
+function rowHtml(r, idx) {
+	const d = new Set(r.diff), g = r.gt, p = r.pred;
+	const mk = (f, t) => d.has(f) || d.has(f + "_raw") ? `<span class="m">${t}</span>` : t;
+	const line = (h, who, other) => {
+		if (!h) return `<td class="who">${who}</td><td colspan="6" style="color:var(--mut)">${other}</td>`;
+		const pg = (h.source || {}).page;
+		return `<td class="who">${who}</td>
+			<td>${mk("name", esc(h.company_name))}${h.company_name_zh ? " " + mk("name_zh", esc(h.company_name_zh)) : ""}</td>
+			<td>${mk("instrument", esc(h.instrument_type))}</td>
+			<td class="num">${mk("cost", cell(h, "total_cost"))}</td><td class="num">${mk("fair_value", cell(h, "fair_value"))}</td>
+			<td>${mk("currency", esc(h.currency || ""))}</td><td class="num">${mk("page", pg ?? "")}${(h.source || {}).table ? " <small>" + esc(h.source.table) + "</small>" : ""}</td>`;
+	};
+	const a = ann.rows[r.key] || {};
+	const cls = `r ${idx === sel ? "sel" : ""} ${a.status ? "st-" + a.status : ""}`;
+	const flags = (a.gt_error ? `<span class="flag gt">GT err</span>` : "") + (a.tag ? `<span class="flag">${esc(a.tag)}</span>` : "") + (a.note ? `<span class="flag">note</span>` : "");
+	return `<tr class="${cls}" data-i="${idx}">${line(g, "GT", "(no GT row: extra prediction)")}</tr>
+		<tr class="${cls} pr" data-i="${idx}">${line(p, "pred", cur.has_pred ? "(missing from prediction)" : "(no prediction)")}<td>${flags}</td></tr>`;
+}
+
+function render() {
+	const keep = $("#onlydiff").checked;
+	view = cur.rows.map((r, i) => i).filter(i => !keep || cur.rows[i].diff.length || !cur.rows[i].pred || !cur.rows[i].gt || !(ann.rows[cur.rows[i].key] || {}).status);
+	$("#rows").innerHTML = `<table><thead><tr><th></th><th>company</th><th>instrument</th><th>cost</th><th>fair value</th><th>ccy</th><th>page</th><th>annot</th></tr></thead><tbody>${view.map(i => rowHtml(cur.rows[i], i)).join("")}</tbody></table>` +
+		(view.length ? "" : `<div class="none">nothing to show</div>`);
+	document.querySelector("tr.sel")?.scrollIntoView({ block: "nearest" });
+	document.querySelectorAll("[data-v]").forEach(b => b.classList.toggle("on", ann.verdict === b.dataset.v));
+	$("#taglist").innerHTML = tags.map(t => `<option value="${esc(t)}">`).join("");
+}
+
+function select(i, jump = true) {
+	sel = Math.max(0, Math.min(cur.rows.length - 1, i));
+	const r = cur.rows[sel]; if (!r) return;
+	const a = ann.rows[r.key] || {};
+	$("#rowlabel").textContent = `${sel + 1}/${cur.rows.length} ${(r.gt || r.pred).company_name.slice(0, 40)}`;
+	document.querySelectorAll("[data-s]").forEach(b => b.classList.toggle("on", a.status === b.dataset.s));
+	$("#gterr").classList.toggle("on", !!a.gt_error);
+	$("#tag").value = a.tag || ""; $("#note").value = a.note || "";
+	render();
+	if (jump && r.page && cur.pdf) $("#pdf").src = `/pdf/${encodeURIComponent(cur.id)}?p=${r.page}#page=${r.page}`;
+}
+
+function setRow(patch) {
+	const r = cur.rows[sel]; if (!r) return;
+	ann.rows[r.key] = { ...(ann.rows[r.key] || {}), ...patch };
+	const a = ann.rows[r.key];
+	if (!a.status && !a.gt_error && !a.tag && !a.note) delete ann.rows[r.key];
+	if (a.tag && !tags.includes(a.tag)) tags.push(a.tag);
+	save(); select(sel, false);
+}
+
+function save() {
+	$("#status").textContent = "saving...";
+	clearTimeout(timer); timer = setTimeout(flush, 300);
+}
+async function flush() {
+	if (!cur || !timer) return; clearTimeout(timer); timer = null;
+	ann.note = $("#docnote").value;
+	await api("/api/annotation/" + encodeURIComponent(cur.id), { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(ann) });
+	const d = docs.find(d => d.id === cur.id); if (d) d.verdict = ann.verdict;
+	$("#status").textContent = "saved " + new Date().toLocaleTimeString();
+}
+
+const nextUn = dir => {
+	for (let k = 1; k <= cur.rows.length; k++) {
+		const i = (sel + dir * k + cur.rows.length * 2) % cur.rows.length;
+		if (!(ann.rows[cur.rows[i].key] || {}).status) return i;
+	}
+	return sel;
+};
+
+$("#rows").onclick = e => { const tr = e.target.closest("tr[data-i]"); if (tr) select(+tr.dataset.i); };
+$("#docsel").onchange = e => load(e.target.value);
+const step = d => { const i = docs.findIndex(x => x.id === cur.id) + d; if (docs[i]) load(docs[i].id); };
+$("#prevdoc").onclick = () => step(-1); $("#nextdoc").onclick = () => step(1);
+$("#onlydiff").onchange = render;
+document.querySelectorAll("[data-v]").forEach(b => b.onclick = () => { ann.verdict = ann.verdict === b.dataset.v ? null : b.dataset.v; save(); render(); });
+document.querySelectorAll("[data-s]").forEach(b => b.onclick = () => setRow({ status: (ann.rows[cur.rows[sel].key] || {}).status === b.dataset.s ? null : b.dataset.s }));
+$("#gterr").onclick = () => setRow({ gt_error: !(ann.rows[cur.rows[sel].key] || {}).gt_error });
+$("#tag").oninput = e => setRow({ tag: e.target.value.trim() });
+$("#note").oninput = e => setRow({ note: e.target.value });
+$("#docnote").oninput = save;
+addEventListener("keydown", e => {
+	if (e.target.matches("input[type=text],textarea")) { if (e.key === "Escape") e.target.blur(); return; }
+	if (e.metaKey || e.ctrlKey) return;
+	const k = e.key, row = cur.rows[sel], st = (ann.rows[row?.key] || {}).status;
+	if (k === "1") setRow({ status: st === "pass" ? null : "pass" });
+	else if (k === "2") setRow({ status: st === "fail" ? null : "fail" });
+	else if (k === "3") $("#gterr").click();
+	else if (k === "j" || k === "ArrowDown") { e.preventDefault(); select(sel + 1); }
+	else if (k === "k" || k === "ArrowUp") { e.preventDefault(); select(sel - 1); }
+	else if (k === "n") select(nextUn(1));
+	else if (k === "t") { e.preventDefault(); $("#tag").focus(); }
+	else if (k === "ArrowRight") step(1); else if (k === "ArrowLeft") step(-1);
+});
+addEventListener("beforeunload", () => { if (timer) flush(); });
+init();
+</script>
