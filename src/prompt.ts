@@ -13,7 +13,7 @@ Doc ops (Python in the sandbox):
 - py({ code, items }) -> RESULT. Python with ITEMS = the items, refs resolved: a page ref is its text, a table ref its rows as lists of cell strings (a cell can split a word), an image ref its path.
 
 LLM ops (model on the host, cached by item, prompt and schema: rerunning an identical call is free, a changed prompt calls the model again; variables do not survive between scripts):
-- llm_map({ items, prompt, schema, glean }) -> one result per item, in order. A failed item is \`{ error, item }\` in its place. schema "holding_rows" returns the row list for each item: the model's fields plus \`source: { page, table, row }\` from the ref and \`total_cost\`, \`fair_value\`, \`unrealized_gain_loss\` as \`{ value, raw }\` parsed on the host from the *_raw cells with the page's unit. The model never produces a number.
+- llm_map({ items, prompt, schema, glean }) -> one result per item, in order. A failed item is \`{ error, item }\` in its place. schema "holding_rows" returns the row list for each item: the model's fields plus \`source: { page, table, row }\` from the ref and \`total_cost\`, \`fair_value\`, \`unrealized_gain_loss\` as \`{ value, raw }\` parsed on the host from the *_raw cells with the page's unit; a *_raw field stays only when its cell does not parse. The model never produces a number.
 - llm_filter({ items, prompt }) -> the items whose yes/no answer is yes.
 - llm_reduce({ items, prompt, schema, chunkSize }) -> one value folded over chunks.
 - llm_resolve({ items, prompt, blockBy }) -> records merged when the model says two with the same blockBy key are the same entity.
@@ -39,9 +39,7 @@ const soi = doc.pages.filter((p) => /schedule of investments/i.test(p.head.slice
 const sal = doc.pages.find((p) => /statement of (assets and liabilities|net assets|financial position)/i.test(p.head.slice(0, 2).join(" ")));
 const tableRefs = soi.flatMap((p) => p.tables.map((t) => t.ref));
 const rows = await tools.llm_map({ items: tableRefs, prompt: HOLDINGS_PROMPT, schema: "holding_rows" });
-const holdings = rows.filter(Array.isArray).flat()
-  .filter((r) => !/^(total|subtotal)/i.test(r.company_name))
-  .map(({ total_cost_raw, fair_value_raw, unrealized_gain_loss_raw, ...r }) => r);
+const holdings = rows.filter(Array.isArray).flat().filter((r) => !/^(total|subtotal)/i.test(r.company_name));
 const [t] = await tools.llm_map({ items: [tableRefs.at(-1)], prompt: "This is the last Schedule of Investments table. Copy the grand total row's cost and fair value cells exactly as printed.", schema: "totals" });
 const [pc] = await tools.llm_map({ items: [\`page:\${sal.n}\`], prompt: "Copy the total partners' capital (or total net assets) amount exactly as printed.", schema: "totals" });
 const totals = { soiPages: soi.map((p) => p.n), totalCost: t.totalCost, totalFairValue: t.totalFairValue, totalPartnersCapital: pc.totalPartnersCapital };
@@ -51,11 +49,10 @@ text(accepted ? "accepted" : JSON.stringify(issues));`;
 const FUND_POSITIONS_SCRIPT = `const doc = await tools.inspect_pdf({});
 const schedule = doc.pages.filter((p) => p.tables.some((t) => /commitment|vintage|net irr|nav/i.test(t.header.join(" "))));
 const tableRefs = schedule.flatMap((p) => p.tables.map((t) => t.ref));
-const printed = (r) => Object.fromEntries(Object.entries(r).filter(([key]) => !key.endsWith("_raw")));
 const rows = await tools.llm_map({ items: tableRefs, prompt: FUND_POSITIONS_PROMPT, schema: "fund_rows" });
-const positions = rows.filter(Array.isArray).flat().filter((r) => !/^(total|subtotal)/i.test(r.fund_name)).map(printed);
+const positions = rows.filter(Array.isArray).flat().filter((r) => !/^(total|subtotal)/i.test(r.fund_name));
 const [t] = await tools.llm_map({ items: [tableRefs.at(-1)], prompt: "This is the last schedule table. Copy the grand total row's amount cells exactly as printed.", schema: "fund_totals" });
-const totals = { schedulePages: schedule.map((p) => p.n), ...printed(t) };
+const totals = { schedulePages: schedule.map((p) => p.n), ...t };
 const { accepted, issues } = await tools.emit_result({ target: "fund_positions", result: { positions, totals } });
 text(accepted ? "accepted" : JSON.stringify(issues));`;
 
@@ -70,7 +67,7 @@ export const FUND_POSITIONS_PROMPT =
 	"This is one table of an investor's schedule of fund investments (commitments, contributions, distributions, NAV, performance). Return one row per fund: fund_name as printed, asset_class and vintage (a four-digit year) when printed, commitment_date as an ISO date when printed, and every amount, net IRR and multiple cell copied exactly as printed into its *_raw field (\"-\", \"NM\" and \"13.3%\" stay as they are). Leave a field out when the table has no such column. Skip subtotal, total, and group heading rows. Cite the r<n> row index as row.";
 
 const FUND_POSITIONS_GUIDE = `Each position is one fund the investor holds. The schema's fields are fund_name, asset_class, vintage, commitment_date, commitment, contributed, distributions, nav, total_value, net_irr, moic and source. Take only the columns the schedule prints: a performance table may have just fund_name, vintage, commitment and net_irr.
-- llm_map with schema fund_rows returns each row with the *_raw cells parsed on the host into \`{ value, raw }\`: amounts in whole dollars with the page's unit ("-" is 0, "NM" and "N/A" are null), net_irr in percent points ("13.3%" is 13.3), moic as the multiple ("1.45x" is 1.45). Strip the *_raw fields before emitting. schema fund_totals does the same for the grand total row and returns commitment, contributed, distributions, nav and total_value.
+- llm_map with schema fund_rows returns each row with the *_raw cells parsed on the host into \`{ value, raw }\`: amounts in whole dollars with the page's unit ("-" is 0, "NM" and "N/A" are null), net_irr in percent points ("13.3%" is 13.3), moic as the multiple ("1.45x" is 1.45). A *_raw field stays only when its cell does not parse. schema fund_totals does the same for the grand total row and returns commitment, contributed, distributions, nav and total_value.
 - totals.schedulePages lists every page of the schedule, continuations included. The totals come from the printed grand total row, never from summing your rows.
 - Validation sums nav (commitment when the schedule has no nav column) against the printed total. A column with more than 10% null cells is rejected, so re-read the page rather than emit nulls. Each row's total_value should equal nav plus distributions.
 Sketch that passes on a text-layer schedule; adapt it to what inspect_pdf and peek show:

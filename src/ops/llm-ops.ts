@@ -111,11 +111,20 @@ const SCHEMA_CELLS: Partial<Record<OutputSchemaName, readonly (readonly [raw: st
 	],
 };
 
-/** The parsed cells of one raw record, with the page's unit. A cell that is not a number is left out. */
-function parsedCells(schema: OutputSchemaName, raw: Record<string, unknown>, unit: number): Record<string, JsonValue> {
-	return defined(
-		Object.fromEntries((SCHEMA_CELLS[schema] ?? []).map(([rawField, field, parse]) => [field, typeof raw[rawField] === "string" ? parse(raw[rawField], unit) : undefined])),
-	);
+/**
+ * A raw record with its printed cells parsed at the page's unit. Each parsed field carries its `raw`, so the `*_raw`
+ * copy goes; a cell that does not parse keeps only its `*_raw`, for the script to see.
+ */
+function withParsedCells(schema: OutputSchemaName, record: Record<string, JsonValue>, unit: number): Record<string, JsonValue> {
+	const out = { ...record };
+	for (const [rawField, field, parse] of SCHEMA_CELLS[schema] ?? []) {
+		const raw = record[rawField];
+		const parsed = typeof raw === "string" ? parse(raw, unit) : undefined;
+		if (parsed === undefined || parsed === null) continue;
+		out[field] = parsed;
+		delete out[rawField];
+	}
+	return out;
 }
 
 type SchemaNode = { properties?: Record<string, SchemaNode>; items?: SchemaNode; required?: readonly string[] };
@@ -163,13 +172,12 @@ function finish(schema: OutputSchemaName, output: JsonValue, item: unknown, unit
 		case "holding_rows":
 		case "fund_rows":
 			return (output as { rows: ({ row?: number } & Record<string, JsonValue>)[] }).rows.map(({ row, ...rest }) => ({
-				...rest,
-				...parsedCells(schema, rest, unit),
+				...withParsedCells(schema, rest, unit),
 				source: { page, ...(ref?.kind === "table" ? { table: item as string } : {}), ...(row === undefined ? {} : { row }) },
 			}));
 		case "totals":
 		case "fund_totals":
-			return { ...(output as Record<string, JsonValue>), ...parsedCells(schema, output as Record<string, unknown>, unit) };
+			return withParsedCells(schema, output as Record<string, JsonValue>, unit);
 		default:
 			return output;
 	}
