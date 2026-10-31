@@ -1,0 +1,2935 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Alder Buyout Partners III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 54800000,
+     "raw": "54.8"
+    },
+    "fair_value": {
+     "value": 80000000,
+     "raw": "80.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Alder Venture Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 68200000,
+     "raw": "68.2"
+    },
+    "fair_value": {
+     "value": 91500000,
+     "raw": "91.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Buyout Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 38000000,
+     "raw": "38.0"
+    },
+    "fair_value": {
+     "value": 26000000,
+     "raw": "26.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Real Assets IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 18800000,
+     "raw": "18.8"
+    },
+    "fair_value": {
+     "value": 34900000,
+     "raw": "34.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Secondary Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 63600000,
+     "raw": "63.6"
+    },
+    "fair_value": {
+     "value": 97200000,
+     "raw": "97.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 18000000,
+     "raw": "18.0"
+    },
+    "fair_value": {
+     "value": 27800000,
+     "raw": "27.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Growth Partners VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 22500000,
+     "raw": "22.5"
+    },
+    "fair_value": {
+     "value": 20100000,
+     "raw": "20.1"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Real Assets VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 15400000,
+     "raw": "15.4"
+    },
+    "fair_value": {
+     "value": 22600000,
+     "raw": "22.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Venture Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 9000000,
+     "raw": "9.0"
+    },
+    "fair_value": {
+     "value": 10100000,
+     "raw": "10.1"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Venture Partners IV, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 19000000,
+     "raw": "19.0"
+    },
+    "fair_value": {
+     "value": 23000000,
+     "raw": "23.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Buyout Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 8200000,
+     "raw": "8.2"
+    },
+    "fair_value": {
+     "value": 7000000,
+     "raw": "7.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Buyout Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 8400000,
+     "raw": "8.4"
+    },
+    "fair_value": {
+     "value": 11900000,
+     "raw": "11.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Credit Opportunities III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 43600000,
+     "raw": "43.6"
+    },
+    "fair_value": {
+     "value": 38300000,
+     "raw": "38.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Growth Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 61900000,
+     "raw": "61.9"
+    },
+    "fair_value": {
+     "value": 72300000,
+     "raw": "72.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Growth Partners I, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 76600000,
+     "raw": "76.6"
+    },
+    "fair_value": {
+     "value": 98400000,
+     "raw": "98.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Real Assets I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 47800000,
+     "raw": "47.8"
+    },
+    "fair_value": {
+     "value": 53200000,
+     "raw": "53.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Venture Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 14100000,
+     "raw": "14.1"
+    },
+    "fair_value": {
+     "value": 16100000,
+     "raw": "16.1"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Venture Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 14500000,
+     "raw": "14.5"
+    },
+    "fair_value": {
+     "value": 15900000,
+     "raw": "15.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Venture Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 23500000,
+     "raw": "23.5"
+    },
+    "fair_value": {
+     "value": 26000000,
+     "raw": "26.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Growth Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 77700000,
+     "raw": "77.7"
+    },
+    "fair_value": {
+     "value": 131400000,
+     "raw": "131.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Secondary Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 116200000,
+     "raw": "116.2"
+    },
+    "fair_value": {
+     "value": 131400000,
+     "raw": "131.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Buyout Partners V, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 6600000,
+     "raw": "6.6"
+    },
+    "fair_value": {
+     "value": 8000000,
+     "raw": "8.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Credit Opportunities IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 27700000,
+     "raw": "27.7"
+    },
+    "fair_value": {
+     "value": 36000000,
+     "raw": "36.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Credit Opportunities IV, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 67900000,
+     "raw": "67.9"
+    },
+    "fair_value": {
+     "value": 83800000,
+     "raw": "83.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Growth Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 56900000,
+     "raw": "56.9"
+    },
+    "fair_value": {
+     "value": 82300000,
+     "raw": "82.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Buyout Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 11900000,
+     "raw": "11.9"
+    },
+    "fair_value": {
+     "value": 13700000,
+     "raw": "13.7"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Credit Opportunities VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 38800000,
+     "raw": "38.8"
+    },
+    "fair_value": {
+     "value": 57100000,
+     "raw": "57.1"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Venture Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 20600000,
+     "raw": "20.6"
+    },
+    "fair_value": {
+     "value": 19400000,
+     "raw": "19.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dellwood Credit Opportunities III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 54400000,
+     "raw": "54.4"
+    },
+    "fair_value": {
+     "value": 62500000,
+     "raw": "62.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dellwood Real Assets IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 15300000,
+     "raw": "15.3"
+    },
+    "fair_value": {
+     "value": 16100000,
+     "raw": "16.1"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dellwood Venture Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 22400000,
+     "raw": "22.4"
+    },
+    "fair_value": {
+     "value": 19200000,
+     "raw": "19.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dellwood Venture Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 215200000,
+     "raw": "215.2"
+    },
+    "fair_value": {
+     "value": 276300000,
+     "raw": "276.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dunmore Venture Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 250300000,
+     "raw": "250.3"
+    },
+    "fair_value": {
+     "value": 287900000,
+     "raw": "287.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dunmore Venture Partners VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 206700000,
+     "raw": "206.7"
+    },
+    "fair_value": {
+     "value": 268700000,
+     "raw": "268.7"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Growth Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 200000000,
+     "raw": "200.0"
+    },
+    "fair_value": {
+     "value": 252800000,
+     "raw": "252.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Buyout Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 9800000,
+     "raw": "9.8"
+    },
+    "fair_value": {
+     "value": 9400000,
+     "raw": "9.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Credit Opportunities II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 8700000,
+     "raw": "8.7"
+    },
+    "fair_value": {
+     "value": 12300000,
+     "raw": "12.3"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Growth Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 42100000,
+     "raw": "42.1"
+    },
+    "fair_value": {
+     "value": 55700000,
+     "raw": "55.7"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 18700000,
+     "raw": "18.7"
+    },
+    "fair_value": {
+     "value": 15400000,
+     "raw": "15.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Real Assets II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 74300000,
+     "raw": "74.3"
+    },
+    "fair_value": {
+     "value": 97600000,
+     "raw": "97.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Secondary Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 22500000,
+     "raw": "22.5"
+    },
+    "fair_value": {
+     "value": 25300000,
+     "raw": "25.3"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Venture Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 41300000,
+     "raw": "41.3"
+    },
+    "fair_value": {
+     "value": 29400000,
+     "raw": "29.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Buyout Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 8000000,
+     "raw": "8.0"
+    },
+    "fair_value": {
+     "value": 6300000,
+     "raw": "6.3"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Venture Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 21300000,
+     "raw": "21.3"
+    },
+    "fair_value": {
+     "value": 13400000,
+     "raw": "13.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fenwick Real Assets II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 5800000,
+     "raw": "5.8"
+    },
+    "fair_value": {
+     "value": 5200000,
+     "raw": "5.2"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fenwick Real Assets II, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 9900000,
+     "raw": "9.9"
+    },
+    "fair_value": {
+     "value": 13600000,
+     "raw": "13.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fenwick Real Assets VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 26000000,
+     "raw": "26.0"
+    },
+    "fair_value": {
+     "value": 34400000,
+     "raw": "34.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Garrow Real Assets IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 47500000,
+     "raw": "47.5"
+    },
+    "fair_value": {
+     "value": 62900000,
+     "raw": "62.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Garrow Real Assets VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 13400000,
+     "raw": "13.4"
+    },
+    "fair_value": {
+     "value": 13700000,
+     "raw": "13.7"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Greywell Growth Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 73600000,
+     "raw": "73.6"
+    },
+    "fair_value": {
+     "value": 78200000,
+     "raw": "78.2"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Greywell Real Assets VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 9100000,
+     "raw": "9.1"
+    },
+    "fair_value": {
+     "value": 14600000,
+     "raw": "14.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Greywell Real Assets VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 8800000,
+     "raw": "8.8"
+    },
+    "fair_value": {
+     "value": 5200000,
+     "raw": "5.2"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Secondary Partners IV, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 9600000,
+     "raw": "9.6"
+    },
+    "fair_value": {
+     "value": 10100000,
+     "raw": "10.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Secondary Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 10500000,
+     "raw": "10.5"
+    },
+    "fair_value": {
+     "value": 15900000,
+     "raw": "15.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Secondary Partners VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 14600000,
+     "raw": "14.6"
+    },
+    "fair_value": {
+     "value": 15500000,
+     "raw": "15.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Venture Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 15500000,
+     "raw": "15.5"
+    },
+    "fair_value": {
+     "value": 14700000,
+     "raw": "14.7"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Venture Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 24300000,
+     "raw": "24.3"
+    },
+    "fair_value": {
+     "value": 22400000,
+     "raw": "22.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Venture Partners V, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 21600000,
+     "raw": "21.6"
+    },
+    "fair_value": {
+     "value": 26900000,
+     "raw": "26.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Hartsmoor Growth Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 54300000,
+     "raw": "54.3"
+    },
+    "fair_value": {
+     "value": 76700000,
+     "raw": "76.7"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Hartsmoor Secondary Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 3500000,
+     "raw": "3.5"
+    },
+    "fair_value": {
+     "value": 4300000,
+     "raw": "4.3"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Hartsmoor Secondary Partners IV, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 4600000,
+     "raw": "4.6"
+    },
+    "fair_value": {
+     "value": 5800000,
+     "raw": "5.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Hartsmoor Secondary Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 44900000,
+     "raw": "44.9"
+    },
+    "fair_value": {
+     "value": 54900000,
+     "raw": "54.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ironvale Credit Opportunities II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 10800000,
+     "raw": "10.8"
+    },
+    "fair_value": {
+     "value": 15000000,
+     "raw": "15.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ironvale Credit Opportunities II, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 12400000,
+     "raw": "12.4"
+    },
+    "fair_value": {
+     "value": 22600000,
+     "raw": "22.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ironvale Growth Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 40300000,
+     "raw": "40.3"
+    },
+    "fair_value": {
+     "value": 45600000,
+     "raw": "45.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ironvale Growth Partners VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 19100000,
+     "raw": "19.1"
+    },
+    "fair_value": {
+     "value": 26200000,
+     "raw": "26.2"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ironvale Real Assets VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 30700000,
+     "raw": "30.7"
+    },
+    "fair_value": {
+     "value": 21600000,
+     "raw": "21.6"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ironvale Secondary Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 26200000,
+     "raw": "26.2"
+    },
+    "fair_value": {
+     "value": 18600000,
+     "raw": "18.6"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ironvale Secondary Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 26500000,
+     "raw": "26.5"
+    },
+    "fair_value": {
+     "value": 39600000,
+     "raw": "39.6"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ironvale Secondary Partners III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 18200000,
+     "raw": "18.2"
+    },
+    "fair_value": {
+     "value": 17000000,
+     "raw": "17.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ironvale Secondary Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 34200000,
+     "raw": "34.2"
+    },
+    "fair_value": {
+     "value": 30000000,
+     "raw": "30.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Real Assets I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 198800000,
+     "raw": "198.8"
+    },
+    "fair_value": {
+     "value": 99400000,
+     "raw": "99.4"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Secondary Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 36100000,
+     "raw": "36.1"
+    },
+    "fair_value": {
+     "value": 38800000,
+     "raw": "38.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Secondary Partners III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 39000000,
+     "raw": "39.0"
+    },
+    "fair_value": {
+     "value": 24400000,
+     "raw": "24.4"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Growth Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 44200000,
+     "raw": "44.2"
+    },
+    "fair_value": {
+     "value": 60500000,
+     "raw": "60.5"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Growth Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 23400000,
+     "raw": "23.4"
+    },
+    "fair_value": {
+     "value": 18700000,
+     "raw": "18.7"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Real Assets III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 6900000,
+     "raw": "6.9"
+    },
+    "fair_value": {
+     "value": 6000000,
+     "raw": "6.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Real Assets VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 22800000,
+     "raw": "22.8"
+    },
+    "fair_value": {
+     "value": 24000000,
+     "raw": "24.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Real Assets VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 23800000,
+     "raw": "23.8"
+    },
+    "fair_value": {
+     "value": 46400000,
+     "raw": "46.4"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Secondary Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 10500000,
+     "raw": "10.5"
+    },
+    "fair_value": {
+     "value": 11400000,
+     "raw": "11.4"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Secondary Partners V, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 16900000,
+     "raw": "16.9"
+    },
+    "fair_value": {
+     "value": 18600000,
+     "raw": "18.6"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Venture Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 31000000,
+     "raw": "31.0"
+    },
+    "fair_value": {
+     "value": 43200000,
+     "raw": "43.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kestrel Growth Partners VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 55000000,
+     "raw": "55.0"
+    },
+    "fair_value": {
+     "value": 43900000,
+     "raw": "43.9"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Real Assets II, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 60500000,
+     "raw": "60.5"
+    },
+    "fair_value": {
+     "value": 79400000,
+     "raw": "79.4"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Secondary Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 10700000,
+     "raw": "10.7"
+    },
+    "fair_value": {
+     "value": 11600000,
+     "raw": "11.6"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Secondary Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 34100000,
+     "raw": "34.1"
+    },
+    "fair_value": {
+     "value": 49000000,
+     "raw": "49.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Secondary Partners V, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 30600000,
+     "raw": "30.6"
+    },
+    "fair_value": {
+     "value": 26300000,
+     "raw": "26.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Secondary Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 12200000,
+     "raw": "12.2"
+    },
+    "fair_value": {
+     "value": 14800000,
+     "raw": "14.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Buyout Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 13800000,
+     "raw": "13.8"
+    },
+    "fair_value": {
+     "value": 6900000,
+     "raw": "6.9"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Credit Opportunities VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 134700000,
+     "raw": "134.7"
+    },
+    "fair_value": {
+     "value": 123600000,
+     "raw": "123.6"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Credit Opportunities VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 134600000,
+     "raw": "134.6"
+    },
+    "fair_value": {
+     "value": 218100000,
+     "raw": "218.1"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lorrimer Credit Opportunities VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 70400000,
+     "raw": "70.4"
+    },
+    "fair_value": {
+     "value": 45000000,
+     "raw": "45.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lorrimer Real Assets V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 39100000,
+     "raw": "39.1"
+    },
+    "fair_value": {
+     "value": 30700000,
+     "raw": "30.7"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lorrimer Venture Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 48400000,
+     "raw": "48.4"
+    },
+    "fair_value": {
+     "value": 50200000,
+     "raw": "50.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lorrimer Venture Partners III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 55200000,
+     "raw": "55.2"
+    },
+    "fair_value": {
+     "value": 75900000,
+     "raw": "75.9"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lorrimer Venture Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 5300000,
+     "raw": "5.3"
+    },
+    "fair_value": {
+     "value": 6300000,
+     "raw": "6.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lorrimer Venture Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 5100000,
+     "raw": "5.1"
+    },
+    "fair_value": {
+     "value": 6000000,
+     "raw": "6.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Marlowe Buyout Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 9800000,
+     "raw": "9.8"
+    },
+    "fair_value": {
+     "value": 10100000,
+     "raw": "10.1"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Marlowe Buyout Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 29600000,
+     "raw": "29.6"
+    },
+    "fair_value": {
+     "value": 35900000,
+     "raw": "35.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Marlowe Credit Opportunities II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 18000000,
+     "raw": "18.0"
+    },
+    "fair_value": {
+     "value": 15300000,
+     "raw": "15.3"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Marlowe Credit Opportunities VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 44700000,
+     "raw": "44.7"
+    },
+    "fair_value": {
+     "value": 56100000,
+     "raw": "56.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Marlowe Secondary Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 10300000,
+     "raw": "10.3"
+    },
+    "fair_value": {
+     "value": 9300000,
+     "raw": "9.3"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Marlowe Secondary Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 41800000,
+     "raw": "41.8"
+    },
+    "fair_value": {
+     "value": 42600000,
+     "raw": "42.6"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Credit Opportunities VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 32400000,
+     "raw": "32.4"
+    },
+    "fair_value": {
+     "value": 26700000,
+     "raw": "26.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Credit Opportunities I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 5500000,
+     "raw": "5.5"
+    },
+    "fair_value": {
+     "value": 3400000,
+     "raw": "3.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Venture Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 40800000,
+     "raw": "40.8"
+    },
+    "fair_value": {
+     "value": 58300000,
+     "raw": "58.3"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Venture Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 28800000,
+     "raw": "28.8"
+    },
+    "fair_value": {
+     "value": 47100000,
+     "raw": "47.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Credit Opportunities V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 25700000,
+     "raw": "25.7"
+    },
+    "fair_value": {
+     "value": 31500000,
+     "raw": "31.5"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Venture Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 19600000,
+     "raw": "19.6"
+    },
+    "fair_value": {
+     "value": 10300000,
+     "raw": "10.3"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Growth Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 20900000,
+     "raw": "20.9"
+    },
+    "fair_value": {
+     "value": 22900000,
+     "raw": "22.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Growth Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 19800000,
+     "raw": "19.8"
+    },
+    "fair_value": {
+     "value": 29500000,
+     "raw": "29.5"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Growth Partners II, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 17600000,
+     "raw": "17.6"
+    },
+    "fair_value": {
+     "value": 22100000,
+     "raw": "22.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Real Assets VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 10600000,
+     "raw": "10.6"
+    },
+    "fair_value": {
+     "value": 12400000,
+     "raw": "12.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Credit Opportunities VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 11500000,
+     "raw": "11.5"
+    },
+    "fair_value": {
+     "value": 17300000,
+     "raw": "17.3"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Growth Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 5100000,
+     "raw": "5.1"
+    },
+    "fair_value": {
+     "value": 7900000,
+     "raw": "7.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Growth Partners II, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 8300000,
+     "raw": "8.3"
+    },
+    "fair_value": {
+     "value": 4200000,
+     "raw": "4.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Real Assets III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 30500000,
+     "raw": "30.5"
+    },
+    "fair_value": {
+     "value": 41400000,
+     "raw": "41.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Secondary Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 22600000,
+     "raw": "22.6"
+    },
+    "fair_value": {
+     "value": 33000000,
+     "raw": "33.0"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Secondary Partners III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 18400000,
+     "raw": "18.4"
+    },
+    "fair_value": {
+     "value": 10400000,
+     "raw": "10.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Venture Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 54100000,
+     "raw": "54.1"
+    },
+    "fair_value": {
+     "value": 57000000,
+     "raw": "57.0"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Venture Partners III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 77500000,
+     "raw": "77.5"
+    },
+    "fair_value": {
+     "value": 62900000,
+     "raw": "62.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Quillon Growth Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 94000000,
+     "raw": "94.0"
+    },
+    "fair_value": {
+     "value": 97200000,
+     "raw": "97.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Quillon Growth Partners I, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 97600000,
+     "raw": "97.6"
+    },
+    "fair_value": {
+     "value": 106000000,
+     "raw": "106.0"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Quillon Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 11900000,
+     "raw": "11.9"
+    },
+    "fair_value": {
+     "value": 20100000,
+     "raw": "20.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Quillon Growth Partners VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 6600000,
+     "raw": "6.6"
+    },
+    "fair_value": {
+     "value": 6900000,
+     "raw": "6.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Quillon Secondary Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 89300000,
+     "raw": "89.3"
+    },
+    "fair_value": {
+     "value": 87200000,
+     "raw": "87.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Buyout Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 22000000,
+     "raw": "22.0"
+    },
+    "fair_value": {
+     "value": 32100000,
+     "raw": "32.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Credit Opportunities V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 17200000,
+     "raw": "17.2"
+    },
+    "fair_value": {
+     "value": 23200000,
+     "raw": "23.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Growth Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 14300000,
+     "raw": "14.3"
+    },
+    "fair_value": {
+     "value": 18800000,
+     "raw": "18.8"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Growth Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 7700000,
+     "raw": "7.7"
+    },
+    "fair_value": {
+     "value": 7700000,
+     "raw": "7.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Venture Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 105400000,
+     "raw": "105.4"
+    },
+    "fair_value": {
+     "value": 119200000,
+     "raw": "119.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Venture Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 70900000,
+     "raw": "70.9"
+    },
+    "fair_value": {
+     "value": 99800000,
+     "raw": "99.8"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Rosewick Buyout Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 85200000,
+     "raw": "85.2"
+    },
+    "fair_value": {
+     "value": 98200000,
+     "raw": "98.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Rosewick Credit Opportunities I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 29400000,
+     "raw": "29.4"
+    },
+    "fair_value": {
+     "value": 27200000,
+     "raw": "27.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Rosewick Credit Opportunities I, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 11300000,
+     "raw": "11.3"
+    },
+    "fair_value": {
+     "value": 14400000,
+     "raw": "14.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Rosewick Credit Opportunities III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 16600000,
+     "raw": "16.6"
+    },
+    "fair_value": {
+     "value": 19800000,
+     "raw": "19.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Rosewick Credit Opportunities III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 23100000,
+     "raw": "23.1"
+    },
+    "fair_value": {
+     "value": 22600000,
+     "raw": "22.6"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Rosewick Real Assets I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 77100000,
+     "raw": "77.1"
+    },
+    "fair_value": {
+     "value": 76600000,
+     "raw": "76.6"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Rosewick Real Assets I, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 57400000,
+     "raw": "57.4"
+    },
+    "fair_value": {
+     "value": 50200000,
+     "raw": "50.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Buyout Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 15400000,
+     "raw": "15.4"
+    },
+    "fair_value": {
+     "value": 17000000,
+     "raw": "17.0"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Real Assets III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 41500000,
+     "raw": "41.5"
+    },
+    "fair_value": {
+     "value": 47200000,
+     "raw": "47.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Venture Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 36200000,
+     "raw": "36.2"
+    },
+    "fair_value": {
+     "value": 41600000,
+     "raw": "41.6"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Venture Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 77700000,
+     "raw": "77.7"
+    },
+    "fair_value": {
+     "value": 100900000,
+     "raw": "100.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Buyout Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 13300000,
+     "raw": "13.3"
+    },
+    "fair_value": {
+     "value": 19800000,
+     "raw": "19.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Buyout Partners V, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 15900000,
+     "raw": "15.9"
+    },
+    "fair_value": {
+     "value": 10800000,
+     "raw": "10.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Growth Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 59000000,
+     "raw": "59.0"
+    },
+    "fair_value": {
+     "value": 82900000,
+     "raw": "82.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Growth Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 10100000,
+     "raw": "10.1"
+    },
+    "fair_value": {
+     "value": 11000000,
+     "raw": "11.0"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Secondary Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 26600000,
+     "raw": "26.6"
+    },
+    "fair_value": {
+     "value": 39800000,
+     "raw": "39.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Venture Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 41500000,
+     "raw": "41.5"
+    },
+    "fair_value": {
+     "value": 48800000,
+     "raw": "48.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Venture Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 31300000,
+     "raw": "31.3"
+    },
+    "fair_value": {
+     "value": 56400000,
+     "raw": "56.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Venture Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 22200000,
+     "raw": "22.2"
+    },
+    "fair_value": {
+     "value": 33200000,
+     "raw": "33.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Thornby Buyout Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 109200000,
+     "raw": "109.2"
+    },
+    "fair_value": {
+     "value": 154200000,
+     "raw": "154.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ulverton Buyout Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 81600000,
+     "raw": "81.6"
+    },
+    "fair_value": {
+     "value": 78200000,
+     "raw": "78.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ulverton Buyout Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 24900000,
+     "raw": "24.9"
+    },
+    "fair_value": {
+     "value": 22800000,
+     "raw": "22.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ulverton Growth Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 52100000,
+     "raw": "52.1"
+    },
+    "fair_value": {
+     "value": 59700000,
+     "raw": "59.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ulverton Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 2200000,
+     "raw": "2.2"
+    },
+    "fair_value": {
+     "value": 3000000,
+     "raw": "3.0"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Underhill Credit Opportunities IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 52800000,
+     "raw": "52.8"
+    },
+    "fair_value": {
+     "value": 81500000,
+     "raw": "81.5"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Underhill Real Assets III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 10500000,
+     "raw": "10.5"
+    },
+    "fair_value": {
+     "value": 16800000,
+     "raw": "16.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Valdane Credit Opportunities III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 22400000,
+     "raw": "22.4"
+    },
+    "fair_value": {
+     "value": 27300000,
+     "raw": "27.3"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Valdane Growth Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 17400000,
+     "raw": "17.4"
+    },
+    "fair_value": {
+     "value": 26700000,
+     "raw": "26.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Valdane Growth Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 32300000,
+     "raw": "32.3"
+    },
+    "fair_value": {
+     "value": 30600000,
+     "raw": "30.6"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Vantry Growth Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 10200000,
+     "raw": "10.2"
+    },
+    "fair_value": {
+     "value": 7000000,
+     "raw": "7.0"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Wexford Buyout Partners II, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 37000000,
+     "raw": "37.0"
+    },
+    "fair_value": {
+     "value": 44700000,
+     "raw": "44.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Wexford Credit Opportunities I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 27000000,
+     "raw": "27.0"
+    },
+    "fair_value": {
+     "value": 47300000,
+     "raw": "47.3"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Wexford Venture Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 61400000,
+     "raw": "61.4"
+    },
+    "fair_value": {
+     "value": 105200000,
+     "raw": "105.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Yarrow Buyout Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 38100000,
+     "raw": "38.1"
+    },
+    "fair_value": {
+     "value": 46200000,
+     "raw": "46.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Yarrow Buyout Partners V, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 36200000,
+     "raw": "36.2"
+    },
+    "fair_value": {
+     "value": 34900000,
+     "raw": "34.9"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yarrow Credit Opportunities II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 44800000,
+     "raw": "44.8"
+    },
+    "fair_value": {
+     "value": 46200000,
+     "raw": "46.2"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yarrow Venture Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 10900000,
+     "raw": "10.9"
+    },
+    "fair_value": {
+     "value": 11300000,
+     "raw": "11.3"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yarrow Venture Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 61100000,
+     "raw": "61.1"
+    },
+    "fair_value": {
+     "value": 111600000,
+     "raw": "111.6"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Buyout Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 41400000,
+     "raw": "41.4"
+    },
+    "fair_value": {
+     "value": 43700000,
+     "raw": "43.7"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Buyout Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "total_cost": {
+     "value": 70100000,
+     "raw": "70.1"
+    },
+    "fair_value": {
+     "value": 99200000,
+     "raw": "99.2"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Zephra Buyout Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 20100000,
+     "raw": "20.1"
+    },
+    "fair_value": {
+     "value": 24400000,
+     "raw": "24.4"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Zephra Buyout Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 22900000,
+     "raw": "22.9"
+    },
+    "fair_value": {
+     "value": 21300000,
+     "raw": "21.3"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Zephra Venture Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "total_cost": {
+     "value": 34500000,
+     "raw": "34.5"
+    },
+    "fair_value": {
+     "value": 42000000,
+     "raw": "42.0"
+    },
+    "source": {
+     "page": 9
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "totalCost": {
+    "value": 6792900000,
+    "raw": "6,792.9"
+   },
+   "totalFairValue": {
+    "value": 7964000000,
+    "raw": "7,964.0"
+   },
+   "totalPartnersCapital": {
+    "value": 8674600000,
+    "raw": "8,674.6"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Pinecroft Private Markets Fund of Funds III, L.P.",
+  "general_partner": "Pinecroft Capital GP III, LLC",
+  "audit_firm": "Wexcombe Hale LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Fund of Funds",
+  "period_end": "2025-09-30",
+  "total_partners_capital": 8674600000,
+  "total_investments_fair_value": 7964000000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-01-boxed-fof-asset_class",
+  "pdf": "synth-01-boxed-fof-asset_class.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 0,
+  "dimensions": {
+   "style": "boxed_grid",
+   "hierarchy": "asset_class",
+   "numfmt": "millions",
+   "length": "long",
+   "fund_type": "fof",
+   "extras": "none",
+   "scanned": false,
+   "orientation_soi": "landscape",
+   "flags": []
+  },
+  "edge_case": "",
+  "units": 1000000,
+  "units_label": "millions",
+  "text_layer": true,
+  "page_count": 13,
+  "soi_page_count": 6,
+  "expected_row_count": 175,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 6792900000,
+   "total_fv": 7964000000,
+   "cash": 640300000,
+   "assets": 8768700000,
+   "liab": 94100000,
+   "pc": 8674600000,
+   "income": 26100000,
+   "exp": 204100000,
+   "nii": -178000000,
+   "R": 180400000,
+   "U": 307700000,
+   "ops": 310100000
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Buyout",
+    "cost": 832200000,
+    "fair_value": 962700000,
+    "pct_of_partners_capital": 0.110979
+   },
+   {
+    "sector": "Growth equity",
+    "cost": 1371400000,
+    "fair_value": 1670200000,
+    "pct_of_partners_capital": 0.192539
+   },
+   {
+    "sector": "Private credit",
+    "cost": 986400000,
+    "fair_value": 1174100000,
+    "pct_of_partners_capital": 0.135349
+   },
+   {
+    "sector": "Real assets",
+    "cost": 902300000,
+    "fair_value": 926100000,
+    "pct_of_partners_capital": 0.10676
+   },
+   {
+    "sector": "Secondary",
+    "cost": 794200000,
+    "fair_value": 882800000,
+    "pct_of_partners_capital": 0.101768
+   },
+   {
+    "sector": "Venture capital",
+    "cost": 1906400000,
+    "fair_value": 2348100000,
+    "pct_of_partners_capital": 0.270687
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Fund interests": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "NAV": 7964000000
+   }
+  },
+  "note_holding_levels": [
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV"
+  ]
+ }
+}

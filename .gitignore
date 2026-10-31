@@ -1,0 +1,6 @@
+node_modules/
+*.sqlite
+work/
+__pycache__/
+.venv/
+evals/synth/pred/

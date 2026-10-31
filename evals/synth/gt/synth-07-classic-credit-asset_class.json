@@ -1,0 +1,1039 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Halvard Leasing Holdings, Inc.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 9605454,
+     "raw": "9,605,454"
+    },
+    "fair_value": {
+     "value": 11720787,
+     "raw": "11,720,787"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pellam Pharmacy Holdings, Inc.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 1980239,
+     "raw": "1,980,239"
+    },
+    "fair_value": {
+     "value": 2024097,
+     "raw": "2,024,097"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Quillon Health Ltda.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 2345424,
+     "raw": "2,345,424"
+    },
+    "fair_value": {
+     "value": 2325039,
+     "raw": "2,325,039"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Alder Title Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 9651411,
+     "raw": "9,651,411"
+    },
+    "fair_value": {
+     "value": 9332891,
+     "raw": "9,332,891"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Facilities Technologies, Inc.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 9587348,
+     "raw": "9,587,348"
+    },
+    "fair_value": {
+     "value": 9144167,
+     "raw": "9,144,167"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Materials Corp.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 5354249,
+     "raw": "5,354,249"
+    },
+    "fair_value": {
+     "value": 5592269,
+     "raw": "5,592,269"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Materials Corp.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 3516377,
+     "raw": "3,516,377"
+    },
+    "fair_value": {
+     "value": 3403221,
+     "raw": "3,403,221"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Leasing Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 4317728,
+     "raw": "4,317,728"
+    },
+    "fair_value": {
+     "value": 4449913,
+     "raw": "4,449,913"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Leisure Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 2131273,
+     "raw": "2,131,273"
+    },
+    "fair_value": {
+     "value": 2002901,
+     "raw": "2,002,901"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Restaurants GmbH",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 918757,
+     "raw": "918,757"
+    },
+    "fair_value": {
+     "value": 919678,
+     "raw": "919,678"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Advisory Corp.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 5569625,
+     "raw": "5,569,625"
+    },
+    "fair_value": {
+     "value": 5729308,
+     "raw": "5,729,308"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Advisory Corp.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 7847978,
+     "raw": "7,847,978"
+    },
+    "fair_value": {
+     "value": 7849888,
+     "raw": "7,849,888"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dellwood Facilities Mgmt Ltda.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 1387109,
+     "raw": "1,387,109"
+    },
+    "fair_value": {
+     "value": 1321582,
+     "raw": "1,321,582"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dellwood Facilities Mgmt Ltda.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 3458594,
+     "raw": "3,458,594"
+    },
+    "fair_value": {
+     "value": 3545374,
+     "raw": "3,545,374"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dunmore Risk Corp.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 2780862,
+     "raw": "2,780,862"
+    },
+    "fair_value": {
+     "value": 2711598,
+     "raw": "2,711,598"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Embry Equipment S.A.S.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 2450454,
+     "raw": "2,450,454"
+    },
+    "fair_value": {
+     "value": 2454425,
+     "raw": "2,454,425"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Embry Equipment S.A.S.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 1305868,
+     "raw": "1,305,868"
+    },
+    "fair_value": {
+     "value": 1281937,
+     "raw": "1,281,937"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Embry Leisure Pte. Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 1986124,
+     "raw": "1,986,124"
+    },
+    "fair_value": {
+     "value": 1868158,
+     "raw": "1,868,158"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Everly Digital, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 42494600,
+     "raw": "42,494,600"
+    },
+    "fair_value": {
+     "value": 41475163,
+     "raw": "41,475,163"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Greywell Brokerage Ltd.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 564891,
+     "raw": "564,891"
+    },
+    "fair_value": {
+     "value": 557387,
+     "raw": "557,387"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Jessop Digital, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 3024549,
+     "raw": "3,024,549"
+    },
+    "fair_value": {
+     "value": 3108197,
+     "raw": "3,108,197"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Health Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 3573806,
+     "raw": "3,573,806"
+    },
+    "fair_value": {
+     "value": 3583147,
+     "raw": "3,583,147"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lindqvist Advisory, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 4105012,
+     "raw": "4,105,012"
+    },
+    "fair_value": {
+     "value": 3945862,
+     "raw": "3,945,862"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lindqvist Restaurants Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 16061207,
+     "raw": "16,061,207"
+    },
+    "fair_value": {
+     "value": 15500108,
+     "raw": "15,500,108"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lindqvist Title ULC",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 1349968,
+     "raw": "1,349,968"
+    },
+    "fair_value": {
+     "value": 1322056,
+     "raw": "1,322,056"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Norcastle Insurance Services Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 4412944,
+     "raw": "4,412,944"
+    },
+    "fair_value": {
+     "value": 4343771,
+     "raw": "4,343,771"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Northfold Insurance Services Ltda.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 6918836,
+     "raw": "6,918,836"
+    },
+    "fair_value": {
+     "value": 6855645,
+     "raw": "6,855,645"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Northfold Leisure Technologies, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 2948306,
+     "raw": "2,948,306"
+    },
+    "fair_value": {
+     "value": 2931054,
+     "raw": "2,931,054"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Oakhaven Receivables Ltd.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 8970664,
+     "raw": "8,970,664"
+    },
+    "fair_value": {
+     "value": 9236641,
+     "raw": "9,236,641"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Orrin Medical Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 1621963,
+     "raw": "1,621,963"
+    },
+    "fair_value": {
+     "value": 1645790,
+     "raw": "1,645,790"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Pellam Pharmacy Holdings, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 2594534,
+     "raw": "2,594,534"
+    },
+    "fair_value": {
+     "value": 2628328,
+     "raw": "2,628,328"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Quillon Applications Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 8824789,
+     "raw": "8,824,789"
+    },
+    "fair_value": {
+     "value": 9086030,
+     "raw": "9,086,030"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Quillon Health Ltda.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 3112443,
+     "raw": "3,112,443"
+    },
+    "fair_value": {
+     "value": 3054987,
+     "raw": "3,054,987"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Quillon Restaurants Group, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 3273121,
+     "raw": "3,273,121"
+    },
+    "fair_value": {
+     "value": 3278205,
+     "raw": "3,278,205"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Quillon Software GmbH",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 3487588,
+     "raw": "3,487,588"
+    },
+    "fair_value": {
+     "value": 3421127,
+     "raw": "3,421,127"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Quillon Software GmbH",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 1858997,
+     "raw": "1,858,997"
+    },
+    "fair_value": {
+     "value": 1761913,
+     "raw": "1,761,913"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Quillon Staffing Holdings, Inc.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 2428632,
+     "raw": "2,428,632"
+    },
+    "fair_value": {
+     "value": 2487067,
+     "raw": "2,487,067"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Radnor Health, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 3363402,
+     "raw": "3,363,402"
+    },
+    "fair_value": {
+     "value": 3227971,
+     "raw": "3,227,971"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Radnor Staffing Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 9588223,
+     "raw": "9,588,223"
+    },
+    "fair_value": {
+     "value": 9507834,
+     "raw": "9,507,834"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Rosewick Health, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 7860936,
+     "raw": "7,860,936"
+    },
+    "fair_value": {
+     "value": 8034288,
+     "raw": "8,034,288"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Sedley Facilities Mgmt Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 8316590,
+     "raw": "8,316,590"
+    },
+    "fair_value": {
+     "value": 8506663,
+     "raw": "8,506,663"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Sedley Industries Pte. Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 6439373,
+     "raw": "6,439,373"
+    },
+    "fair_value": {
+     "value": 6234986,
+     "raw": "6,234,986"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Sedley Outsourcing Pte. Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 2280461,
+     "raw": "2,280,461"
+    },
+    "fair_value": {
+     "value": 2288481,
+     "raw": "2,288,481"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Valdane Industries Corp.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 9815845,
+     "raw": "9,815,845"
+    },
+    "fair_value": {
+     "value": 9527968,
+     "raw": "9,527,968"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Valdane Industries Corp.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 9959722,
+     "raw": "9,959,722"
+    },
+    "fair_value": {
+     "value": 10098318,
+     "raw": "10,098,318"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Vantry Claims Holdings, LLC",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 2353892,
+     "raw": "2,353,892"
+    },
+    "fair_value": {
+     "value": 2203558,
+     "raw": "2,203,558"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Wexford Health ULC",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 2712831,
+     "raw": "2,712,831"
+    },
+    "fair_value": {
+     "value": 2744167,
+     "raw": "2,744,167"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yewdale Equipment Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 1352497,
+     "raw": "1,352,497"
+    },
+    "fair_value": {
+     "value": 1284459,
+     "raw": "1,284,459"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yewdale Equipment Holdings, Inc.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 1653674,
+     "raw": "1,653,674"
+    },
+    "fair_value": {
+     "value": 1606781,
+     "raw": "1,606,781"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Zephra Materials GmbH",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 11903720,
+     "raw": "11,903,720"
+    },
+    "fair_value": {
+     "value": 11653190,
+     "raw": "11,653,190"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Brindle Leasing Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "0"
+    },
+    "fair_value": {
+     "value": 190559,
+     "raw": "190,559"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Greywell Brokerage Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 34577,
+     "raw": "34,577"
+    },
+    "fair_value": {
+     "value": 84516,
+     "raw": "84,516"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Radnor Health, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 197085,
+     "raw": "197,085"
+    },
+    "fair_value": {
+     "value": 497189,
+     "raw": "497,189"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Radnor Staffing Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "0"
+    },
+    "fair_value": {
+     "value": 1017012,
+     "raw": "1,017,012"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Sedley Restaurants Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "0"
+    },
+    "fair_value": {
+     "value": 268618,
+     "raw": "268,618"
+    },
+    "source": {
+     "page": 6
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5,
+    6
+   ],
+   "totalCost": {
+    "value": 275654552,
+    "raw": "275,654,552"
+   },
+   "totalFairValue": {
+    "value": 276876269,
+    "raw": "276,876,269"
+   },
+   "totalPartnersCapital": {
+    "value": 211391991,
+    "raw": "211,391,991"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Eastmere Direct Lending Fund I, L.P.",
+  "general_partner": "Eastmere Capital GP I, LLC",
+  "audit_firm": "Pemberton Quill LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Credit",
+  "period_end": "2025-06-30",
+  "total_partners_capital": 211391991,
+  "total_investments_fair_value": 276876269,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-07-classic-credit-asset_class",
+  "pdf": "synth-07-classic-credit-asset_class.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 6,
+  "dimensions": {
+   "style": "classic_serif",
+   "hierarchy": "asset_class",
+   "numfmt": "dollars_plain",
+   "length": "medium",
+   "fund_type": "credit",
+   "extras": "footnotes",
+   "scanned": true,
+   "orientation_soi": "portrait",
+   "flags": [
+    "footnotes",
+    "scan"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "text_layer": false,
+  "page_count": 10,
+  "soi_page_count": 3,
+  "expected_row_count": 55,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 275654552,
+   "total_fv": 276876269,
+   "cash": 13563186,
+   "assets": 296963567,
+   "liab": 85571576,
+   "pc": 211391991,
+   "income": 27740203,
+   "exp": 11810209,
+   "nii": 15929994,
+   "R": 2963615,
+   "U": 13655,
+   "ops": 18907264
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Business services",
+    "cost": 41407279,
+    "fair_value": 41969619,
+    "pct_of_partners_capital": 0.198539
+   },
+   {
+    "sector": "Consumer",
+    "cost": 27318788,
+    "fair_value": 26768722,
+    "pct_of_partners_capital": 0.126631
+   },
+   {
+    "sector": "Healthcare",
+    "cost": 29362663,
+    "fair_value": 29765003,
+    "pct_of_partners_capital": 0.140805
+   },
+   {
+    "sector": "Industrials",
+    "cost": 53751779,
+    "fair_value": 53137554,
+    "pct_of_partners_capital": 0.25137
+   },
+   {
+    "sector": "Insurance services",
+    "cost": 17066002,
+    "fair_value": 16756475,
+    "pct_of_partners_capital": 0.079267
+   },
+   {
+    "sector": "Real estate services",
+    "cost": 24163672,
+    "fair_value": 24028566,
+    "pct_of_partners_capital": 0.113668
+   },
+   {
+    "sector": "Software",
+    "cost": 59690523,
+    "fair_value": 58852430,
+    "pct_of_partners_capital": 0.278404
+   },
+   {
+    "sector": "Specialty finance",
+    "cost": 22893846,
+    "fair_value": 25597900,
+    "pct_of_partners_capital": 0.121092
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Equity": {
+    "1": 0,
+    "2": 0,
+    "3": 16069923,
+    "NAV": 0
+   },
+   "Debt": {
+    "1": 0,
+    "2": 91260186,
+    "3": 167488266,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 2057894,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}

@@ -1,0 +1,1136 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Amberly Buyout Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Buyout",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2475000,
+     "raw": "2,475"
+    },
+    "fair_value": {
+     "value": 2978000,
+     "raw": "2,978"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lindqvist Buyout Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Buyout",
+    "geography": "United States",
+    "total_cost": {
+     "value": 5128000,
+     "raw": "5,128"
+    },
+    "fair_value": {
+     "value": 7058000,
+     "raw": "7,058"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Oakhaven Buyout Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Buyout",
+    "geography": "United States",
+    "total_cost": {
+     "value": 181000,
+     "raw": "181"
+    },
+    "fair_value": {
+     "value": 209000,
+     "raw": "209"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Oakhaven Buyout Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Buyout",
+    "geography": "United States",
+    "total_cost": {
+     "value": 352000,
+     "raw": "352"
+    },
+    "fair_value": {
+     "value": 534000,
+     "raw": "534"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Radnor Buyout Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Buyout",
+    "geography": "United States",
+    "total_cost": {
+     "value": 5244000,
+     "raw": "5,244"
+    },
+    "fair_value": {
+     "value": 5432000,
+     "raw": "5,432"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Radnor Buyout Partners III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Buyout",
+    "geography": "United States",
+    "total_cost": {
+     "value": 10447000,
+     "raw": "10,447"
+    },
+    "fair_value": {
+     "value": 10338000,
+     "raw": "10,338"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Growth Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 508000,
+     "raw": "508"
+    },
+    "fair_value": {
+     "value": 718000,
+     "raw": "718"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Growth Partners III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Growth equity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 627000,
+     "raw": "627"
+    },
+    "fair_value": {
+     "value": 651000,
+     "raw": "651"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Marlowe Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 3194000,
+     "raw": "3,194"
+    },
+    "fair_value": {
+     "value": 3469000,
+     "raw": "3,469"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rosewick Growth Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2870000,
+     "raw": "2,870"
+    },
+    "fair_value": {
+     "value": 2331000,
+     "raw": "2,331"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Garrow Credit Opportunities II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Private credit",
+    "geography": "United States",
+    "total_cost": {
+     "value": 6587000,
+     "raw": "6,587"
+    },
+    "fair_value": {
+     "value": 9807000,
+     "raw": "9,807"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Garrow Credit Opportunities II, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Private credit",
+    "geography": "United States",
+    "total_cost": {
+     "value": 4059000,
+     "raw": "4,059"
+    },
+    "fair_value": {
+     "value": 3944000,
+     "raw": "3,944"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Norcastle Credit Opportunities V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Private credit",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1731000,
+     "raw": "1,731"
+    },
+    "fair_value": {
+     "value": 2163000,
+     "raw": "2,163"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Norcastle Credit Opportunities V, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Private credit",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1044000,
+     "raw": "1,044"
+    },
+    "fair_value": {
+     "value": 1150000,
+     "raw": "1,150"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Orrin Credit Opportunities VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Private credit",
+    "geography": "United States",
+    "total_cost": {
+     "value": 10433000,
+     "raw": "10,433"
+    },
+    "fair_value": {
+     "value": 13409000,
+     "raw": "13,409"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kestrel Venture Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Venture capital",
+    "geography": "United States",
+    "total_cost": {
+     "value": 567000,
+     "raw": "567"
+    },
+    "fair_value": {
+     "value": 783000,
+     "raw": "783"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Northfold Venture Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Venture capital",
+    "geography": "United States",
+    "total_cost": {
+     "value": 3109000,
+     "raw": "3,109"
+    },
+    "fair_value": {
+     "value": 2774000,
+     "raw": "2,774"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Tamsin Venture Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Venture capital",
+    "geography": "United States",
+    "total_cost": {
+     "value": 8191000,
+     "raw": "8,191"
+    },
+    "fair_value": {
+     "value": 6138000,
+     "raw": "6,138"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Tamsin Venture Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Venture capital",
+    "geography": "United States",
+    "total_cost": {
+     "value": 3898000,
+     "raw": "3,898"
+    },
+    "fair_value": {
+     "value": 5277000,
+     "raw": "5,277"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Greywell Buyout Partners V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Buyout",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 3088000,
+     "raw": "3,088"
+    },
+    "fair_value": {
+     "value": 2887000,
+     "raw": "2,887"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ivelow Buyout Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Buyout",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 4723000,
+     "raw": "4,723"
+    },
+    "fair_value": {
+     "value": 7546000,
+     "raw": "7,546"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Mereton Buyout Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Buyout",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 1300000,
+     "raw": "1,300"
+    },
+    "fair_value": {
+     "value": 1637000,
+     "raw": "1,637"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Mereton Buyout Partners VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Buyout",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 2216000,
+     "raw": "2,216"
+    },
+    "fair_value": {
+     "value": 2427000,
+     "raw": "2,427"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Amberly Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 1790000,
+     "raw": "1,790"
+    },
+    "fair_value": {
+     "value": 2461000,
+     "raw": "2,461"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Amberly Growth Partners VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Growth equity",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 1885000,
+     "raw": "1,885"
+    },
+    "fair_value": {
+     "value": 3271000,
+     "raw": "3,271"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Carrow Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 289000,
+     "raw": "289"
+    },
+    "fair_value": {
+     "value": 378000,
+     "raw": "378"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Hartsmoor Credit Opportunities IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Private credit",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 2647000,
+     "raw": "2,647"
+    },
+    "fair_value": {
+     "value": 3939000,
+     "raw": "3,939"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Marlowe Credit Opportunities IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Private credit",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 1956000,
+     "raw": "1,956"
+    },
+    "fair_value": {
+     "value": 2559000,
+     "raw": "2,559"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ivelow Real Assets V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Real assets",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 5607000,
+     "raw": "5,607"
+    },
+    "fair_value": {
+     "value": 5313000,
+     "raw": "5,313"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ivelow Real Assets V, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Real assets",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 5127000,
+     "raw": "5,127"
+    },
+    "fair_value": {
+     "value": 6314000,
+     "raw": "6,314"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Northfold Real Assets VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Real assets",
+    "geography": "Cayman Islands",
+    "total_cost": {
+     "value": 3231000,
+     "raw": "3,231"
+    },
+    "fair_value": {
+     "value": 3169000,
+     "raw": "3,169"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ashgrove Buyout Partners VI, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Buyout",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 2685000,
+     "raw": "2,685"
+    },
+    "fair_value": {
+     "value": 2187000,
+     "raw": "2,187"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Bracken Growth Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 1912000,
+     "raw": "1,912"
+    },
+    "fair_value": {
+     "value": 2598000,
+     "raw": "2,598"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Growth Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 3466000,
+     "raw": "3,466"
+    },
+    "fair_value": {
+     "value": 4353000,
+     "raw": "4,353"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Growth Partners I, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Growth equity",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 4726000,
+     "raw": "4,726"
+    },
+    "fair_value": {
+     "value": 4117000,
+     "raw": "4,117"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 20111000,
+     "raw": "20,111"
+    },
+    "fair_value": {
+     "value": 28976000,
+     "raw": "28,976"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Oakhaven Growth Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 2674000,
+     "raw": "2,674"
+    },
+    "fair_value": {
+     "value": 3159000,
+     "raw": "3,159"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Pellam Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 6011000,
+     "raw": "6,011"
+    },
+    "fair_value": {
+     "value": 7310000,
+     "raw": "7,310"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yewdale Growth Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 7912000,
+     "raw": "7,912"
+    },
+    "fair_value": {
+     "value": 10199000,
+     "raw": "10,199"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Jessop Real Assets VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Real assets",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 3016000,
+     "raw": "3,016"
+    },
+    "fair_value": {
+     "value": 2965000,
+     "raw": "2,965"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Lorrimer Secondary Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Secondary",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 1627000,
+     "raw": "1,627"
+    },
+    "fair_value": {
+     "value": 2829000,
+     "raw": "2,829"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lorrimer Secondary Partners III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Secondary",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 2251000,
+     "raw": "2,251"
+    },
+    "fair_value": {
+     "value": 3287000,
+     "raw": "3,287"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Zephra Venture Partners I, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Venture capital",
+    "geography": "Luxembourg",
+    "total_cost": {
+     "value": 2922000,
+     "raw": "2,922"
+    },
+    "fair_value": {
+     "value": 2762000,
+     "raw": "2,762"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Buyout Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Buyout",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 1851000,
+     "raw": "1,851"
+    },
+    "fair_value": {
+     "value": 2513000,
+     "raw": "2,513"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Marlowe Growth Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 760000,
+     "raw": "760"
+    },
+    "fair_value": {
+     "value": 1096000,
+     "raw": "1,096"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Marlowe Growth Partners IV, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Growth equity",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 503000,
+     "raw": "503"
+    },
+    "fair_value": {
+     "value": 572000,
+     "raw": "572"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Thornby Growth Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 1833000,
+     "raw": "1,833"
+    },
+    "fair_value": {
+     "value": 2006000,
+     "raw": "2,006"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Greywell Credit Opportunities VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Private credit",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 6004000,
+     "raw": "6,004"
+    },
+    "fair_value": {
+     "value": 9807000,
+     "raw": "9,807"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Amberly Secondary Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Secondary",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 762000,
+     "raw": "762"
+    },
+    "fair_value": {
+     "value": 525000,
+     "raw": "525"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Secondary Partners IV, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Secondary",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 663000,
+     "raw": "663"
+    },
+    "fair_value": {
+     "value": 606000,
+     "raw": "606"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kestrel Secondary Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Secondary",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 9512000,
+     "raw": "9,512"
+    },
+    "fair_value": {
+     "value": 12925000,
+     "raw": "12,925"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ulverton Venture Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Venture capital",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 831000,
+     "raw": "831"
+    },
+    "fair_value": {
+     "value": 1068000,
+     "raw": "1,068"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ulverton Venture Partners II, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Venture capital",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 759000,
+     "raw": "759"
+    },
+    "fair_value": {
+     "value": 1211000,
+     "raw": "1,211"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Valdane Venture Partners III, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Venture capital",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 9996000,
+     "raw": "9,996"
+    },
+    "fair_value": {
+     "value": 13344000,
+     "raw": "13,344"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Valdane Venture Partners III, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Venture capital",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 5648000,
+     "raw": "5,648"
+    },
+    "fair_value": {
+     "value": 6583000,
+     "raw": "6,583"
+    },
+    "source": {
+     "page": 6
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "totalCost": {
+    "value": 202939000,
+    "raw": "202,939"
+   },
+   "totalFairValue": {
+    "value": 248062000,
+    "raw": "248,062"
+   },
+   "totalPartnersCapital": {
+    "value": 257369000,
+    "raw": "257,369"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Saltmarsh Private Markets Fund of Funds III, L.P.",
+  "general_partner": "Saltmarsh Capital GP III, LLC",
+  "audit_firm": "Pemberton Quill LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Fund of Funds",
+  "period_end": "2025-06-30",
+  "total_partners_capital": 257369000,
+  "total_investments_fair_value": 248062000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "edge-1-scanned-fof-multicurrency",
+  "pdf": "edge-1-scanned-fof-multicurrency.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 21,
+  "dimensions": {
+   "style": "boxed_grid",
+   "hierarchy": "geo_sector",
+   "numfmt": "thousands",
+   "length": "medium",
+   "fund_type": "fof",
+   "extras": "multicurrency",
+   "scanned": true,
+   "orientation_soi": "landscape",
+   "flags": [
+    "footnotes",
+    "multicurrency",
+    "scan",
+    "strong_scan"
+   ]
+  },
+  "edge_case": "Heavily degraded scan (about +-3 degree skew, strong noise) of a landscape fund-of-funds SOI with multi-currency investees, footnote markers on names, geography/sector/company/instrument continuation headers.",
+  "units": 1000,
+  "units_label": "thousands",
+  "text_layer": false,
+  "page_count": 11,
+  "soi_page_count": 4,
+  "expected_row_count": 55,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector",
+   "geography"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 202939000,
+   "total_fv": 248062000,
+   "cash": 9451000,
+   "assets": 260567000,
+   "liab": 3198000,
+   "pc": 257369000,
+   "income": 679000,
+   "exp": 5183000,
+   "nii": -4504000,
+   "R": 10301000,
+   "U": 4585000,
+   "ops": 10382000
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Buyout",
+    "cost": 39690000,
+    "fair_value": 45746000,
+    "pct_of_partners_capital": 0.177745
+   },
+   {
+    "sector": "Growth equity",
+    "cost": 61071000,
+    "fair_value": 77665000,
+    "pct_of_partners_capital": 0.301765
+   },
+   {
+    "sector": "Private credit",
+    "cost": 34461000,
+    "fair_value": 46778000,
+    "pct_of_partners_capital": 0.181755
+   },
+   {
+    "sector": "Real assets",
+    "cost": 16981000,
+    "fair_value": 17761000,
+    "pct_of_partners_capital": 0.06901
+   },
+   {
+    "sector": "Secondary",
+    "cost": 14815000,
+    "fair_value": 20172000,
+    "pct_of_partners_capital": 0.078378
+   },
+   {
+    "sector": "Venture capital",
+    "cost": 35921000,
+    "fair_value": 39940000,
+    "pct_of_partners_capital": 0.155186
+   }
+  ],
+  "fx": {
+   "GBP": {
+    "rate": 1.265,
+    "usd": 52256000,
+    "local": 41309091
+   }
+  },
+  "fair_value_levels": {
+   "Fund interests": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "NAV": 248062000
+   }
+  },
+  "note_holding_levels": [
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV"
+  ]
+ }
+}

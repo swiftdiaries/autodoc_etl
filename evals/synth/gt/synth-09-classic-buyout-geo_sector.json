@@ -1,0 +1,2864 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Corvane Outsourcing Group, Inc.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 117795,
+     "raw": "117,795"
+    },
+    "fair_value": {
+     "value": 112534,
+     "raw": "112,534"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Outsourcing, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 155997,
+     "raw": "155,997"
+    },
+    "fair_value": {
+     "value": 318930,
+     "raw": "318,930"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Outsourcing, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 253165,
+     "raw": "253,165"
+    },
+    "fair_value": {
+     "value": 264151,
+     "raw": "264,151"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fallowfield Facilities Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 310774,
+     "raw": "310,774"
+    },
+    "fair_value": {
+     "value": 537507,
+     "raw": "537,507"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fallowfield Facilities Technologies, Inc.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1237695,
+     "raw": "1,237,695"
+    },
+    "fair_value": {
+     "value": 1167873,
+     "raw": "1,167,873"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fallowfield Facilities Technologies, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 448392,
+     "raw": "448,392"
+    },
+    "fair_value": {
+     "value": 423328,
+     "raw": "423,328"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Greywell Staffing Group, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 57324,
+     "raw": "57,324"
+    },
+    "fair_value": {
+     "value": 81141,
+     "raw": "81,141"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lorrimer Outsourcing Holdings, LLC",
+    "instrument_type": "Preferred stock",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 559839,
+     "raw": "559,839"
+    },
+    "fair_value": {
+     "value": 779728,
+     "raw": "779,728"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lorrimer Outsourcing Holdings, LLC",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 912275,
+     "raw": "912,275"
+    },
+    "fair_value": {
+     "value": 870671,
+     "raw": "870,671"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Vantry Facilities Group, Inc.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 90493,
+     "raw": "90,493"
+    },
+    "fair_value": {
+     "value": 95923,
+     "raw": "95,923"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Outdoor Group, Inc.",
+    "instrument_type": "Membership units",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 760495,
+     "raw": "760,495"
+    },
+    "fair_value": {
+     "value": 1230043,
+     "raw": "1,230,043"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Outdoor Group, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 49608,
+     "raw": "49,608"
+    },
+    "fair_value": {
+     "value": 69303,
+     "raw": "69,303"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Home Goods Group, Inc.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 265054,
+     "raw": "265,054"
+    },
+    "fair_value": {
+     "value": 264760,
+     "raw": "264,760"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Home Goods Group, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 208022,
+     "raw": "208,022"
+    },
+    "fair_value": {
+     "value": 209402,
+     "raw": "209,402"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Outdoor Corp.",
+    "instrument_type": "Warrants",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 59658,
+     "raw": "59,658"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Everly Outdoor Holdings, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 740843,
+     "raw": "740,843"
+    },
+    "fair_value": {
+     "value": 262629,
+     "raw": "262,629"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ivelow Outdoor, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 406302,
+     "raw": "406,302"
+    },
+    "fair_value": {
+     "value": 442168,
+     "raw": "442,168"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ivelow Outdoor, Inc.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 503687,
+     "raw": "503,687"
+    },
+    "fair_value": {
+     "value": 480227,
+     "raw": "480,227"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ivelow Outdoor, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 24937,
+     "raw": "24,937"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Sedley Brands Corp.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 106928,
+     "raw": "106,928"
+    },
+    "fair_value": {
+     "value": 109206,
+     "raw": "109,206"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Sedley Brands Corp.",
+    "instrument_type": "Warrants",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 3609,
+     "raw": "3,609"
+    },
+    "fair_value": {
+     "value": 8606,
+     "raw": "8,606"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stanmoor Outdoor Corp.",
+    "instrument_type": "Warrants",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 38334,
+     "raw": "38,334"
+    },
+    "fair_value": {
+     "value": 91603,
+     "raw": "91,603"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Thornby Foods Holdings, LLC",
+    "instrument_type": "Preferred stock",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 399009,
+     "raw": "399,009"
+    },
+    "fair_value": {
+     "value": 373124,
+     "raw": "373,124"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Alder Energy Holdings, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1094461,
+     "raw": "1,094,461"
+    },
+    "fair_value": {
+     "value": 1117850,
+     "raw": "1,117,850"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Alder Energy, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 178106,
+     "raw": "178,106"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Pipeline, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 305111,
+     "raw": "305,111"
+    },
+    "fair_value": {
+     "value": 389737,
+     "raw": "389,737"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Pipeline, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 427343,
+     "raw": "427,343"
+    },
+    "fair_value": {
+     "value": 427782,
+     "raw": "427,782"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Pipeline, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 17322,
+     "raw": "17,322"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Halvard Drilling Services Holdings, LLC",
+    "instrument_type": "Common stock",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 152618,
+     "raw": "152,618"
+    },
+    "fair_value": {
+     "value": 208943,
+     "raw": "208,943"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Jessop Energy Holdings, LLC",
+    "instrument_type": "Warrants",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 63999,
+     "raw": "63,999"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Norcastle Grid Holdings, Inc.",
+    "instrument_type": "Membership units",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 191641,
+     "raw": "191,641"
+    },
+    "fair_value": {
+     "value": 234151,
+     "raw": "234,151"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Norcastle Grid Holdings, Inc.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 526529,
+     "raw": "526,529"
+    },
+    "fair_value": {
+     "value": 515769,
+     "raw": "515,769"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Pellam Grid Corp.",
+    "instrument_type": "Preferred stock",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 329053,
+     "raw": "329,053"
+    },
+    "fair_value": {
+     "value": 445350,
+     "raw": "445,350"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Pellam Grid Corp.",
+    "instrument_type": "Membership units",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 204331,
+     "raw": "204,331"
+    },
+    "fair_value": {
+     "value": 247206,
+     "raw": "247,206"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Vantry Drilling Services Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 141571,
+     "raw": "141,571"
+    },
+    "fair_value": {
+     "value": 268582,
+     "raw": "268,582"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Whitlock Energy, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 805329,
+     "raw": "805,329"
+    },
+    "fair_value": {
+     "value": 751689,
+     "raw": "751,689"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Whitlock Pipeline Holdings, LLC",
+    "instrument_type": "Preferred stock",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1892058,
+     "raw": "1,892,058"
+    },
+    "fair_value": {
+     "value": 3638898,
+     "raw": "3,638,898"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Amberly Capital Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 75384,
+     "raw": "75,384"
+    },
+    "fair_value": {
+     "value": 93905,
+     "raw": "93,905"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Amberly Capital Technologies, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 277511,
+     "raw": "277,511"
+    },
+    "fair_value": {
+     "value": 285671,
+     "raw": "285,671"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Underwriters Holdings, LLC",
+    "instrument_type": "Common stock",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 691209,
+     "raw": "691,209"
+    },
+    "fair_value": {
+     "value": 870761,
+     "raw": "870,761"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Underwriters Holdings, LLC",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1186788,
+     "raw": "1,186,788"
+    },
+    "fair_value": {
+     "value": 1163794,
+     "raw": "1,163,794"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ironvale Lending, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 277055,
+     "raw": "277,055"
+    },
+    "fair_value": {
+     "value": 378563,
+     "raw": "378,563"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Payments Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 250059,
+     "raw": "250,059"
+    },
+    "fair_value": {
+     "value": 101680,
+     "raw": "101,680"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Marlowe Lending Holdings, LLC",
+    "instrument_type": "Membership units",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 553153,
+     "raw": "553,153"
+    },
+    "fair_value": {
+     "value": 884705,
+     "raw": "884,705"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Oakhaven Lending, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 589891,
+     "raw": "589,891"
+    },
+    "fair_value": {
+     "value": 660200,
+     "raw": "660,200"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Oakhaven Lending, Inc.",
+    "instrument_type": "Membership units",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 634003,
+     "raw": "634,003"
+    },
+    "fair_value": {
+     "value": 1110594,
+     "raw": "1,110,594"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Penhallow Payments, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 23259,
+     "raw": "23,259"
+    },
+    "fair_value": {
+     "value": 12599,
+     "raw": "12,599"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Valdane Underwriters Corp.",
+    "instrument_type": "Common stock",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 756472,
+     "raw": "756,472"
+    },
+    "fair_value": {
+     "value": 1200868,
+     "raw": "1,200,868"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Valdane Underwriters Corp.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 619828,
+     "raw": "619,828"
+    },
+    "fair_value": {
+     "value": 591603,
+     "raw": "591,603"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Valdane Underwriters Holdings, LLC",
+    "instrument_type": "Preferred stock",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 223704,
+     "raw": "223,704"
+    },
+    "fair_value": {
+     "value": 271495,
+     "raw": "271,495"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Valdane Underwriters Holdings, LLC",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 405490,
+     "raw": "405,490"
+    },
+    "fair_value": {
+     "value": 379573,
+     "raw": "379,573"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Care Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 251681,
+     "raw": "251,681"
+    },
+    "fair_value": {
+     "value": 345316,
+     "raw": "345,316"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Care Technologies, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 16706,
+     "raw": "16,706"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Diagnostics Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 544201,
+     "raw": "544,201"
+    },
+    "fair_value": {
+     "value": 1084661,
+     "raw": "1,084,661"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Diagnostics Technologies, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 494303,
+     "raw": "494,303"
+    },
+    "fair_value": {
+     "value": 478349,
+     "raw": "478,349"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Care, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 301187,
+     "raw": "301,187"
+    },
+    "fair_value": {
+     "value": 187328,
+     "raw": "187,328"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Care Holdings, LLC",
+    "instrument_type": "Common stock",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 126430,
+     "raw": "126,430"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Therapy, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1030493,
+     "raw": "1,030,493"
+    },
+    "fair_value": {
+     "value": 1380781,
+     "raw": "1,380,781"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Therapy, Inc.",
+    "instrument_type": "Membership units",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 371762,
+     "raw": "371,762"
+    },
+    "fair_value": {
+     "value": 859706,
+     "raw": "859,706"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Therapy, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 545844,
+     "raw": "545,844"
+    },
+    "fair_value": {
+     "value": 512390,
+     "raw": "512,390"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Orrin Care Corp.",
+    "instrument_type": "Common stock",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 212329,
+     "raw": "212,329"
+    },
+    "fair_value": {
+     "value": 430686,
+     "raw": "430,686"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Rosewick Therapy Group, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 431741,
+     "raw": "431,741"
+    },
+    "fair_value": {
+     "value": 395559,
+     "raw": "395,559"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Tamsin Therapy, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 704286,
+     "raw": "704,286"
+    },
+    "fair_value": {
+     "value": 1198460,
+     "raw": "1,198,460"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Tamsin Therapy, Inc.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 745378,
+     "raw": "745,378"
+    },
+    "fair_value": {
+     "value": 712480,
+     "raw": "712,480"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Tamsin Therapy, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 970760,
+     "raw": "970,760"
+    },
+    "fair_value": {
+     "value": 941206,
+     "raw": "941,206"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Valdane Therapy Corp.",
+    "instrument_type": "Common stock",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 411393,
+     "raw": "411,393"
+    },
+    "fair_value": {
+     "value": 125391,
+     "raw": "125,391"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Valdane Therapy Corp.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 205615,
+     "raw": "205,615"
+    },
+    "fair_value": {
+     "value": 217766,
+     "raw": "217,766"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Valdane Therapy Corp.",
+    "instrument_type": "Warrants",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 26995,
+     "raw": "26,995"
+    },
+    "fair_value": {
+     "value": 55733,
+     "raw": "55,733"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Alder Precision Holdings, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 312218,
+     "raw": "312,218"
+    },
+    "fair_value": {
+     "value": 623304,
+     "raw": "623,304"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bexley Tooling Holdings, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 134194,
+     "raw": "134,194"
+    },
+    "fair_value": {
+     "value": 172119,
+     "raw": "172,119"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bexley Tooling Holdings, Inc.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 121576,
+     "raw": "121,576"
+    },
+    "fair_value": {
+     "value": 119101,
+     "raw": "119,101"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bracken Tooling Group, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 788629,
+     "raw": "788,629"
+    },
+    "fair_value": {
+     "value": 529096,
+     "raw": "529,096"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bracken Tooling Group, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2317980,
+     "raw": "2,317,980"
+    },
+    "fair_value": {
+     "value": 2167134,
+     "raw": "2,167,134"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Brindle Fabrication Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 657759,
+     "raw": "657,759"
+    },
+    "fair_value": {
+     "value": 1263800,
+     "raw": "1,263,800"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Cullen Tooling Holdings, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 224042,
+     "raw": "224,042"
+    },
+    "fair_value": {
+     "value": 237485,
+     "raw": "237,485"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fenwick Fabrication Technologies, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 800665,
+     "raw": "800,665"
+    },
+    "fair_value": {
+     "value": 848705,
+     "raw": "848,705"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Fabrication Group, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1704242,
+     "raw": "1,704,242"
+    },
+    "fair_value": {
+     "value": 2824525,
+     "raw": "2,824,525"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Marlowe Components Corp.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 235352,
+     "raw": "235,352"
+    },
+    "fair_value": {
+     "value": 235191,
+     "raw": "235,191"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Marlowe Components Corp.",
+    "instrument_type": "Warrants",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 26996,
+     "raw": "26,996"
+    },
+    "fair_value": {
+     "value": 31174,
+     "raw": "31,174"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Wexford Components Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 195591,
+     "raw": "195,591"
+    },
+    "fair_value": {
+     "value": 218503,
+     "raw": "218,503"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Wexford Components Technologies, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 9834,
+     "raw": "9,834"
+    },
+    "fair_value": {
+     "value": 27432,
+     "raw": "27,432"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bexley Cloud Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 159268,
+     "raw": "159,268"
+    },
+    "fair_value": {
+     "value": 161197,
+     "raw": "161,197"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bexley Cloud Technologies, Inc.",
+    "instrument_type": "Membership units",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 154681,
+     "raw": "154,681"
+    },
+    "fair_value": {
+     "value": 158899,
+     "raw": "158,899"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fallowfield Cloud Corp.",
+    "instrument_type": "Common stock",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 275626,
+     "raw": "275,626"
+    },
+    "fair_value": {
+     "value": 159536,
+     "raw": "159,536"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Fallowfield Cloud Corp.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 713911,
+     "raw": "713,911"
+    },
+    "fair_value": {
+     "value": 684740,
+     "raw": "684,740"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Fallowfield Cloud Corp.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 626594,
+     "raw": "626,594"
+    },
+    "fair_value": {
+     "value": 623792,
+     "raw": "623,792"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Cloud Technologies, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 124485,
+     "raw": "124,485"
+    },
+    "fair_value": {
+     "value": 116101,
+     "raw": "116,101"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Data Corp.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 925271,
+     "raw": "925,271"
+    },
+    "fair_value": {
+     "value": 934157,
+     "raw": "934,157"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Analytics Corp.",
+    "instrument_type": "Preferred stock",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 640864,
+     "raw": "640,864"
+    },
+    "fair_value": {
+     "value": 719550,
+     "raw": "719,550"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Cloud Corp.",
+    "instrument_type": "Common stock",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 286771,
+     "raw": "286,771"
+    },
+    "fair_value": {
+     "value": 357408,
+     "raw": "357,408"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Cloud Corp.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 199549,
+     "raw": "199,549"
+    },
+    "fair_value": {
+     "value": 187748,
+     "raw": "187,748"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Cloud Corp.",
+    "instrument_type": "Warrants",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 37555,
+     "raw": "37,555"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Underhill Systems Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 117956,
+     "raw": "117,956"
+    },
+    "fair_value": {
+     "value": 65837,
+     "raw": "65,837"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Underhill Systems Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 68309,
+     "raw": "68,309"
+    },
+    "fair_value": {
+     "value": 63809,
+     "raw": "63,809"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Underhill Systems Technologies, Inc.",
+    "instrument_type": "Membership units",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 113767,
+     "raw": "113,767"
+    },
+    "fair_value": {
+     "value": 183464,
+     "raw": "183,464"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ashgrove Fleet Group, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 87678,
+     "raw": "87,678"
+    },
+    "fair_value": {
+     "value": 77858,
+     "raw": "77,858"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Fenwick Freight Corp.",
+    "instrument_type": "Preferred stock",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 145179,
+     "raw": "145,179"
+    },
+    "fair_value": {
+     "value": 187121,
+     "raw": "187,121"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Fleet Group, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 497762,
+     "raw": "497,762"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Freight Holdings, LLC",
+    "instrument_type": "Common stock",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 744978,
+     "raw": "744,978"
+    },
+    "fair_value": {
+     "value": 624077,
+     "raw": "624,077"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Radnor Freight Holdings, LLC",
+    "instrument_type": "Warrants",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 38354,
+     "raw": "38,354"
+    },
+    "fair_value": {
+     "value": 112623,
+     "raw": "112,623"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Rosewick Fleet Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 441913,
+     "raw": "441,913"
+    },
+    "fair_value": {
+     "value": 420077,
+     "raw": "420,077"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Rosewick Fleet Technologies, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1579955,
+     "raw": "1,579,955"
+    },
+    "fair_value": {
+     "value": 1583608,
+     "raw": "1,583,608"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Whitlock Therapy Ltda.",
+    "instrument_type": "Preferred stock",
+    "sector": "Healthcare services",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 94345,
+     "raw": "94,345"
+    },
+    "fair_value": {
+     "value": 134674,
+     "raw": "134,674"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Whitlock Therapy Ltda.",
+    "instrument_type": "Warrants",
+    "sector": "Healthcare services",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 21140,
+     "raw": "21,140"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Fallowfield Analytics Ltda.",
+    "instrument_type": "Common stock",
+    "sector": "Software and technology",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 368420,
+     "raw": "368,420"
+    },
+    "fair_value": {
+     "value": 647796,
+     "raw": "647,796"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Fallowfield Analytics Ltda.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Software and technology",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 616448,
+     "raw": "616,448"
+    },
+    "fair_value": {
+     "value": 618380,
+     "raw": "618,380"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Fallowfield Systems Ltda.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Software and technology",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 453230,
+     "raw": "453,230"
+    },
+    "fair_value": {
+     "value": 419021,
+     "raw": "419,021"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ashgrove Facilities ULC",
+    "instrument_type": "Common stock",
+    "sector": "Business services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 122880,
+     "raw": "122,880"
+    },
+    "fair_value": {
+     "value": 82370,
+     "raw": "82,370"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ashgrove Outsourcing ULC",
+    "instrument_type": "Common stock",
+    "sector": "Business services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 286784,
+     "raw": "286,784"
+    },
+    "fair_value": {
+     "value": 275430,
+     "raw": "275,430"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ashgrove Outsourcing ULC",
+    "instrument_type": "Preferred stock",
+    "sector": "Business services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 213498,
+     "raw": "213,498"
+    },
+    "fair_value": {
+     "value": 246235,
+     "raw": "246,235"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Energy ULC",
+    "instrument_type": "Preferred stock",
+    "sector": "Energy services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 139749,
+     "raw": "139,749"
+    },
+    "fair_value": {
+     "value": 129933,
+     "raw": "129,933"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Energy ULC",
+    "instrument_type": "Membership units",
+    "sector": "Energy services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 272536,
+     "raw": "272,536"
+    },
+    "fair_value": {
+     "value": 515194,
+     "raw": "515,194"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Therapy ULC",
+    "instrument_type": "Preferred stock",
+    "sector": "Healthcare services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 198701,
+     "raw": "198,701"
+    },
+    "fair_value": {
+     "value": 166254,
+     "raw": "166,254"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Clinics ULC",
+    "instrument_type": "Preferred stock",
+    "sector": "Healthcare services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 229140,
+     "raw": "229,140"
+    },
+    "fair_value": {
+     "value": 158362,
+     "raw": "158,362"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Clinics ULC",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 804600,
+     "raw": "804,600"
+    },
+    "fair_value": {
+     "value": 816024,
+     "raw": "816,024"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Vantry Therapy ULC",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Healthcare services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 340862,
+     "raw": "340,862"
+    },
+    "fair_value": {
+     "value": 332667,
+     "raw": "332,667"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Zephra Components ULC",
+    "instrument_type": "Common stock",
+    "sector": "Industrial manufacturing",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 108568,
+     "raw": "108,568"
+    },
+    "fair_value": {
+     "value": 119934,
+     "raw": "119,934"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Marlowe Outsourcing S.A.S.",
+    "instrument_type": "Common stock",
+    "sector": "Business services",
+    "geography": "France",
+    "total_cost": {
+     "value": 1034586,
+     "raw": "1,034,586"
+    },
+    "fair_value": {
+     "value": 699885,
+     "raw": "699,885"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Facilities S.A.S.",
+    "instrument_type": "Common stock",
+    "sector": "Business services",
+    "geography": "France",
+    "total_cost": {
+     "value": 303276,
+     "raw": "303,276"
+    },
+    "fair_value": {
+     "value": 452442,
+     "raw": "452,442"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Lorrimer Outdoor S.A.S.",
+    "instrument_type": "Preferred stock",
+    "sector": "Consumer products",
+    "geography": "France",
+    "total_cost": {
+     "value": 251581,
+     "raw": "251,581"
+    },
+    "fair_value": {
+     "value": 256815,
+     "raw": "256,815"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ivelow Facilities GmbH",
+    "instrument_type": "Preferred stock",
+    "sector": "Business services",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 1461023,
+     "raw": "1,461,023"
+    },
+    "fair_value": {
+     "value": 1503969,
+     "raw": "1,503,969"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ivelow Facilities GmbH",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Business services",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 2106178,
+     "raw": "2,106,178"
+    },
+    "fair_value": {
+     "value": 2218277,
+     "raw": "2,218,277"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Greywell Home Goods GmbH",
+    "instrument_type": "Common stock",
+    "sector": "Consumer products",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 3106866,
+     "raw": "3,106,866"
+    },
+    "fair_value": {
+     "value": 4577990,
+     "raw": "4,577,990"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Greywell Home Goods GmbH",
+    "instrument_type": "Preferred stock",
+    "sector": "Consumer products",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 1439361,
+     "raw": "1,439,361"
+    },
+    "fair_value": {
+     "value": 2282440,
+     "raw": "2,282,440"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Brindle Energy GmbH",
+    "instrument_type": "Preferred stock",
+    "sector": "Energy services",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 239421,
+     "raw": "239,421"
+    },
+    "fair_value": {
+     "value": 421167,
+     "raw": "421,167"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Brindle Energy GmbH",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Energy services",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 1055471,
+     "raw": "1,055,471"
+    },
+    "fair_value": {
+     "value": 993968,
+     "raw": "993,968"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Brindle Energy GmbH",
+    "instrument_type": "Subordinated notes",
+    "sector": "Energy services",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 464397,
+     "raw": "464,397"
+    },
+    "fair_value": {
+     "value": 459112,
+     "raw": "459,112"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Thornby Drilling Services GmbH",
+    "instrument_type": "Subordinated notes",
+    "sector": "Energy services",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 209958,
+     "raw": "209,958"
+    },
+    "fair_value": {
+     "value": 216191,
+     "raw": "216,191"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Dunmore Foods Pvt. Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Consumer products",
+    "geography": "India",
+    "total_cost": {
+     "value": 253952,
+     "raw": "253,952"
+    },
+    "fair_value": {
+     "value": 247711,
+     "raw": "247,711"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Dunmore Foods Pvt. Ltd.",
+    "instrument_type": "Preferred stock",
+    "sector": "Consumer products",
+    "geography": "India",
+    "total_cost": {
+     "value": 563580,
+     "raw": "563,580"
+    },
+    "fair_value": {
+     "value": 896027,
+     "raw": "896,027"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Northfold Clinics Pvt. Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Healthcare services",
+    "geography": "India",
+    "total_cost": {
+     "value": 97652,
+     "raw": "97,652"
+    },
+    "fair_value": {
+     "value": 59827,
+     "raw": "59,827"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Northfold Clinics Pvt. Ltd.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare services",
+    "geography": "India",
+    "total_cost": {
+     "value": 120405,
+     "raw": "120,405"
+    },
+    "fair_value": {
+     "value": 119244,
+     "raw": "119,244"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Analytics Pvt. Ltd.",
+    "instrument_type": "Membership units",
+    "sector": "Software and technology",
+    "geography": "India",
+    "total_cost": {
+     "value": 141168,
+     "raw": "141,168"
+    },
+    "fair_value": {
+     "value": 176801,
+     "raw": "176,801"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Ivelow Drilling Services Pte. Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Energy services",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 245578,
+     "raw": "245,578"
+    },
+    "fair_value": {
+     "value": 474467,
+     "raw": "474,467"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Ivelow Drilling Services Pte. Ltd.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Energy services",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 331239,
+     "raw": "331,239"
+    },
+    "fair_value": {
+     "value": 319480,
+     "raw": "319,480"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Ivelow Drilling Services Pte. Ltd.",
+    "instrument_type": "Warrants",
+    "sector": "Energy services",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 11087,
+     "raw": "11,087"
+    },
+    "fair_value": {
+     "value": 30737,
+     "raw": "30,737"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Dellwood Freight Pte. Ltd.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Transportation and logistics",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 131454,
+     "raw": "131,454"
+    },
+    "fair_value": {
+     "value": 129350,
+     "raw": "129,350"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Fenwick Foods Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Consumer products",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 846063,
+     "raw": "846,063"
+    },
+    "fair_value": {
+     "value": 1716844,
+     "raw": "1,716,844"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Lindqvist Energy Ltd.",
+    "instrument_type": "Preferred stock",
+    "sector": "Energy services",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 299852,
+     "raw": "299,852"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Lindqvist Energy Ltd.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Energy services",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 395781,
+     "raw": "395,781"
+    },
+    "fair_value": {
+     "value": 395251,
+     "raw": "395,251"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Whitlock Drilling Services Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Energy services",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 838795,
+     "raw": "838,795"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Whitlock Drilling Services Ltd.",
+    "instrument_type": "Preferred stock",
+    "sector": "Energy services",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 671828,
+     "raw": "671,828"
+    },
+    "fair_value": {
+     "value": 502366,
+     "raw": "502,366"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Penhallow Capital Ltd.",
+    "instrument_type": "Preferred stock",
+    "sector": "Financial services",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 659908,
+     "raw": "659,908"
+    },
+    "fair_value": {
+     "value": 1026401,
+     "raw": "1,026,401"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Penhallow Capital Ltd.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Financial services",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 1739369,
+     "raw": "1,739,369"
+    },
+    "fair_value": {
+     "value": 1612960,
+     "raw": "1,612,960"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Bracken Care Ltd.",
+    "instrument_type": "Preferred stock",
+    "sector": "Healthcare services",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 71538,
+     "raw": "71,538"
+    },
+    "fair_value": {
+     "value": 104575,
+     "raw": "104,575"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Hartsmoor Therapy Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Healthcare services",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 1243722,
+     "raw": "1,243,722"
+    },
+    "fair_value": {
+     "value": 2219555,
+     "raw": "2,219,555"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Penhallow Diagnostics Ltd.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare services",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 495014,
+     "raw": "495,014"
+    },
+    "fair_value": {
+     "value": 449356,
+     "raw": "449,356"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Ivelow Precision Ltd.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Industrial manufacturing",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 266704,
+     "raw": "266,704"
+    },
+    "fair_value": {
+     "value": 262741,
+     "raw": "262,741"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Jessop Analytics Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Software and technology",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 147928,
+     "raw": "147,928"
+    },
+    "fair_value": {
+     "value": 125731,
+     "raw": "125,731"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Jessop Analytics Ltd.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Software and technology",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 225841,
+     "raw": "225,841"
+    },
+    "fair_value": {
+     "value": 228418,
+     "raw": "228,418"
+    },
+    "source": {
+     "page": 10
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "totalCost": {
+    "value": 69004281,
+    "raw": "69,004,281"
+   },
+   "totalFairValue": {
+    "value": 80173497,
+    "raw": "80,173,497"
+   },
+   "totalPartnersCapital": {
+    "value": 86756285,
+    "raw": "86,756,285"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Redfern Capital Partners IV, L.P.",
+  "general_partner": "Redfern Capital GP IV, LLC",
+  "audit_firm": "Doverell & Marsh LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Equity",
+  "period_end": "2024-12-31",
+  "total_partners_capital": 86756285,
+  "total_investments_fair_value": 80173497,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-09-classic-buyout-geo_sector",
+  "pdf": "synth-09-classic-buyout-geo_sector.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 8,
+  "dimensions": {
+   "style": "classic_serif",
+   "hierarchy": "geo_sector",
+   "numfmt": "dollars_first",
+   "length": "long",
+   "fund_type": "buyout",
+   "extras": "footnotes",
+   "scanned": false,
+   "orientation_soi": "portrait",
+   "flags": [
+    "footnotes"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "text_layer": true,
+  "page_count": 14,
+  "soi_page_count": 7,
+  "expected_row_count": 150,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector",
+   "geography"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 69004281,
+   "total_fv": 80173497,
+   "cash": 6115683,
+   "assets": 87433205,
+   "liab": 676920,
+   "pc": 86756285,
+   "income": 913298,
+   "exp": 2175405,
+   "nii": -1262107,
+   "R": 2708142,
+   "U": -1179533,
+   "ops": 266502
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Business services",
+    "cost": 9671974,
+    "fair_value": 10130394,
+    "pct_of_partners_capital": 0.116768
+   },
+   {
+    "sector": "Consumer products",
+    "cost": 9943294,
+    "fair_value": 13603493,
+    "pct_of_partners_capital": 0.156801
+   },
+   {
+    "sector": "Energy services",
+    "cost": 11423843,
+    "fair_value": 12785144,
+    "pct_of_partners_capital": 0.147369
+   },
+   {
+    "sector": "Financial services",
+    "cost": 8963083,
+    "fair_value": 10645372,
+    "pct_of_partners_capital": 0.122704
+   },
+   {
+    "sector": "Healthcare services",
+    "cost": 11070377,
+    "fair_value": 13524196,
+    "pct_of_partners_capital": 0.155887
+   },
+   {
+    "sector": "Industrial manufacturing",
+    "cost": 7904350,
+    "fair_value": 9680244,
+    "pct_of_partners_capital": 0.11158
+   },
+   {
+    "sector": "Software and technology",
+    "cost": 6360087,
+    "fair_value": 6669940,
+    "pct_of_partners_capital": 0.076881
+   },
+   {
+    "sector": "Transportation and logistics",
+    "cost": 3667273,
+    "fair_value": 3134714,
+    "pct_of_partners_capital": 0.036132
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Debt": {
+    "1": 0,
+    "2": 7501462,
+    "3": 22316296,
+    "NAV": 0
+   },
+   "Equity": {
+    "1": 5407094,
+    "2": 0,
+    "3": 44267518,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 681127,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "1",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "1",
+   "3",
+   "3",
+   "1",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "1",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "1",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "1",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "1",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3"
+  ]
+ }
+}

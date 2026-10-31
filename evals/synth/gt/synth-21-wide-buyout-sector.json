@@ -1,0 +1,343 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Penhallow Advisory S.A.S.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Business services",
+    "total_cost": {
+     "value": 5397229,
+     "raw": "5,397,229"
+    },
+    "fair_value": {
+     "value": 5525990,
+     "raw": "5,525,990"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Thornby Facilities Holdings, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Business services",
+    "total_cost": {
+     "value": 5716054,
+     "raw": "5,716,054"
+    },
+    "fair_value": {
+     "value": 8279577,
+     "raw": "8,279,577"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Thornby Facilities Holdings, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Business services",
+    "total_cost": {
+     "value": 5183024,
+     "raw": "5,183,024"
+    },
+    "fair_value": {
+     "value": 4159777,
+     "raw": "4,159,777"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Thornby Facilities Holdings, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Business services",
+    "total_cost": {
+     "value": 7907782,
+     "raw": "7,907,782"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Halvard Energy Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Energy services",
+    "total_cost": {
+     "value": 32972428,
+     "raw": "32,972,428"
+    },
+    "fair_value": {
+     "value": 53580982,
+     "raw": "53,580,982"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Halvard Energy Technologies, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Energy services",
+    "total_cost": {
+     "value": 1662431,
+     "raw": "1,662,431"
+    },
+    "fair_value": {
+     "value": 732419,
+     "raw": "732,419"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Radnor Therapy, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Healthcare services",
+    "total_cost": {
+     "value": 23174978,
+     "raw": "23,174,978"
+    },
+    "fair_value": {
+     "value": 25034462,
+     "raw": "25,034,462"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Radnor Therapy, Inc.",
+    "instrument_type": "Membership units",
+    "sector": "Healthcare services",
+    "total_cost": {
+     "value": 10267715,
+     "raw": "10,267,715"
+    },
+    "fair_value": {
+     "value": 20265664,
+     "raw": "20,265,664"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Systems Corp.",
+    "instrument_type": "Common stock",
+    "sector": "Software and technology",
+    "total_cost": {
+     "value": 9055475,
+     "raw": "9,055,475"
+    },
+    "fair_value": {
+     "value": 12903212,
+     "raw": "12,903,212"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Systems Corp.",
+    "instrument_type": "Preferred stock",
+    "sector": "Software and technology",
+    "total_cost": {
+     "value": 7272379,
+     "raw": "7,272,379"
+    },
+    "fair_value": {
+     "value": 9380209,
+     "raw": "9,380,209"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stanmoor Cloud Holdings, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Software and technology",
+    "total_cost": {
+     "value": 4213266,
+     "raw": "4,213,266"
+    },
+    "fair_value": {
+     "value": 7154209,
+     "raw": "7,154,209"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Marlowe Fleet GmbH",
+    "instrument_type": "Subordinated notes",
+    "sector": "Transportation and logistics",
+    "total_cost": {
+     "value": 31890699,
+     "raw": "31,890,699"
+    },
+    "fair_value": {
+     "value": 33804141,
+     "raw": "33,804,141"
+    },
+    "source": {
+     "page": 4
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4
+   ],
+   "totalCost": {
+    "value": 144713460,
+    "raw": "144,713,460"
+   },
+   "totalFairValue": {
+    "value": 180820642,
+    "raw": "180,820,642"
+   },
+   "totalPartnersCapital": {
+    "value": 199675407,
+    "raw": "199,675,407"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Dovetail Capital Partners VI, L.P.",
+  "general_partner": "Dovetail Capital GP VI, LLC",
+  "audit_firm": "Pemberton Quill LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Equity",
+  "period_end": "2025-06-30",
+  "total_partners_capital": 199675407,
+  "total_investments_fair_value": 180820642,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-21-wide-buyout-sector",
+  "pdf": "synth-21-wide-buyout-sector.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 20,
+  "dimensions": {
+   "style": "wide_typewriter",
+   "hierarchy": "sector",
+   "numfmt": "dollars_plain",
+   "length": "short",
+   "fund_type": "buyout",
+   "extras": "footnotes",
+   "scanned": false,
+   "orientation_soi": "landscape",
+   "flags": [
+    "footnotes"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "text_layer": true,
+  "page_count": 8,
+  "soi_page_count": 1,
+  "expected_row_count": 12,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 144713460,
+   "total_fv": 180820642,
+   "cash": 16597201,
+   "assets": 201379262,
+   "liab": 1703855,
+   "pc": 199675407,
+   "income": 6047485,
+   "exp": 3320135,
+   "nii": 2727350,
+   "R": 1297617,
+   "U": -1975277,
+   "ops": 2049690
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Business services",
+    "cost": 24204089,
+    "fair_value": 17965344,
+    "pct_of_partners_capital": 0.089973
+   },
+   {
+    "sector": "Energy services",
+    "cost": 34634859,
+    "fair_value": 54313401,
+    "pct_of_partners_capital": 0.272008
+   },
+   {
+    "sector": "Healthcare services",
+    "cost": 33442693,
+    "fair_value": 45300126,
+    "pct_of_partners_capital": 0.226869
+   },
+   {
+    "sector": "Software and technology",
+    "cost": 20541120,
+    "fair_value": 29437630,
+    "pct_of_partners_capital": 0.147427
+   },
+   {
+    "sector": "Transportation and logistics",
+    "cost": 31890699,
+    "fair_value": 33804141,
+    "pct_of_partners_capital": 0.169295
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Debt": {
+    "1": 0,
+    "2": 5525990,
+    "3": 33804141,
+    "NAV": 0
+   },
+   "Equity": {
+    "1": 66020336,
+    "2": 0,
+    "3": 74737756,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 732419,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "2",
+   "1",
+   "1",
+   "2",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}

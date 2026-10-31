@@ -1,0 +1,129 @@
+# autodoc_etl design
+
+Financial PDFs have a long tail of layouts. A fixed pipeline (ghostfin's split → classify → extract → validate) fits the
+common shape and breaks on the rest. autodoc_etl lets an agent look at each document and write the pipeline for it,
+then run that pipeline durably inside a sandbox.
+
+## Usage sketch
+
+```ts
+const app = await openAutodoc({
+  storage: await openNodeSqliteStorage("./autodoc.sqlite"),
+  sandboxes: [gondolinProvider(), localProvider],
+  defaultSandbox: "gondolin",
+  models,
+  agentModel: { provider: "anthropic", modelId: "claude-sonnet-5-5" },
+  workRoot: "./work",
+});
+
+const job = await app.submit({ pdfPath: "./fund_q3.pdf", target: "holdings", requestId: "fund_q3" }, context);
+const result = await job.wait(context);   // HoldingsResult, accepted by validate
+await app.close(context);
+```
+
+Inside the job, the agent writes a codemode script per attempt, for example:
+
+```js
+const doc = await tools.inspect_pdf({});
+const candidates = doc.pages.filter((p) => p.head.some((l) => /schedule of investments/i.test(l)));
+const soi = await tools.llm_filter({ items: candidates.map((p) => `page:${p.n}`), prompt: "Is this page part of the Schedule of Investments?" });
+const tableRefs = doc.pages.filter((p) => soi.includes(`page:${p.n}`)).flatMap((p) => p.tables.map((t) => t.ref));
+const rows = await tools.llm_map({ items: tableRefs, prompt: HOLDINGS_PROMPT, schema: "holding_rows", glean: 1 });
+const unit = (n) => doc.pages.find((p) => p.n === n)?.unit ?? 1;
+const holdings = rows.flat().map((r) => ({ ...r, fair_value: parseMoney(r.fair_value_raw, unit(r.source.page)) }));
+const merged = await tools.llm_resolve({ items: holdings, prompt: "Same holding split across pages?", blockBy: "company_name" });
+const totals = await tools.llm_map({ items: [tableRefs.at(-1)], prompt: TOTALS_PROMPT, schema: "totals" });
+const { accepted, issues } = await tools.emit_result({ target: "holdings", result: { holdings: merged, totals: totals[0] } });
+text(accepted ? "accepted" : issues);
+```
+
+## Layers
+
+1. **Harness** (`src/harness.ts`). One pi-durable Harness over SQLite and one conversation per document. The creating
+   commit writes an `autodoc.job` doc that names the PDF, the target, and the sandbox spec. `requestId` makes
+   resubmission idempotent, and `harness.resume()` finishes any job a crash interrupted.
+2. **Agent loop**. The model is offered one tool, `codemode`, plus a prompt section with the op algebra, the target
+   schema, and the top-k stored pipelines from similar documents. It inspects, writes a script, reads the issues, and
+   revises. The run ends when the model answers. An `onYield` hook sends it back to work while the Job doc has no
+   accepted result, up to `maxRevisions`.
+3. **Ops** (`src/ops/`), callable only from scripts (`callers: ["tools"]`):
+   - **Doc ops** run Python in the sandbox and return refs, not content: `inspect_pdf`, `peek` (bounded), `render_page`,
+     `py`.
+   - **LLM ops** resolve refs on the host: `llm_map` (with optional gleaning rounds), `llm_filter`, `llm_reduce`,
+     `llm_resolve`. Each item goes through `callModel`, which checks the conversation's `autodoc.llm-cache` doc first.
+   - **Check ops** use no model: `validate` and `emit_result`.
+   - **Globals**: `parseMoney(raw, unit)` turns printed cells such as `(1,234)` under "(in thousands)" into whole
+     dollars, so numbers are never left to the model.
+4. **Sandbox** (`src/sandbox/`). A `SandboxProvider` returns a `Sandbox` that can only `exec(argv)` with the workspace
+   mounted. Gondolin first; Docker and other microVMs implement the same two methods.
+
+## Decisions
+
+**Code ops are not tools.** DocETL needs `map`/`filter`/`reduce` operators because its pipelines are YAML. Here the
+pipeline is a JavaScript program, so `Array.map`, `filter`, and `reduce` are the code ops, at no tool-call or journal
+cost. Tools exist only for work QuickJS cannot do: native PDF libraries, the model, and Python.
+
+**Content moves by reference.** Arguments and results of every nested call are committed and copied through the VM. A
+200-page document passed inline would be stored several times and fill `pi.live`. Doc ops write to `artifacts/` and
+return refs (`page:12`, `table:12:0`) with short summaries. LLM ops load the content on the host. The script sees
+content only through `peek`, which is capped.
+
+**Revisions are cheap because of our cache, not codemode's journal.** Codemode's journal and keyed nested calls make a
+script survive a crash, but their results are deleted when the script settles (`durable/src/codemode/codemode.ts`).
+The agent's next script would pay for every model call again. The `autodoc.llm-cache` doc outlives scripts and is keyed
+by hash(model, prompt, schema, item ref). A model call is at-least-once: a crash between response and commit pays twice.
+
+**`emit_result` saves the result; it can't end the run.** A nested call's result carries no `control`, so
+`terminate` from inside a script never reaches the generation. The stop rule is the `onYield` hook described above.
+
+**Validation checks completeness, not only consistency.** Within-row checks (FV − cost = UGL, subtotals) pass on an
+empty or truncated result. `validate` also reconciles emitted rows against facts the rows can't fake. The sums must
+match the printed grand totals, every SOI page must contribute rows, the row count must be near the SOI tables'
+candidate count from `inspect_pdf`, and the grand fair value must reconcile to partners' capital.
+
+**Every value carries provenance.** Money is `{ value, raw }`, and each holding has `source: { page, table, row }`. A
+wrong number traces to its cell, and the eval scores parsing separately from locating.
+
+**Narrow sandbox seam, one path namespace.** pi-durable's `ExecutionEnv` has about 25 methods, and our ops need one:
+run a program. Files live on the host side of the mount (`RealFSProvider` for Gondolin, a bind mount for Docker), so a
+provider never implements a filesystem. Every path an op takes or returns is relative to the workspace. Providers
+rewrite guest paths in output. There is no shell tool. The `SandboxRegistry` keeps one sandbox per job, does not cache a
+failed open, and caps concurrent opens, since `resume()` after a crash restarts every in-flight job at once.
+
+**Two sandboxes, two jobs.** QuickJS isolates the composition: a script can only call tools. The VM isolates
+execution: PDF parsers and agent-written Python, with no network unless the spec grants hosts. Model calls run on the
+host, so API keys never enter the VM.
+
+**Cost is attributed per op.** pi-durable counts usage per tool name. Batch ops report usage tagged with the op in
+`details`, and `callModel` appends `{ op, key, item, usage }` to `artifacts/trace.jsonl`. That file also serves as the
+review trace for a bad extraction after its script is gone.
+
+## Candidates considered
+
+- **A. Agent emits DocETL YAML, run by the Python DocETL runner in the sandbox.** It reuses ghostfin's prompts and
+  operators directly. The real cost is losing per-call replay and the shared cache, and adding a language boundary to
+  every revision. Its "can't branch" weakness is smaller than it looks, since ghostfin pre-classifies pages. What A has
+  that B must copy: DocETL's gleaning and resolve operators, now `llm_map({ glean })` and `llm_resolve`.
+- **B. Agent writes a codemode script over typed op tools (chosen).** The pipeline can branch per page. Crash replay
+  comes from codemode, revisions are cheap through the cache, and the op surface is small.
+
+## Long tail: pipeline reuse
+
+A script that `emit_result` accepts is stored with its document's profile. A new document gets the top-k stored scripts
+by `layoutSimilarity` (`src/domain.ts`) as examples in its prompt section. The agent adapts them instead of starting
+from nothing. An exact-match signature would miss the same fund's report next quarter when it gains a page. A learned
+router waits until the eval corpus can train and judge one.
+
+## Evals
+
+The corpus comes first. `evals/synth/` generates synthetic ASC 946 fund statements across house styles, hierarchies,
+number formats, lengths, and scanned variants, with ground truth in this repo's `HoldingsResult` shape. It scores row
+precision and recall, field and numeric accuracy, provenance, completeness, and reconciliation, along with cost,
+latency, turns, and scripts per document. Each score is broken down by variation dimension, since long-tail robustness
+is the claim under test. Real reports with row-level labels come next.
+
+## Open questions
+
+- Gondolin rootfs contents: `pymupdf` and `pdfplumber` are small; `docling` pulls torch and may not fit a fast-boot
+  image. Start without docling; add a heavier variant if table quality needs it.
+- Gleaning and `llm_resolve` cost: measure on the corpus before making them defaults.

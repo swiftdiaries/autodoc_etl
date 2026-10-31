@@ -1,0 +1,3967 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Alder Media Corp.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 129998,
+     "raw": "129,998"
+    },
+    "fair_value": {
+     "value": 1028179,
+     "raw": "1,028,179"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Alder Media Corp.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 171239,
+     "raw": "171,239"
+    },
+    "fair_value": {
+     "value": 72562,
+     "raw": "72,562"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Hydrogen Ltda.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 1570087,
+     "raw": "1,570,087"
+    },
+    "fair_value": {
+     "value": 1257084,
+     "raw": "1,257,084"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Silicon ULC",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 138854,
+     "raw": "138,854"
+    },
+    "fair_value": {
+     "value": 266555,
+     "raw": "266,555"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Silicon ULC",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 254202,
+     "raw": "254,202"
+    },
+    "fair_value": {
+     "value": 99245,
+     "raw": "99,245"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Silicon ULC",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 632556,
+     "raw": "632,556"
+    },
+    "fair_value": {
+     "value": 604297,
+     "raw": "604,297"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Genomics Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 195801,
+     "raw": "195,801"
+    },
+    "fair_value": {
+     "value": 147337,
+     "raw": "147,337"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Genomics Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 164984,
+     "raw": "164,984"
+    },
+    "fair_value": {
+     "value": 276515,
+     "raw": "276,515"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Genomics Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 675402,
+     "raw": "675,402"
+    },
+    "fair_value": {
+     "value": 715926,
+     "raw": "715,926"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Sentinel Technologies, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 513040,
+     "raw": "513,040"
+    },
+    "fair_value": {
+     "value": 460206,
+     "raw": "460,206"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Therapeutics Pte. Ltd.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 615732,
+     "raw": "615,732"
+    },
+    "fair_value": {
+     "value": 1051736,
+     "raw": "1,051,736"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Ledger Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "0"
+    },
+    "fair_value": {
+     "value": 2992,
+     "raw": "2,992"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Ledger, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 259440,
+     "raw": "259,440"
+    },
+    "fair_value": {
+     "value": 501646,
+     "raw": "501,646"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Market, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 51025,
+     "raw": "51,025"
+    },
+    "fair_value": {
+     "value": 36381,
+     "raw": "36,381"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Market, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 58774,
+     "raw": "58,774"
+    },
+    "fair_value": {
+     "value": 62488,
+     "raw": "62,488"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Market, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 40266,
+     "raw": "40,266"
+    },
+    "fair_value": {
+     "value": 80574,
+     "raw": "80,574"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Play Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 1147229,
+     "raw": "1,147,229"
+    },
+    "fair_value": {
+     "value": 945207,
+     "raw": "945,207"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Play Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 2746273,
+     "raw": "2,746,273"
+    },
+    "fair_value": {
+     "value": 2911049,
+     "raw": "2,911,049"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Sentinel Pvt. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 75381,
+     "raw": "75,381"
+    },
+    "fair_value": {
+     "value": 99534,
+     "raw": "99,534"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Social Technologies, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 90807,
+     "raw": "90,807"
+    },
+    "fair_value": {
+     "value": 88306,
+     "raw": "88,306"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Social Technologies, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 5340,
+     "raw": "5,340"
+    },
+    "fair_value": {
+     "value": 15603,
+     "raw": "15,603"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Labs Pte. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 39202,
+     "raw": "39,202"
+    },
+    "fair_value": {
+     "value": 32224,
+     "raw": "32,224"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Labs Pte. Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 81232,
+     "raw": "81,232"
+    },
+    "fair_value": {
+     "value": 121751,
+     "raw": "121,751"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Labs Pte. Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 6086,
+     "raw": "6,086"
+    },
+    "fair_value": {
+     "value": 12066,
+     "raw": "12,066"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Silicon GmbH",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 209902,
+     "raw": "209,902"
+    },
+    "fair_value": {
+     "value": 472158,
+     "raw": "472,158"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Silicon GmbH",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 422056,
+     "raw": "422,056"
+    },
+    "fair_value": {
+     "value": 422104,
+     "raw": "422,104"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Market, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 73649,
+     "raw": "73,649"
+    },
+    "fair_value": {
+     "value": 78068,
+     "raw": "78,068"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Telecare Group, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 98106,
+     "raw": "98,106"
+    },
+    "fair_value": {
+     "value": 89890,
+     "raw": "89,890"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Telecare Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 402016,
+     "raw": "402,016"
+    },
+    "fair_value": {
+     "value": 714141,
+     "raw": "714,141"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Telecare Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 205281,
+     "raw": "205,281"
+    },
+    "fair_value": {
+     "value": 306937,
+     "raw": "306,937"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Carbon Pte. Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 16397,
+     "raw": "16,397"
+    },
+    "fair_value": {
+     "value": 35931,
+     "raw": "35,931"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Genomics, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 44348,
+     "raw": "44,348"
+    },
+    "fair_value": {
+     "value": 33565,
+     "raw": "33,565"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Biosciences Pvt. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 293318,
+     "raw": "293,318"
+    },
+    "fair_value": {
+     "value": 784409,
+     "raw": "784,409"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Biosciences Pvt. Ltd.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 354798,
+     "raw": "354,798"
+    },
+    "fair_value": {
+     "value": 317521,
+     "raw": "317,521"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Carbon ULC",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "0"
+    },
+    "fair_value": {
+     "value": 20014,
+     "raw": "20,014"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Devices Holdings, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 53975,
+     "raw": "53,975"
+    },
+    "fair_value": {
+     "value": 93354,
+     "raw": "93,354"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Health Corp.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 318369,
+     "raw": "318,369"
+    },
+    "fair_value": {
+     "value": 409816,
+     "raw": "409,816"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Health Corp.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 170686,
+     "raw": "170,686"
+    },
+    "fair_value": {
+     "value": 976931,
+     "raw": "976,931"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Security Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 232203,
+     "raw": "232,203"
+    },
+    "fair_value": {
+     "value": 254794,
+     "raw": "254,794"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Carbon Pte. Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 14217,
+     "raw": "14,217"
+    },
+    "fair_value": {
+     "value": 12003,
+     "raw": "12,003"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Pay Group, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 131291,
+     "raw": "131,291"
+    },
+    "fair_value": {
+     "value": 697855,
+     "raw": "697,855"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Pay Group, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 175603,
+     "raw": "175,603"
+    },
+    "fair_value": {
+     "value": 568070,
+     "raw": "568,070"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Solar Ltd.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 92848,
+     "raw": "92,848"
+    },
+    "fair_value": {
+     "value": 89822,
+     "raw": "89,822"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Cullen Solar Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 4627,
+     "raw": "4,627"
+    },
+    "fair_value": {
+     "value": 3906,
+     "raw": "3,906"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Battery Group, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 143980,
+     "raw": "143,980"
+    },
+    "fair_value": {
+     "value": 96069,
+     "raw": "96,069"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Credit GmbH",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 407715,
+     "raw": "407,715"
+    },
+    "fair_value": {
+     "value": 357222,
+     "raw": "357,222"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Credit GmbH",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 250471,
+     "raw": "250,471"
+    },
+    "fair_value": {
+     "value": 444978,
+     "raw": "444,978"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Credit GmbH",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 859633,
+     "raw": "859,633"
+    },
+    "fair_value": {
+     "value": 878609,
+     "raw": "878,609"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Credit, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 101768,
+     "raw": "101,768"
+    },
+    "fair_value": {
+     "value": 107984,
+     "raw": "107,984"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Credit, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 70346,
+     "raw": "70,346"
+    },
+    "fair_value": {
+     "value": 86961,
+     "raw": "86,961"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Credit, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 129202,
+     "raw": "129,202"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Market Technologies, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 68614,
+     "raw": "68,614"
+    },
+    "fair_value": {
+     "value": 63316,
+     "raw": "63,316"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Sentinel ULC",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 282832,
+     "raw": "282,832"
+    },
+    "fair_value": {
+     "value": 324451,
+     "raw": "324,451"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Sentinel ULC",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 278938,
+     "raw": "278,938"
+    },
+    "fair_value": {
+     "value": 348154,
+     "raw": "348,154"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Therapeutics Corp.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 224000,
+     "raw": "224,000"
+    },
+    "fair_value": {
+     "value": 151113,
+     "raw": "151,113"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Workflow Technologies, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 407185,
+     "raw": "407,185"
+    },
+    "fair_value": {
+     "value": 407786,
+     "raw": "407,786"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Pharma Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 100092,
+     "raw": "100,092"
+    },
+    "fair_value": {
+     "value": 636268,
+     "raw": "636,268"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Pharma Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 75187,
+     "raw": "75,187"
+    },
+    "fair_value": {
+     "value": 120875,
+     "raw": "120,875"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Pharma Holdings, LLC",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 58655,
+     "raw": "58,655"
+    },
+    "fair_value": {
+     "value": 84287,
+     "raw": "84,287"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Security Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 94266,
+     "raw": "94,266"
+    },
+    "fair_value": {
+     "value": 94987,
+     "raw": "94,987"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Ledger Pte. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 282307,
+     "raw": "282,307"
+    },
+    "fair_value": {
+     "value": 213400,
+     "raw": "213,400"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Ledger Pte. Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 111035,
+     "raw": "111,035"
+    },
+    "fair_value": {
+     "value": 81330,
+     "raw": "81,330"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Workflow ULC",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 87478,
+     "raw": "87,478"
+    },
+    "fair_value": {
+     "value": 75247,
+     "raw": "75,247"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Workflow ULC",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 100383,
+     "raw": "100,383"
+    },
+    "fair_value": {
+     "value": 155821,
+     "raw": "155,821"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Workflow ULC",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 278540,
+     "raw": "278,540"
+    },
+    "fair_value": {
+     "value": 261363,
+     "raw": "261,363"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Sentinel Group, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 342861,
+     "raw": "342,861"
+    },
+    "fair_value": {
+     "value": 1101424,
+     "raw": "1,101,424"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Sentinel Group, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 419588,
+     "raw": "419,588"
+    },
+    "fair_value": {
+     "value": 383446,
+     "raw": "383,446"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Battery Pte. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 90677,
+     "raw": "90,677"
+    },
+    "fair_value": {
+     "value": 64309,
+     "raw": "64,309"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Battery Pte. Ltd.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 50304,
+     "raw": "50,304"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Vitals Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 891817,
+     "raw": "891,817"
+    },
+    "fair_value": {
+     "value": 778455,
+     "raw": "778,455"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Vitals Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 533672,
+     "raw": "533,672"
+    },
+    "fair_value": {
+     "value": 1158313,
+     "raw": "1,158,313"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Vitals Holdings, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 762582,
+     "raw": "762,582"
+    },
+    "fair_value": {
+     "value": 1093320,
+     "raw": "1,093,320"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Wellness Technologies, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 407024,
+     "raw": "407,024"
+    },
+    "fair_value": {
+     "value": 319411,
+     "raw": "319,411"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Wellness Technologies, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 219126,
+     "raw": "219,126"
+    },
+    "fair_value": {
+     "value": 355914,
+     "raw": "355,914"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fenwick Platform Pte. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 121215,
+     "raw": "121,215"
+    },
+    "fair_value": {
+     "value": 48761,
+     "raw": "48,761"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fenwick Platform Pte. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 149697,
+     "raw": "149,697"
+    },
+    "fair_value": {
+     "value": 313042,
+     "raw": "313,042"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fenwick Software Group, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "0"
+    },
+    "fair_value": {
+     "value": 27035,
+     "raw": "27,035"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fenwick Wellness Pte. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 136611,
+     "raw": "136,611"
+    },
+    "fair_value": {
+     "value": 171496,
+     "raw": "171,496"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Garrow Biosciences Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 57791,
+     "raw": "57,791"
+    },
+    "fair_value": {
+     "value": 81352,
+     "raw": "81,352"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Garrow Biosciences Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 63721,
+     "raw": "63,721"
+    },
+    "fair_value": {
+     "value": 81358,
+     "raw": "81,358"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Garrow Carbon Technologies, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 118578,
+     "raw": "118,578"
+    },
+    "fair_value": {
+     "value": 33997,
+     "raw": "33,997"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Garrow Genomics Group, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 204963,
+     "raw": "204,963"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Garrow Micro Holdings, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 495881,
+     "raw": "495,881"
+    },
+    "fair_value": {
+     "value": 210914,
+     "raw": "210,914"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Greywell Genomics, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 167034,
+     "raw": "167,034"
+    },
+    "fair_value": {
+     "value": 198012,
+     "raw": "198,012"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Greywell Genomics, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 288795,
+     "raw": "288,795"
+    },
+    "fair_value": {
+     "value": 260483,
+     "raw": "260,483"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Greywell Identity S.A.S.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 57723,
+     "raw": "57,723"
+    },
+    "fair_value": {
+     "value": 43148,
+     "raw": "43,148"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Media GmbH",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 80785,
+     "raw": "80,785"
+    },
+    "fair_value": {
+     "value": 19663,
+     "raw": "19,663"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Media GmbH",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 74984,
+     "raw": "74,984"
+    },
+    "fair_value": {
+     "value": 116447,
+     "raw": "116,447"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Media GmbH",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 107024,
+     "raw": "107,024"
+    },
+    "fair_value": {
+     "value": 105257,
+     "raw": "105,257"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Platform, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 558886,
+     "raw": "558,886"
+    },
+    "fair_value": {
+     "value": 906275,
+     "raw": "906,275"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Platform, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 813885,
+     "raw": "813,885"
+    },
+    "fair_value": {
+     "value": 812014,
+     "raw": "812,014"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Silicon Group, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 53726,
+     "raw": "53,726"
+    },
+    "fair_value": {
+     "value": 33365,
+     "raw": "33,365"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Pharma Corp.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 135083,
+     "raw": "135,083"
+    },
+    "fair_value": {
+     "value": 355367,
+     "raw": "355,367"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Pharma Corp.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 135116,
+     "raw": "135,116"
+    },
+    "fair_value": {
+     "value": 127861,
+     "raw": "127,861"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Shield Pvt. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 318494,
+     "raw": "318,494"
+    },
+    "fair_value": {
+     "value": 505502,
+     "raw": "505,502"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Shield Pvt. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 237887,
+     "raw": "237,887"
+    },
+    "fair_value": {
+     "value": 124515,
+     "raw": "124,515"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Shield Pvt. Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 125591,
+     "raw": "125,591"
+    },
+    "fair_value": {
+     "value": 385108,
+     "raw": "385,108"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Software Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 85509,
+     "raw": "85,509"
+    },
+    "fair_value": {
+     "value": 61705,
+     "raw": "61,705"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Software Holdings, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 66850,
+     "raw": "66,850"
+    },
+    "fair_value": {
+     "value": 47426,
+     "raw": "47,426"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Software Holdings, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 57665,
+     "raw": "57,665"
+    },
+    "fair_value": {
+     "value": 12696,
+     "raw": "12,696"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ironvale Platform Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 60809,
+     "raw": "60,809"
+    },
+    "fair_value": {
+     "value": 43629,
+     "raw": "43,629"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ironvale Platform Holdings, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 94087,
+     "raw": "94,087"
+    },
+    "fair_value": {
+     "value": 91110,
+     "raw": "91,110"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Devices Corp.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 61713,
+     "raw": "61,713"
+    },
+    "fair_value": {
+     "value": 126569,
+     "raw": "126,569"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Carbon Holdings, LLC",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 90331,
+     "raw": "90,331"
+    },
+    "fair_value": {
+     "value": 53030,
+     "raw": "53,030"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Carbon Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 114031,
+     "raw": "114,031"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Hydrogen Group, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 377210,
+     "raw": "377,210"
+    },
+    "fair_value": {
+     "value": 616196,
+     "raw": "616,196"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Media, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 84691,
+     "raw": "84,691"
+    },
+    "fair_value": {
+     "value": 99827,
+     "raw": "99,827"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Micro Corp.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 68957,
+     "raw": "68,957"
+    },
+    "fair_value": {
+     "value": 18067,
+     "raw": "18,067"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Micro Corp.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 18863,
+     "raw": "18,863"
+    },
+    "fair_value": {
+     "value": 8413,
+     "raw": "8,413"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kestrel Identity Pte. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 4832006,
+     "raw": "4,832,006"
+    },
+    "fair_value": {
+     "value": 6031469,
+     "raw": "6,031,469"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kestrel Platform Group, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 70230,
+     "raw": "70,230"
+    },
+    "fair_value": {
+     "value": 22252,
+     "raw": "22,252"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kestrel Platform Group, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 93267,
+     "raw": "93,267"
+    },
+    "fair_value": {
+     "value": 73017,
+     "raw": "73,017"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kestrel Software Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 230098,
+     "raw": "230,098"
+    },
+    "fair_value": {
+     "value": 241878,
+     "raw": "241,878"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kestrel Software Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 161827,
+     "raw": "161,827"
+    },
+    "fair_value": {
+     "value": 142213,
+     "raw": "142,213"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Shield GmbH",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 94501,
+     "raw": "94,501"
+    },
+    "fair_value": {
+     "value": 73031,
+     "raw": "73,031"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Telecare, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 301307,
+     "raw": "301,307"
+    },
+    "fair_value": {
+     "value": 271215,
+     "raw": "271,215"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Telecare, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 99682,
+     "raw": "99,682"
+    },
+    "fair_value": {
+     "value": 192300,
+     "raw": "192,300"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Telecare, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 310634,
+     "raw": "310,634"
+    },
+    "fair_value": {
+     "value": 329272,
+     "raw": "329,272"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Wellness Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 320874,
+     "raw": "320,874"
+    },
+    "fair_value": {
+     "value": 426713,
+     "raw": "426,713"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Identity S.A.S.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 574518,
+     "raw": "574,518"
+    },
+    "fair_value": {
+     "value": 608989,
+     "raw": "608,989"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Micro ULC",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 77762,
+     "raw": "77,762"
+    },
+    "fair_value": {
+     "value": 222032,
+     "raw": "222,032"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Micro ULC",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 5755,
+     "raw": "5,755"
+    },
+    "fair_value": {
+     "value": 11502,
+     "raw": "11,502"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Photonics Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 149768,
+     "raw": "149,768"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Photonics Ltd.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 268332,
+     "raw": "268,332"
+    },
+    "fair_value": {
+     "value": 253647,
+     "raw": "253,647"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Photonics Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 6635,
+     "raw": "6,635"
+    },
+    "fair_value": {
+     "value": 10704,
+     "raw": "10,704"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Wellness Corp.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 130664,
+     "raw": "130,664"
+    },
+    "fair_value": {
+     "value": 41426,
+     "raw": "41,426"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lindqvist Wellness Corp.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 144293,
+     "raw": "144,293"
+    },
+    "fair_value": {
+     "value": 150179,
+     "raw": "150,179"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lorrimer Identity, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 456103,
+     "raw": "456,103"
+    },
+    "fair_value": {
+     "value": 376718,
+     "raw": "376,718"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lorrimer Social Pte. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 78252,
+     "raw": "78,252"
+    },
+    "fair_value": {
+     "value": 100363,
+     "raw": "100,363"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lorrimer Social Pte. Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 25255,
+     "raw": "25,255"
+    },
+    "fair_value": {
+     "value": 33589,
+     "raw": "33,589"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Marlowe Shield Technologies, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 64808,
+     "raw": "64,808"
+    },
+    "fair_value": {
+     "value": 30232,
+     "raw": "30,232"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Marlowe Shield Technologies, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 40406,
+     "raw": "40,406"
+    },
+    "fair_value": {
+     "value": 30068,
+     "raw": "30,068"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Marlowe Silicon Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 136989,
+     "raw": "136,989"
+    },
+    "fair_value": {
+     "value": 286452,
+     "raw": "286,452"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Marlowe Vitals Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 134797,
+     "raw": "134,797"
+    },
+    "fair_value": {
+     "value": 130550,
+     "raw": "130,550"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Platform Pvt. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 424555,
+     "raw": "424,555"
+    },
+    "fair_value": {
+     "value": 1795205,
+     "raw": "1,795,205"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Platform Pvt. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 499363,
+     "raw": "499,363"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "0"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Platform Pvt. Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 332524,
+     "raw": "332,524"
+    },
+    "fair_value": {
+     "value": 778054,
+     "raw": "778,054"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Play Ltda.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 215974,
+     "raw": "215,974"
+    },
+    "fair_value": {
+     "value": 112391,
+     "raw": "112,391"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Play Ltda.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 381783,
+     "raw": "381,783"
+    },
+    "fair_value": {
+     "value": 276696,
+     "raw": "276,696"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Telecare Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 25210,
+     "raw": "25,210"
+    },
+    "fair_value": {
+     "value": 9515,
+     "raw": "9,515"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Vitals Pte. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 100957,
+     "raw": "100,957"
+    },
+    "fair_value": {
+     "value": 156225,
+     "raw": "156,225"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Vitals Pte. Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 9584,
+     "raw": "9,584"
+    },
+    "fair_value": {
+     "value": 27214,
+     "raw": "27,214"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Vitals ULC",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 258350,
+     "raw": "258,350"
+    },
+    "fair_value": {
+     "value": 361375,
+     "raw": "361,375"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Wellness Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 309957,
+     "raw": "309,957"
+    },
+    "fair_value": {
+     "value": 746157,
+     "raw": "746,157"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Wellness Holdings, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 439416,
+     "raw": "439,416"
+    },
+    "fair_value": {
+     "value": 421798,
+     "raw": "421,798"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Battery GmbH",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 100072,
+     "raw": "100,072"
+    },
+    "fair_value": {
+     "value": 251084,
+     "raw": "251,084"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Health Group, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 134306,
+     "raw": "134,306"
+    },
+    "fair_value": {
+     "value": 119324,
+     "raw": "119,324"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Ledger Ltda.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 161229,
+     "raw": "161,229"
+    },
+    "fair_value": {
+     "value": 264122,
+     "raw": "264,122"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Ledger Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 412355,
+     "raw": "412,355"
+    },
+    "fair_value": {
+     "value": 421326,
+     "raw": "421,326"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Play Corp.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 217745,
+     "raw": "217,745"
+    },
+    "fair_value": {
+     "value": 535056,
+     "raw": "535,056"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Play Corp.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 343501,
+     "raw": "343,501"
+    },
+    "fair_value": {
+     "value": 394034,
+     "raw": "394,034"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Battery Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 113264,
+     "raw": "113,264"
+    },
+    "fair_value": {
+     "value": 118751,
+     "raw": "118,751"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Battery Holdings, LLC",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 6108,
+     "raw": "6,108"
+    },
+    "fair_value": {
+     "value": 4218,
+     "raw": "4,218"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Credit Group, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 709621,
+     "raw": "709,621"
+    },
+    "fair_value": {
+     "value": 914683,
+     "raw": "914,683"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Credit Group, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 934104,
+     "raw": "934,104"
+    },
+    "fair_value": {
+     "value": 964028,
+     "raw": "964,028"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Solar Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 835893,
+     "raw": "835,893"
+    },
+    "fair_value": {
+     "value": 450115,
+     "raw": "450,115"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Hydrogen Group, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 30325,
+     "raw": "30,325"
+    },
+    "fair_value": {
+     "value": 14503,
+     "raw": "14,503"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Pay Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 219923,
+     "raw": "219,923"
+    },
+    "fair_value": {
+     "value": 137053,
+     "raw": "137,053"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Pay Holdings, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 313011,
+     "raw": "313,011"
+    },
+    "fair_value": {
+     "value": 281094,
+     "raw": "281,094"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Pay Holdings, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 771040,
+     "raw": "771,040"
+    },
+    "fair_value": {
+     "value": 777478,
+     "raw": "777,478"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Carbon, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 166808,
+     "raw": "166,808"
+    },
+    "fair_value": {
+     "value": 277463,
+     "raw": "277,463"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Carbon, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 79211,
+     "raw": "79,211"
+    },
+    "fair_value": {
+     "value": 124687,
+     "raw": "124,687"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Genomics Ltda.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 44967,
+     "raw": "44,967"
+    },
+    "fair_value": {
+     "value": 126121,
+     "raw": "126,121"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Genomics Ltda.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 35940,
+     "raw": "35,940"
+    },
+    "fair_value": {
+     "value": 13651,
+     "raw": "13,651"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Identity Pvt. Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 364949,
+     "raw": "364,949"
+    },
+    "fair_value": {
+     "value": 335149,
+     "raw": "335,149"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Identity Pvt. Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 21076,
+     "raw": "21,076"
+    },
+    "fair_value": {
+     "value": 29363,
+     "raw": "29,363"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Silicon Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 151550,
+     "raw": "151,550"
+    },
+    "fair_value": {
+     "value": 143908,
+     "raw": "143,908"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Silicon Ltd.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 331927,
+     "raw": "331,927"
+    },
+    "fair_value": {
+     "value": 564596,
+     "raw": "564,596"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Silicon Ltd.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 324489,
+     "raw": "324,489"
+    },
+    "fair_value": {
+     "value": 340736,
+     "raw": "340,736"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Health Corp.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 325873,
+     "raw": "325,873"
+    },
+    "fair_value": {
+     "value": 371466,
+     "raw": "371,466"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Labs Corp.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 23339,
+     "raw": "23,339"
+    },
+    "fair_value": {
+     "value": 53363,
+     "raw": "53,363"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Media S.A.S.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 30708,
+     "raw": "30,708"
+    },
+    "fair_value": {
+     "value": 44243,
+     "raw": "44,243"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Media S.A.S.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 22485,
+     "raw": "22,485"
+    },
+    "fair_value": {
+     "value": 15939,
+     "raw": "15,939"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Media S.A.S.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 47729,
+     "raw": "47,729"
+    },
+    "fair_value": {
+     "value": 46838,
+     "raw": "46,838"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Security Technologies, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 48413,
+     "raw": "48,413"
+    },
+    "fair_value": {
+     "value": 27582,
+     "raw": "27,582"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Security Technologies, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 28087,
+     "raw": "28,087"
+    },
+    "fair_value": {
+     "value": 29588,
+     "raw": "29,588"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Wallet Group, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 239278,
+     "raw": "239,278"
+    },
+    "fair_value": {
+     "value": 346155,
+     "raw": "346,155"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Wallet Group, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 378419,
+     "raw": "378,419"
+    },
+    "fair_value": {
+     "value": 990453,
+     "raw": "990,453"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Quillon Social Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 66628,
+     "raw": "66,628"
+    },
+    "fair_value": {
+     "value": 144121,
+     "raw": "144,121"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Carbon Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 62526,
+     "raw": "62,526"
+    },
+    "fair_value": {
+     "value": 55868,
+     "raw": "55,868"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Carbon Ltd.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 162048,
+     "raw": "162,048"
+    },
+    "fair_value": {
+     "value": 161479,
+     "raw": "161,479"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Shield Pte. Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 143195,
+     "raw": "143,195"
+    },
+    "fair_value": {
+     "value": 77541,
+     "raw": "77,541"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Workflow Ltda.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 141631,
+     "raw": "141,631"
+    },
+    "fair_value": {
+     "value": 130503,
+     "raw": "130,503"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Workflow Ltda.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 119382,
+     "raw": "119,382"
+    },
+    "fair_value": {
+     "value": 224119,
+     "raw": "224,119"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Workflow Ltda.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 314020,
+     "raw": "314,020"
+    },
+    "fair_value": {
+     "value": 296866,
+     "raw": "296,866"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Rosewick Devices Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 72164,
+     "raw": "72,164"
+    },
+    "fair_value": {
+     "value": 67072,
+     "raw": "67,072"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Rosewick Solar Corp.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 164807,
+     "raw": "164,807"
+    },
+    "fair_value": {
+     "value": 232042,
+     "raw": "232,042"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Biosciences, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 113947,
+     "raw": "113,947"
+    },
+    "fair_value": {
+     "value": 183523,
+     "raw": "183,523"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Biosciences, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 201010,
+     "raw": "201,010"
+    },
+    "fair_value": {
+     "value": 193517,
+     "raw": "193,517"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Market Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 1121004,
+     "raw": "1,121,004"
+    },
+    "fair_value": {
+     "value": 3702180,
+     "raw": "3,702,180"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Market Holdings, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 1271417,
+     "raw": "1,271,417"
+    },
+    "fair_value": {
+     "value": 1167650,
+     "raw": "1,167,650"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Sentinel, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 85717,
+     "raw": "85,717"
+    },
+    "fair_value": {
+     "value": 74643,
+     "raw": "74,643"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Sentinel, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 195553,
+     "raw": "195,553"
+    },
+    "fair_value": {
+     "value": 191136,
+     "raw": "191,136"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Therapeutics Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 332746,
+     "raw": "332,746"
+    },
+    "fair_value": {
+     "value": 414976,
+     "raw": "414,976"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Therapeutics Holdings, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 515615,
+     "raw": "515,615"
+    },
+    "fair_value": {
+     "value": 484349,
+     "raw": "484,349"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Devices Holdings, LLC",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 112543,
+     "raw": "112,543"
+    },
+    "fair_value": {
+     "value": 91487,
+     "raw": "91,487"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Thornby Pharma Pvt. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 271445,
+     "raw": "271,445"
+    },
+    "fair_value": {
+     "value": 665918,
+     "raw": "665,918"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Thornby Pharma Pvt. Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 141706,
+     "raw": "141,706"
+    },
+    "fair_value": {
+     "value": 304661,
+     "raw": "304,661"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Thornby Pharma Pvt. Ltd.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 237005,
+     "raw": "237,005"
+    },
+    "fair_value": {
+     "value": 732695,
+     "raw": "732,695"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Thornby Security, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 119409,
+     "raw": "119,409"
+    },
+    "fair_value": {
+     "value": 42090,
+     "raw": "42,090"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Thornby Vitals Corp.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 159964,
+     "raw": "159,964"
+    },
+    "fair_value": {
+     "value": 315336,
+     "raw": "315,336"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Thornby Vitals Corp.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 264548,
+     "raw": "264,548"
+    },
+    "fair_value": {
+     "value": 220340,
+     "raw": "220,340"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Thornby Vitals Corp.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 1050517,
+     "raw": "1,050,517"
+    },
+    "fair_value": {
+     "value": 1029510,
+     "raw": "1,029,510"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ulverton Micro, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 146040,
+     "raw": "146,040"
+    },
+    "fair_value": {
+     "value": 144973,
+     "raw": "144,973"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ulverton Platform Technologies, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 155956,
+     "raw": "155,956"
+    },
+    "fair_value": {
+     "value": 130175,
+     "raw": "130,175"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ulverton Platform Technologies, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 103690,
+     "raw": "103,690"
+    },
+    "fair_value": {
+     "value": 136553,
+     "raw": "136,553"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ulverton Platform Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 253571,
+     "raw": "253,571"
+    },
+    "fair_value": {
+     "value": 238881,
+     "raw": "238,881"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Ulverton Software S.A.S.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 428103,
+     "raw": "428,103"
+    },
+    "fair_value": {
+     "value": 912603,
+     "raw": "912,603"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Underhill Carbon Pvt. Ltd.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 114719,
+     "raw": "114,719"
+    },
+    "fair_value": {
+     "value": 428757,
+     "raw": "428,757"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Underhill Carbon Pvt. Ltd.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 212576,
+     "raw": "212,576"
+    },
+    "fair_value": {
+     "value": 205765,
+     "raw": "205,765"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Underhill Ledger, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 275732,
+     "raw": "275,732"
+    },
+    "fair_value": {
+     "value": 124158,
+     "raw": "124,158"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Underhill Ledger, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 30662,
+     "raw": "30,662"
+    },
+    "fair_value": {
+     "value": 27181,
+     "raw": "27,181"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Valdane Micro Corp.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 315635,
+     "raw": "315,635"
+    },
+    "fair_value": {
+     "value": 489877,
+     "raw": "489,877"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Valdane Micro Corp.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 315822,
+     "raw": "315,822"
+    },
+    "fair_value": {
+     "value": 107656,
+     "raw": "107,656"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Vantry Hydrogen GmbH",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 78050,
+     "raw": "78,050"
+    },
+    "fair_value": {
+     "value": 22431,
+     "raw": "22,431"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Vantry Vitals GmbH",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 41941,
+     "raw": "41,941"
+    },
+    "fair_value": {
+     "value": 56791,
+     "raw": "56,791"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Wexford Identity Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 258441,
+     "raw": "258,441"
+    },
+    "fair_value": {
+     "value": 259006,
+     "raw": "259,006"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Wexford Labs Ltda.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 229835,
+     "raw": "229,835"
+    },
+    "fair_value": {
+     "value": 620626,
+     "raw": "620,626"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Wexford Labs Ltda.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 195542,
+     "raw": "195,542"
+    },
+    "fair_value": {
+     "value": 361625,
+     "raw": "361,625"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Wexford Vitals Technologies, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 205115,
+     "raw": "205,115"
+    },
+    "fair_value": {
+     "value": 101711,
+     "raw": "101,711"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Whitlock Devices Group, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 98432,
+     "raw": "98,432"
+    },
+    "fair_value": {
+     "value": 205514,
+     "raw": "205,514"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Whitlock Photonics S.A.S.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 774458,
+     "raw": "774,458"
+    },
+    "fair_value": {
+     "value": 1110629,
+     "raw": "1,110,629"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Whitlock Photonics S.A.S.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 1293642,
+     "raw": "1,293,642"
+    },
+    "fair_value": {
+     "value": 2237872,
+     "raw": "2,237,872"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Whitlock Sentinel Group, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 105178,
+     "raw": "105,178"
+    },
+    "fair_value": {
+     "value": 96527,
+     "raw": "96,527"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Whitlock Wallet S.A.S.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 91542,
+     "raw": "91,542"
+    },
+    "fair_value": {
+     "value": 86025,
+     "raw": "86,025"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yarrow Micro, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 77000,
+     "raw": "77,000"
+    },
+    "fair_value": {
+     "value": 92935,
+     "raw": "92,935"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yarrow Micro, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 127960,
+     "raw": "127,960"
+    },
+    "fair_value": {
+     "value": 124760,
+     "raw": "124,760"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yarrow Micro, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "0"
+    },
+    "fair_value": {
+     "value": 15992,
+     "raw": "15,992"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yarrow Workflow, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 123873,
+     "raw": "123,873"
+    },
+    "fair_value": {
+     "value": 122247,
+     "raw": "122,247"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yarrow Workflow, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "0"
+    },
+    "fair_value": {
+     "value": 11568,
+     "raw": "11,568"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Battery S.A.S.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 103221,
+     "raw": "103,221"
+    },
+    "fair_value": {
+     "value": 107508,
+     "raw": "107,508"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Battery S.A.S.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 172404,
+     "raw": "172,404"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Photonics, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 1233433,
+     "raw": "1,233,433"
+    },
+    "fair_value": {
+     "value": 5284631,
+     "raw": "5,284,631"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Photonics, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 1048564,
+     "raw": "1,048,564"
+    },
+    "fair_value": {
+     "value": 1589134,
+     "raw": "1,589,134"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Photonics, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 1981481,
+     "raw": "1,981,481"
+    },
+    "fair_value": {
+     "value": 5587746,
+     "raw": "5,587,746"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Social, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 178747,
+     "raw": "178,747"
+    },
+    "fair_value": {
+     "value": 769808,
+     "raw": "769,808"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Social, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 206928,
+     "raw": "206,928"
+    },
+    "fair_value": {
+     "value": 218448,
+     "raw": "218,448"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Zephra Credit Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 233024,
+     "raw": "233,024"
+    },
+    "fair_value": {
+     "value": 132116,
+     "raw": "132,116"
+    },
+    "source": {
+     "page": 9
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "totalCost": {
+    "value": 65217149,
+    "raw": "65,217,149"
+   },
+   "totalFairValue": {
+    "value": 91323667,
+    "raw": "91,323,667"
+   },
+   "totalPartnersCapital": {
+    "value": 95476130,
+    "raw": "95,476,130"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Ardent Ventures VI, L.P.",
+  "general_partner": "Ardent Capital GP VI, LLC",
+  "audit_firm": "Tallis Greer LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Venture Capital",
+  "period_end": "2025-09-30",
+  "total_partners_capital": 95476130,
+  "total_investments_fair_value": 91323667,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-02-boxed-venture-flat",
+  "pdf": "synth-02-boxed-venture-flat.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 1,
+  "dimensions": {
+   "style": "boxed_grid",
+   "hierarchy": "flat",
+   "numfmt": "dollars_plain",
+   "length": "long",
+   "fund_type": "venture",
+   "extras": "none",
+   "scanned": false,
+   "orientation_soi": "landscape",
+   "flags": []
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "text_layer": true,
+  "page_count": 13,
+  "soi_page_count": 6,
+  "expected_row_count": 238,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 65217149,
+   "total_fv": 91323667,
+   "cash": 3783381,
+   "assets": 96536831,
+   "liab": 1060701,
+   "pc": 95476130,
+   "income": 1650010,
+   "exp": 1658805,
+   "nii": -8795,
+   "R": 1510043,
+   "U": 2186801,
+   "ops": 3688049
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Biotechnology",
+    "cost": 5749201,
+    "fair_value": 8543396,
+    "pct_of_partners_capital": 0.089482
+   },
+   {
+    "sector": "Climate technology",
+    "cost": 5085319,
+    "fair_value": 4737032,
+    "pct_of_partners_capital": 0.049615
+   },
+   {
+    "sector": "Consumer internet",
+    "cost": 9138854,
+    "fair_value": 13284283,
+    "pct_of_partners_capital": 0.139137
+   },
+   {
+    "sector": "Cybersecurity",
+    "cost": 10411164,
+    "fair_value": 12438401,
+    "pct_of_partners_capital": 0.130278
+   },
+   {
+    "sector": "Digital health",
+    "cost": 8913279,
+    "fair_value": 11853041,
+    "pct_of_partners_capital": 0.124147
+   },
+   {
+    "sector": "Enterprise software",
+    "cost": 6909515,
+    "fair_value": 9721699,
+    "pct_of_partners_capital": 0.101823
+   },
+   {
+    "sector": "Fintech",
+    "cost": 7548751,
+    "fair_value": 9406919,
+    "pct_of_partners_capital": 0.098526
+   },
+   {
+    "sector": "Semiconductors",
+    "cost": 11461066,
+    "fair_value": 21338896,
+    "pct_of_partners_capital": 0.2235
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Equity": {
+    "1": 0,
+    "2": 0,
+    "3": 73777763,
+    "NAV": 0
+   },
+   "Debt": {
+    "1": 0,
+    "2": 3161644,
+    "3": 14063605,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 320655,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}

@@ -1,0 +1,337 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Greywell Buyout Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Buyout",
+    "total_cost": {
+     "value": 8195516,
+     "raw": "8,195,516"
+    },
+    "fair_value": {
+     "value": 14458149,
+     "raw": "14,458,149"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lindqvist Buyout Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Buyout",
+    "total_cost": {
+     "value": 87480560,
+     "raw": "87,480,560"
+    },
+    "fair_value": {
+     "value": 95072186,
+     "raw": "95,072,186"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Greywell Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "total_cost": {
+     "value": 87271412,
+     "raw": "87,271,412"
+    },
+    "fair_value": {
+     "value": 114619837,
+     "raw": "114,619,837"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Greywell Growth Partners VII, L.P.",
+    "instrument_type": "Co-investment interest",
+    "sector": "Growth equity",
+    "total_cost": {
+     "value": 49332129,
+     "raw": "49,332,129"
+    },
+    "fair_value": {
+     "value": 70032711,
+     "raw": "70,032,711"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yarrow Growth Partners VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Growth equity",
+    "total_cost": {
+     "value": 49418589,
+     "raw": "49,418,589"
+    },
+    "fair_value": {
+     "value": 45212276,
+     "raw": "45,212,276"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yewdale Credit Opportunities V, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Private credit",
+    "total_cost": {
+     "value": 42550449,
+     "raw": "42,550,449"
+    },
+    "fair_value": {
+     "value": 37818991,
+     "raw": "37,818,991"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lindqvist Real Assets VII, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Real assets",
+    "total_cost": {
+     "value": 4406504,
+     "raw": "4,406,504"
+    },
+    "fair_value": {
+     "value": 4830522,
+     "raw": "4,830,522"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Whitlock Real Assets VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Real assets",
+    "total_cost": {
+     "value": 6471599,
+     "raw": "6,471,599"
+    },
+    "fair_value": {
+     "value": 10220604,
+     "raw": "10,220,604"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Penhallow Secondary Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Secondary",
+    "total_cost": {
+     "value": 29726040,
+     "raw": "29,726,040"
+    },
+    "fair_value": {
+     "value": 34634868,
+     "raw": "34,634,868"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Alder Venture Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Venture capital",
+    "total_cost": {
+     "value": 15073361,
+     "raw": "15,073,361"
+    },
+    "fair_value": {
+     "value": 16111753,
+     "raw": "16,111,753"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pellam Venture Partners II, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Venture capital",
+    "total_cost": {
+     "value": 12062730,
+     "raw": "12,062,730"
+    },
+    "fair_value": {
+     "value": 16468021,
+     "raw": "16,468,021"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Valdane Venture Partners VI, L.P.",
+    "instrument_type": "Limited partnership interest",
+    "sector": "Venture capital",
+    "total_cost": {
+     "value": 11657253,
+     "raw": "11,657,253"
+    },
+    "fair_value": {
+     "value": 18439162,
+     "raw": "18,439,162"
+    },
+    "source": {
+     "page": 4
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4
+   ],
+   "totalCost": {
+    "value": 403646142,
+    "raw": "403,646,142"
+   },
+   "totalFairValue": {
+    "value": 477919080,
+    "raw": "477,919,080"
+   },
+   "totalPartnersCapital": {
+    "value": 496109845,
+    "raw": "496,109,845"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Redfern Private Markets Fund of Funds IV, L.P.",
+  "general_partner": "Redfern Capital GP IV, LLC",
+  "audit_firm": "Tallis Greer LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Fund of Funds",
+  "period_end": "2025-12-31",
+  "total_partners_capital": 496109845,
+  "total_investments_fair_value": 477919080,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-16-modern-fof-sector",
+  "pdf": "synth-16-modern-fof-sector.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 15,
+  "dimensions": {
+   "style": "modern_sans",
+   "hierarchy": "sector",
+   "numfmt": "dollars_first",
+   "length": "short",
+   "fund_type": "fof",
+   "extras": "footnotes",
+   "scanned": false,
+   "orientation_soi": "portrait",
+   "flags": [
+    "footnotes"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "text_layer": true,
+  "page_count": 8,
+  "soi_page_count": 1,
+  "expected_row_count": 12,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 403646142,
+   "total_fv": 477919080,
+   "cash": 19925713,
+   "assets": 502126350,
+   "liab": 6016505,
+   "pc": 496109845,
+   "income": 405004,
+   "exp": 10232484,
+   "nii": -9827480,
+   "R": -790780,
+   "U": -13663337,
+   "ops": -24281597
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Buyout",
+    "cost": 95676076,
+    "fair_value": 109530335,
+    "pct_of_partners_capital": 0.220778
+   },
+   {
+    "sector": "Growth equity",
+    "cost": 186022130,
+    "fair_value": 229864824,
+    "pct_of_partners_capital": 0.463335
+   },
+   {
+    "sector": "Private credit",
+    "cost": 42550449,
+    "fair_value": 37818991,
+    "pct_of_partners_capital": 0.076231
+   },
+   {
+    "sector": "Real assets",
+    "cost": 10878103,
+    "fair_value": 15051126,
+    "pct_of_partners_capital": 0.030338
+   },
+   {
+    "sector": "Secondary",
+    "cost": 29726040,
+    "fair_value": 34634868,
+    "pct_of_partners_capital": 0.069813
+   },
+   {
+    "sector": "Venture capital",
+    "cost": 38793344,
+    "fair_value": 51018936,
+    "pct_of_partners_capital": 0.102838
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Fund interests": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "NAV": 477919080
+   }
+  },
+  "note_holding_levels": [
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV",
+   "NAV"
+  ]
+ }
+}

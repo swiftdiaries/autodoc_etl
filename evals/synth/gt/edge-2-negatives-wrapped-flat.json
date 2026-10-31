@@ -1,0 +1,2624 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Alder Lorrimer Integrated Outsourcing Specialty Services Holdings S.A.S.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 52700000,
+     "raw": "52.7"
+    },
+    "fair_value": {
+     "value": 50900000,
+     "raw": "50.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Lindqvist Integrated Advisory Specialty Services Holdings ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 38000000,
+     "raw": "38.0"
+    },
+    "fair_value": {
+     "value": 35900000,
+     "raw": "35.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Sedley Integrated Retail Specialty Solutions Holdings Pvt. Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 24000000,
+     "raw": "24.0"
+    },
+    "fair_value": {
+     "value": 22900000,
+     "raw": "22.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Dellwood Diversified Materials Specialty Solutions Holdings Corp.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 50200000,
+     "raw": "50.2"
+    },
+    "fair_value": {
+     "value": 51400000,
+     "raw": "51.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Everly International Dental Specialty Solutions Holdings Group, Inc.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 30800000,
+     "raw": "30.8"
+    },
+    "fair_value": {
+     "value": 34400000,
+     "raw": "34.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Penhallow International Technologies Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 168400000,
+     "raw": "168.4"
+    },
+    "fair_value": {
+     "value": 172300000,
+     "raw": "172.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Wexford International Digital Specialty Services Holdings, Inc.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 53500000,
+     "raw": "53.5"
+    },
+    "fair_value": {
+     "value": 51000000,
+     "raw": "51.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Amberly Integrated Title Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 63700000,
+     "raw": "63.7"
+    },
+    "fair_value": {
+     "value": 62000000,
+     "raw": "62.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Embry Diversified Health Specialty Services Holdings Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 65700000,
+     "raw": "65.7"
+    },
+    "fair_value": {
+     "value": 63200000,
+     "raw": "63.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Hartsmoor International Aerospace Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 81500000,
+     "raw": "81.5"
+    },
+    "fair_value": {
+     "value": 76100000,
+     "raw": "76.1"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Underhill International Funding Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 20900000,
+     "raw": "20.9"
+    },
+    "fair_value": {
+     "value": 19400000,
+     "raw": "19.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Corvane International Staffing Specialty Services Holdings GmbH",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 263600000,
+     "raw": "263.6"
+    },
+    "fair_value": {
+     "value": 261500000,
+     "raw": "261.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Ironvale International Retail Specialty Services Holdings Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 23800000,
+     "raw": "23.8"
+    },
+    "fair_value": {
+     "value": 23600000,
+     "raw": "23.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Radnor International Apparel Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 51300000,
+     "raw": "51.3"
+    },
+    "fair_value": {
+     "value": 49400000,
+     "raw": "49.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Corvane Diversified Digital Specialty Services Holdings Group, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 92100000,
+     "raw": "92.1"
+    },
+    "fair_value": {
+     "value": 90200000,
+     "raw": "90.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Everly Diversified Property Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 84200000,
+     "raw": "84.2"
+    },
+    "fair_value": {
+     "value": 81500000,
+     "raw": "81.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Hartsmoor International Materials Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 22700000,
+     "raw": "22.7"
+    },
+    "fair_value": {
+     "value": 22500000,
+     "raw": "22.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Ironvale Diversified Health Specialty Services Holdings Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 68500000,
+     "raw": "68.5"
+    },
+    "fair_value": {
+     "value": 70000000,
+     "raw": "70.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cardell Bank N.A.",
+    "instrument_type": "Interest rate swap",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": -6200000,
+     "raw": "(6.2)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Halvard International Health Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 164200000,
+     "raw": "164.2"
+    },
+    "fair_value": {
+     "value": 157300000,
+     "raw": "157.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Halvard International Health Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 62800000,
+     "raw": "62.8"
+    },
+    "fair_value": {
+     "value": 64800000,
+     "raw": "64.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Ivelow Integrated Title Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 254000000,
+     "raw": "254.0"
+    },
+    "fair_value": {
+     "value": 254600000,
+     "raw": "254.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Ivelow Integrated Title Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 76400000,
+     "raw": "76.4"
+    },
+    "fair_value": {
+     "value": 59200000,
+     "raw": "59.2"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Ashgrove Diversified Property Specialty Solutions Holdings Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 9200000,
+     "raw": "9.2"
+    },
+    "fair_value": {
+     "value": 9000000,
+     "raw": "9.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Fenwick Integrated Claims Specialty Solutions Holdings GmbH",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 53700000,
+     "raw": "53.7"
+    },
+    "fair_value": {
+     "value": 53500000,
+     "raw": "53.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Garrow Integrated Property Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 112300000,
+     "raw": "112.3"
+    },
+    "fair_value": {
+     "value": 108600000,
+     "raw": "108.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Hartsmoor Diversified Leisure Specialty Services Holdings Pte. Ltd.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 39500000,
+     "raw": "39.5"
+    },
+    "fair_value": {
+     "value": 39100000,
+     "raw": "39.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Hartsmoor Diversified Leisure Specialty Services Holdings Pte. Ltd.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 23200000,
+     "raw": "23.2"
+    },
+    "fair_value": {
+     "value": 20100000,
+     "raw": "20.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Penhallow International Finance Specialty Solutions Holdings Pvt. Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 25100000,
+     "raw": "25.1"
+    },
+    "fair_value": {
+     "value": 23700000,
+     "raw": "23.7"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Cullen Ironvale International Leisure Specialty Services Holdings Group, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 26700000,
+     "raw": "26.7"
+    },
+    "fair_value": {
+     "value": 26400000,
+     "raw": "26.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Cullen Kestrel International Claims Specialty Services Holdings GmbH",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 17900000,
+     "raw": "17.9"
+    },
+    "fair_value": {
+     "value": 17300000,
+     "raw": "17.3"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Amberly Diversified Aerospace Specialty Solutions Holdings Ltda.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 15600000,
+     "raw": "15.6"
+    },
+    "fair_value": {
+     "value": 15900000,
+     "raw": "15.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Bracken International Leasing Specialty Services Holdings Technologies, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 136400000,
+     "raw": "136.4"
+    },
+    "fair_value": {
+     "value": 135600000,
+     "raw": "135.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Embry International Brokerage Specialty Solutions Holdings S.A.S.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 494800000,
+     "raw": "494.8"
+    },
+    "fair_value": {
+     "value": 482000000,
+     "raw": "482.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Lorrimer Integrated Dental Specialty Solutions Holdings ULC",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 59500000,
+     "raw": "59.5"
+    },
+    "fair_value": {
+     "value": 64700000,
+     "raw": "64.7"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Pellam Diversified Industries Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 47300000,
+     "raw": "47.3"
+    },
+    "fair_value": {
+     "value": 44000000,
+     "raw": "44.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Pellam Diversified Restaurants Specialty Services Holdings Ltd.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 35200000,
+     "raw": "35.2"
+    },
+    "fair_value": {
+     "value": 39000000,
+     "raw": "39.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Underhill Diversified Materials Specialty Solutions Holdings ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 18600000,
+     "raw": "18.6"
+    },
+    "fair_value": {
+     "value": 19200000,
+     "raw": "19.2"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Stanmoor Integrated Aerospace Specialty Solutions Holdings Pvt. Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 240900000,
+     "raw": "240.9"
+    },
+    "fair_value": {
+     "value": 251000000,
+     "raw": "251.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Brindle International Funding Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 33700000,
+     "raw": "33.7"
+    },
+    "fair_value": {
+     "value": 34400000,
+     "raw": "34.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Brindle International Funding Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 30800000,
+     "raw": "30.8"
+    },
+    "fair_value": {
+     "value": 31000000,
+     "raw": "31.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Cullen Integrated Technologies Specialty Services Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 11000000,
+     "raw": "11.0"
+    },
+    "fair_value": {
+     "value": 11100000,
+     "raw": "11.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Cullen Integrated Technologies Specialty Services Holdings, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 15400000,
+     "raw": "15.4"
+    },
+    "fair_value": {
+     "value": 15800000,
+     "raw": "15.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Underhill International Equipment Specialty Solutions Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 215100000,
+     "raw": "215.1"
+    },
+    "fair_value": {
+     "value": 205300000,
+     "raw": "205.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fallowfield Sedley Integrated Insurance Services Specialty Services Holdings Pte. Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 54500000,
+     "raw": "54.5"
+    },
+    "fair_value": {
+     "value": 54500000,
+     "raw": "54.5"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fenwick Halvard Integrated Leisure Specialty Services Holdings Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 67000000,
+     "raw": "67.0"
+    },
+    "fair_value": {
+     "value": 65200000,
+     "raw": "65.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fenwick Halvard Integrated Leisure Specialty Services Holdings Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 26200000,
+     "raw": "26.2"
+    },
+    "fair_value": {
+     "value": 27200000,
+     "raw": "27.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fenwick Whitlock International Facilities Mgmt Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 111000000,
+     "raw": "111.0"
+    },
+    "fair_value": {
+     "value": 108300000,
+     "raw": "108.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fenwick Whitlock International Facilities Mgmt Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 99200000,
+     "raw": "99.2"
+    },
+    "fair_value": {
+     "value": 103700000,
+     "raw": "103.7"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Garrow Dellwood International Materials Specialty Solutions Holdings GmbH",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 25300000,
+     "raw": "25.3"
+    },
+    "fair_value": {
+     "value": 23200000,
+     "raw": "23.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Garrow Ironvale Integrated Aerospace Specialty Services Holdings Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 46200000,
+     "raw": "46.2"
+    },
+    "fair_value": {
+     "value": 46000000,
+     "raw": "46.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Garrow Kingsmarsh International Receivables Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 10400000,
+     "raw": "10.4"
+    },
+    "fair_value": {
+     "value": 10500000,
+     "raw": "10.5"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Garrow Marlowe Integrated Title Specialty Solutions Holdings Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 62600000,
+     "raw": "62.6"
+    },
+    "fair_value": {
+     "value": 66300000,
+     "raw": "66.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Garrow Marlowe Integrated Title Specialty Solutions Holdings Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 30200000,
+     "raw": "30.2"
+    },
+    "fair_value": {
+     "value": 31000000,
+     "raw": "31.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Greywell Ashgrove International Insurance Services Specialty Solutions Holdings Ltd.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 34500000,
+     "raw": "34.5"
+    },
+    "fair_value": {
+     "value": 34000000,
+     "raw": "34.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Greywell Radnor Diversified Health Specialty Services Holdings Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 28100000,
+     "raw": "28.1"
+    },
+    "fair_value": {
+     "value": 27900000,
+     "raw": "27.9"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Greywell Radnor Diversified Health Specialty Services Holdings Holdings, Inc.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 110700000,
+     "raw": "110.7"
+    },
+    "fair_value": {
+     "value": 103900000,
+     "raw": "103.9"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Greywell International Pharmacy Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 9700000,
+     "raw": "9.7"
+    },
+    "fair_value": {
+     "value": 9400000,
+     "raw": "9.4"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Everly International Leisure Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 22700000,
+     "raw": "22.7"
+    },
+    "fair_value": {
+     "value": 22000000,
+     "raw": "22.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Valdane International Materials Specialty Services Holdings Group, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 5700000,
+     "raw": "5.7"
+    },
+    "fair_value": {
+     "value": 6600000,
+     "raw": "6.6"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ironvale Halvard Diversified Claims Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 12400000,
+     "raw": "12.4"
+    },
+    "fair_value": {
+     "value": 13100000,
+     "raw": "13.1"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ironvale Ivelow International Applications Specialty Services Holdings Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 67100000,
+     "raw": "67.1"
+    },
+    "fair_value": {
+     "value": 66700000,
+     "raw": "66.7"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Amberly International Equipment Specialty Services Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 159400000,
+     "raw": "159.4"
+    },
+    "fair_value": {
+     "value": 160100000,
+     "raw": "160.1"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Kingsmarsh Diversified Brokerage Specialty Solutions Holdings Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 158800000,
+     "raw": "158.8"
+    },
+    "fair_value": {
+     "value": 156100000,
+     "raw": "156.1"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Kingsmarsh Diversified Brokerage Specialty Solutions Holdings Holdings, Inc.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 57700000,
+     "raw": "57.7"
+    },
+    "fair_value": {
+     "value": 58400000,
+     "raw": "58.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Jessop Lorrimer International Staffing Specialty Services Holdings Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 60000000,
+     "raw": "60.0"
+    },
+    "fair_value": {
+     "value": 57400000,
+     "raw": "57.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Jessop Lorrimer International Staffing Specialty Services Holdings Holdings, Inc.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 34300000,
+     "raw": "34.3"
+    },
+    "fair_value": {
+     "value": 32400000,
+     "raw": "32.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Jessop Sedley Integrated Restaurants Specialty Services Holdings Group, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 56300000,
+     "raw": "56.3"
+    },
+    "fair_value": {
+     "value": 56700000,
+     "raw": "56.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Kestrel Dunmore International Retail Specialty Services Holdings Ltd.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 10700000,
+     "raw": "10.7"
+    },
+    "fair_value": {
+     "value": 10500000,
+     "raw": "10.5"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Greywell Integrated Staffing Specialty Services Holdings Corp.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 105700000,
+     "raw": "105.7"
+    },
+    "fair_value": {
+     "value": 102700000,
+     "raw": "102.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lindqvist Tamsin Diversified Leisure Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 34900000,
+     "raw": "34.9"
+    },
+    "fair_value": {
+     "value": 34200000,
+     "raw": "34.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lindqvist Vantry International Outsourcing Specialty Services Holdings ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 37200000,
+     "raw": "37.2"
+    },
+    "fair_value": {
+     "value": 38700000,
+     "raw": "38.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lindqvist Vantry International Outsourcing Specialty Services Holdings ULC",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 47700000,
+     "raw": "47.7"
+    },
+    "fair_value": {
+     "value": 46700000,
+     "raw": "46.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lorrimer Thornby Diversified Aerospace Specialty Solutions Holdings Pvt. Ltd.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 25400000,
+     "raw": "25.4"
+    },
+    "fair_value": {
+     "value": 21500000,
+     "raw": "21.5"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lorrimer Zephra International Leisure Specialty Solutions Holdings ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 94600000,
+     "raw": "94.6"
+    },
+    "fair_value": {
+     "value": 98700000,
+     "raw": "98.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lorrimer Zephra International Leisure Specialty Solutions Holdings ULC",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 126700000,
+     "raw": "126.7"
+    },
+    "fair_value": {
+     "value": 126400000,
+     "raw": "126.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Marlowe Corvane International Title Specialty Services Holdings GmbH",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 4700000,
+     "raw": "4.7"
+    },
+    "fair_value": {
+     "value": 9100000,
+     "raw": "9.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Marlowe Wexford Integrated Facilities Mgmt Specialty Solutions Holdings, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 8300000,
+     "raw": "8.3"
+    },
+    "fair_value": {
+     "value": 8000000,
+     "raw": "8.0"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Underhill Integrated Software Specialty Services Holdings Corp.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 78000000,
+     "raw": "78.0"
+    },
+    "fair_value": {
+     "value": 76200000,
+     "raw": "76.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Merrow Capital Markets Ltd.",
+    "instrument_type": "Foreign currency forward",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": -10300000,
+     "raw": "(10.3)"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Ashgrove International Funding Specialty Services Holdings GmbH",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 113900000,
+     "raw": "113.9"
+    },
+    "fair_value": {
+     "value": 116200000,
+     "raw": "116.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Dellwood Diversified Risk Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 45300000,
+     "raw": "45.3"
+    },
+    "fair_value": {
+     "value": 44500000,
+     "raw": "44.5"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Brindle Integrated Retail Specialty Solutions Holdings Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 48700000,
+     "raw": "48.7"
+    },
+    "fair_value": {
+     "value": 49700000,
+     "raw": "49.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Corvane Integrated Funding Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 66300000,
+     "raw": "66.3"
+    },
+    "fair_value": {
+     "value": 47100000,
+     "raw": "47.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Oakhaven Integrated Pharmacy Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 113900000,
+     "raw": "113.9"
+    },
+    "fair_value": {
+     "value": 110000000,
+     "raw": "110.0"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Oakhaven Integrated Pharmacy Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 68800000,
+     "raw": "68.8"
+    },
+    "fair_value": {
+     "value": 93000000,
+     "raw": "93.0"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Ashgrove Integrated Brokerage Specialty Services Holdings Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 257400000,
+     "raw": "257.4"
+    },
+    "fair_value": {
+     "value": 255200000,
+     "raw": "255.2"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Oakhaven Ashgrove Integrated Insurance Services Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 20600000,
+     "raw": "20.6"
+    },
+    "fair_value": {
+     "value": 20500000,
+     "raw": "20.5"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Oakhaven Ashgrove International Dental Specialty Solutions Holdings Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 263800000,
+     "raw": "263.8"
+    },
+    "fair_value": {
+     "value": 260900000,
+     "raw": "260.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Oakhaven Embry Diversified Risk Specialty Services Holdings Group, Inc.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 291400000,
+     "raw": "291.4"
+    },
+    "fair_value": {
+     "value": 283400000,
+     "raw": "283.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Orrin Amberly Integrated Facilities Specialty Services Holdings Pte. Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 37000000,
+     "raw": "37.0"
+    },
+    "fair_value": {
+     "value": 37800000,
+     "raw": "37.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Orrin Vantry Diversified Materials Specialty Solutions Holdings Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 20900000,
+     "raw": "20.9"
+    },
+    "fair_value": {
+     "value": 19900000,
+     "raw": "19.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Pellam Dellwood International Leisure Specialty Solutions Holdings Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 200400000,
+     "raw": "200.4"
+    },
+    "fair_value": {
+     "value": 200700000,
+     "raw": "200.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Pellam Dunmore Integrated Aerospace Specialty Solutions Holdings Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 136800000,
+     "raw": "136.8"
+    },
+    "fair_value": {
+     "value": 131400000,
+     "raw": "131.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Pellam Marlowe Integrated Realty Services Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 39900000,
+     "raw": "39.9"
+    },
+    "fair_value": {
+     "value": 40800000,
+     "raw": "40.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Pellam Yewdale Integrated Software Specialty Solutions Holdings Ltd.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 29800000,
+     "raw": "29.8"
+    },
+    "fair_value": {
+     "value": 29300000,
+     "raw": "29.3"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Cullen Diversified Industries Specialty Solutions Holdings Group, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 121200000,
+     "raw": "121.2"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Embry International Applications Specialty Services Holdings Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 28400000,
+     "raw": "28.4"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Embry International Applications Specialty Services Holdings Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 17900000,
+     "raw": "17.9"
+    },
+    "fair_value": {
+     "value": 17300000,
+     "raw": "17.3"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Ulverton Integrated Receivables Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 126000000,
+     "raw": "126.0"
+    },
+    "fair_value": {
+     "value": 124500000,
+     "raw": "124.5"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Valdane Diversified Outsourcing Specialty Solutions Holdings Group, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 48100000,
+     "raw": "48.1"
+    },
+    "fair_value": {
+     "value": 47700000,
+     "raw": "47.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Valdane Diversified Outsourcing Specialty Solutions Holdings Group, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 11800000,
+     "raw": "11.8"
+    },
+    "fair_value": {
+     "value": 19800000,
+     "raw": "19.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Wexford Diversified Outsourcing Specialty Services Holdings GmbH",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 44200000,
+     "raw": "44.2"
+    },
+    "fair_value": {
+     "value": 46700000,
+     "raw": "46.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Quillon Dellwood Integrated Facilities Specialty Solutions Holdings Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 30400000,
+     "raw": "30.4"
+    },
+    "fair_value": {
+     "value": 28700000,
+     "raw": "28.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Quillon Dunmore International Brokerage Specialty Services Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 16100000,
+     "raw": "16.1"
+    },
+    "fair_value": {
+     "value": 16300000,
+     "raw": "16.3"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Quillon Kestrel International Outsourcing Specialty Solutions Holdings Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 48800000,
+     "raw": "48.8"
+    },
+    "fair_value": {
+     "value": 50800000,
+     "raw": "50.8"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Alder International Dental Specialty Services Holdings Technologies, Inc.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 25400000,
+     "raw": "25.4"
+    },
+    "fair_value": {
+     "value": 22600000,
+     "raw": "22.6"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Bracken Integrated Health Specialty Services Holdings Holdings, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 16400000,
+     "raw": "16.4"
+    },
+    "fair_value": {
+     "value": 16100000,
+     "raw": "16.1"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Radnor Jessop Integrated Equipment Specialty Services Holdings ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 163900000,
+     "raw": "163.9"
+    },
+    "fair_value": {
+     "value": 159700000,
+     "raw": "159.7"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Radnor Jessop Integrated Equipment Specialty Services Holdings ULC",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 233000000,
+     "raw": "233.0"
+    },
+    "fair_value": {
+     "value": 225000000,
+     "raw": "225.0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Radnor Northfold Integrated Dental Specialty Services Holdings Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 36000000,
+     "raw": "36.0"
+    },
+    "fair_value": {
+     "value": 34900000,
+     "raw": "34.9"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Rosewick Carrow Integrated Facilities Specialty Services Holdings Pte. Ltd.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 60700000,
+     "raw": "60.7"
+    },
+    "fair_value": {
+     "value": 60600000,
+     "raw": "60.6"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Rosewick Cullen International Health Specialty Services Holdings Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 95300000,
+     "raw": "95.3"
+    },
+    "fair_value": {
+     "value": 98700000,
+     "raw": "98.7"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Rosewick Cullen International Health Specialty Services Holdings Group, Inc.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 43300000,
+     "raw": "43.3"
+    },
+    "fair_value": {
+     "value": 43200000,
+     "raw": "43.2"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Rosewick Embry Diversified Industries Specialty Services Holdings Corp.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 17200000,
+     "raw": "17.2"
+    },
+    "fair_value": {
+     "value": 17200000,
+     "raw": "17.2"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Rosewick Embry Diversified Industries Specialty Services Holdings Corp.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 1700000,
+     "raw": "1.7"
+    },
+    "fair_value": {
+     "value": 1900000,
+     "raw": "1.9"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Rosewick Ironvale International Retail Specialty Services Holdings ULC",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 77300000,
+     "raw": "77.3"
+    },
+    "fair_value": {
+     "value": 77800000,
+     "raw": "77.8"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Rosewick Kingsmarsh Integrated Title Specialty Services Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 43900000,
+     "raw": "43.9"
+    },
+    "fair_value": {
+     "value": 44600000,
+     "raw": "44.6"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Sedley Ashgrove International Advisory Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 23900000,
+     "raw": "23.9"
+    },
+    "fair_value": {
+     "value": 24000000,
+     "raw": "24.0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Stanmoor Fallowfield Integrated Apparel Specialty Services Holdings ULC",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 103600000,
+     "raw": "103.6"
+    },
+    "fair_value": {
+     "value": 106500000,
+     "raw": "106.5"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Stanmoor Thornby International Title Specialty Services Holdings Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 109500000,
+     "raw": "109.5"
+    },
+    "fair_value": {
+     "value": 109200000,
+     "raw": "109.2"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Tamsin Carrow Integrated Insurance Services Specialty Services Holdings Pvt. Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 4700000,
+     "raw": "4.7"
+    },
+    "fair_value": {
+     "value": 5900000,
+     "raw": "5.9"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Tamsin Fallowfield Integrated Staffing Specialty Solutions Holdings Ltda.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 188100000,
+     "raw": "188.1"
+    },
+    "fair_value": {
+     "value": 187800000,
+     "raw": "187.8"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Tamsin Fallowfield Integrated Staffing Specialty Solutions Holdings Ltda.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 71500000,
+     "raw": "71.5"
+    },
+    "fair_value": {
+     "value": 73200000,
+     "raw": "73.2"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Tamsin Northfold Diversified Facilities Specialty Solutions Holdings Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 63200000,
+     "raw": "63.2"
+    },
+    "fair_value": {
+     "value": 64100000,
+     "raw": "64.1"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Tamsin Pellam Integrated Industries Specialty Solutions Holdings GmbH",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 51200000,
+     "raw": "51.2"
+    },
+    "fair_value": {
+     "value": 50700000,
+     "raw": "50.7"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Tamsin Pellam Integrated Industries Specialty Solutions Holdings GmbH",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 62600000,
+     "raw": "62.6"
+    },
+    "fair_value": {
+     "value": 62500000,
+     "raw": "62.5"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Tessel Securities LLC",
+    "instrument_type": "Interest rate cap",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 8300000,
+     "raw": "8.3"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Thornby Everly Integrated Brokerage Specialty Solutions Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 89000000,
+     "raw": "89.0"
+    },
+    "fair_value": {
+     "value": 89600000,
+     "raw": "89.6"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Thornby Jessop Integrated Insurance Services Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 110600000,
+     "raw": "110.6"
+    },
+    "fair_value": {
+     "value": 109600000,
+     "raw": "109.6"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Thornby Jessop Integrated Insurance Services Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 136400000,
+     "raw": "136.4"
+    },
+    "fair_value": {
+     "value": 131100000,
+     "raw": "131.1"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Thornby Underhill International Title Specialty Solutions Holdings Corp.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 17100000,
+     "raw": "17.1"
+    },
+    "fair_value": {
+     "value": 16100000,
+     "raw": "16.1"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Ulverton Fallowfield International Dental Specialty Services Holdings Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 98400000,
+     "raw": "98.4"
+    },
+    "fair_value": {
+     "value": 96400000,
+     "raw": "96.4"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Ulverton Fallowfield International Dental Specialty Services Holdings Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 84600000,
+     "raw": "84.6"
+    },
+    "fair_value": {
+     "value": 86900000,
+     "raw": "86.9"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Ulverton Oakhaven Diversified Outsourcing Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 108900000,
+     "raw": "108.9"
+    },
+    "fair_value": {
+     "value": 104100000,
+     "raw": "104.1"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Underhill Quillon Diversified Equipment Specialty Services Holdings GmbH",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 37300000,
+     "raw": "37.3"
+    },
+    "fair_value": {
+     "value": 37700000,
+     "raw": "37.7"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Underhill Yewdale International Claims Specialty Solutions Holdings Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 20800000,
+     "raw": "20.8"
+    },
+    "fair_value": {
+     "value": 20300000,
+     "raw": "20.3"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Vantry Lindqvist International Risk Specialty Solutions Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 162200000,
+     "raw": "162.2"
+    },
+    "fair_value": {
+     "value": 161900000,
+     "raw": "161.9"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Vantry Lindqvist International Risk Specialty Solutions Holdings, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 121300000,
+     "raw": "121.3"
+    },
+    "fair_value": {
+     "value": 116600000,
+     "raw": "116.6"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Vantry Wexford Integrated Software Specialty Solutions Holdings Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 30300000,
+     "raw": "30.3"
+    },
+    "fair_value": {
+     "value": 30200000,
+     "raw": "30.2"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Vantry Wexford Integrated Software Specialty Solutions Holdings Group, Inc.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 49300000,
+     "raw": "49.3"
+    },
+    "fair_value": {
+     "value": 45600000,
+     "raw": "45.6"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Wexford Lorrimer Diversified Aerospace Specialty Solutions Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 108300000,
+     "raw": "108.3"
+    },
+    "fair_value": {
+     "value": 109900000,
+     "raw": "109.9"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Yarrow Amberly Integrated Title Specialty Services Holdings Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 46900000,
+     "raw": "46.9"
+    },
+    "fair_value": {
+     "value": 45100000,
+     "raw": "45.1"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Yarrow Greywell International Receivables Specialty Solutions Holdings Corp.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 112700000,
+     "raw": "112.7"
+    },
+    "fair_value": {
+     "value": 106600000,
+     "raw": "106.6"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Yarrow Greywell International Receivables Specialty Solutions Holdings Corp.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 109700000,
+     "raw": "109.7"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Yewdale Alder Integrated Retail Specialty Solutions Holdings ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 45200000,
+     "raw": "45.2"
+    },
+    "fair_value": {
+     "value": 44900000,
+     "raw": "44.9"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Yewdale Ivelow Integrated Claims Specialty Solutions Holdings Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 37600000,
+     "raw": "37.6"
+    },
+    "fair_value": {
+     "value": 36500000,
+     "raw": "36.5"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Yewdale Ivelow Integrated Claims Specialty Solutions Holdings Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 17200000,
+     "raw": "17.2"
+    },
+    "fair_value": {
+     "value": 16500000,
+     "raw": "16.5"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Yewdale Marlowe International Apparel Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 25100000,
+     "raw": "25.1"
+    },
+    "fair_value": {
+     "value": 24200000,
+     "raw": "24.2"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Yewdale Marlowe International Apparel Specialty Services Holdings Holdings, LLC",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 32900000,
+     "raw": "32.9"
+    },
+    "fair_value": {
+     "value": 32400000,
+     "raw": "32.4"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Zephra Bexley Integrated Technologies Specialty Solutions Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 17000000,
+     "raw": "17.0"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 11
+    }
+   },
+   {
+    "company_name": "Zephra Bexley Integrated Technologies Specialty Solutions Holdings, Inc.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 8600000,
+     "raw": "8.6"
+    },
+    "fair_value": {
+     "value": 9000000,
+     "raw": "9.0"
+    },
+    "source": {
+     "page": 11
+    }
+   },
+   {
+    "company_name": "Zephra Valdane Diversified Equipment Specialty Solutions Holdings Pvt. Ltd.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 15700000,
+     "raw": "15.7"
+    },
+    "fair_value": {
+     "value": 16000000,
+     "raw": "16.0"
+    },
+    "source": {
+     "page": 11
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "totalCost": {
+    "value": 10782100000,
+    "raw": "10,782.1"
+   },
+   "totalFairValue": {
+    "value": 10391500000,
+    "raw": "10,391.5"
+   },
+   "totalPartnersCapital": {
+    "value": 7190300000,
+    "raw": "7,190.3"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Pinecroft Direct Lending Fund I, L.P.",
+  "general_partner": "Pinecroft Capital GP I, LLC",
+  "audit_firm": "Wexcombe Hale LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Credit",
+  "period_end": "2025-06-30",
+  "total_partners_capital": 7190300000,
+  "total_investments_fair_value": 10391500000,
+  "geography": "United States",
+  "fund_status": "in wind-down",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "edge-2-negatives-wrapped-flat",
+  "pdf": "edge-2-negatives-wrapped-flat.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 22,
+  "dimensions": {
+   "style": "wide_typewriter",
+   "hierarchy": "flat",
+   "numfmt": "millions",
+   "length": "long",
+   "fund_type": "credit",
+   "extras": "none",
+   "scanned": false,
+   "orientation_soi": "landscape",
+   "flags": [
+    "derivatives",
+    "wrap_names"
+   ]
+  },
+  "edge_case": "Flat SOI where company and instrument share one string ('Company, Instrument'), very long names that wrap to 2-3 lines, parenthesised negative fair values on derivatives, dash zeros, one-decimal 'in millions' amounts, dotted leaders, a mixed shares/principal column.",
+  "units": 1000000,
+  "units_label": "millions",
+  "text_layer": true,
+  "page_count": 15,
+  "soi_page_count": 8,
+  "expected_row_count": 153,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 10782100000,
+   "total_fv": 10391500000,
+   "cash": 339400000,
+   "assets": 10953000000,
+   "liab": 3762700000,
+   "pc": 7190300000,
+   "income": 1112400000,
+   "exp": 434600000,
+   "nii": 677800000,
+   "R": -27200000,
+   "U": 1035900000,
+   "ops": 1686500000
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Business services",
+    "cost": 1375800000,
+    "fair_value": 1371500000,
+    "pct_of_partners_capital": 0.190743
+   },
+   {
+    "sector": "Consumer",
+    "cost": 1196000000,
+    "fair_value": 1197600000,
+    "pct_of_partners_capital": 0.166558
+   },
+   {
+    "sector": "Healthcare",
+    "cost": 1445900000,
+    "fair_value": 1458300000,
+    "pct_of_partners_capital": 0.202815
+   },
+   {
+    "sector": "Hedging instruments",
+    "cost": 0,
+    "fair_value": -8200000,
+    "pct_of_partners_capital": -0.00114
+   },
+   {
+    "sector": "Industrials",
+    "cost": 1923700000,
+    "fair_value": 1774700000,
+    "pct_of_partners_capital": 0.246819
+   },
+   {
+    "sector": "Insurance services",
+    "cost": 2214900000,
+    "fair_value": 2176800000,
+    "pct_of_partners_capital": 0.302741
+   },
+   {
+    "sector": "Real estate services",
+    "cost": 1173100000,
+    "fair_value": 1157100000,
+    "pct_of_partners_capital": 0.160925
+   },
+   {
+    "sector": "Software",
+    "cost": 666800000,
+    "fair_value": 614700000,
+    "pct_of_partners_capital": 0.08549
+   },
+   {
+    "sector": "Specialty finance",
+    "cost": 785900000,
+    "fair_value": 649000000,
+    "pct_of_partners_capital": 0.09026
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Debt": {
+    "1": 0,
+    "2": 2550000000,
+    "3": 7314200000,
+    "NAV": 0
+   },
+   "Equity": {
+    "1": 0,
+    "2": 0,
+    "3": 492200000,
+    "NAV": 0
+   },
+   "Derivatives": {
+    "1": 0,
+    "2": -8200000,
+    "3": 0,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 43300000,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3"
+  ]
+ }
+}

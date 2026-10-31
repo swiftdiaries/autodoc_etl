@@ -1,0 +1,355 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Ashgrove Biosciences S.A.S.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Biotechnology",
+    "total_cost": {
+     "value": 440800000,
+     "raw": "440.8"
+    },
+    "fair_value": {
+     "value": 184000000,
+     "raw": "184.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Biosciences S.A.S.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Biotechnology",
+    "total_cost": {
+     "value": 188700000,
+     "raw": "188.7"
+    },
+    "fair_value": {
+     "value": 219700000,
+     "raw": "219.7"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Biosciences S.A.S.",
+    "instrument_type": "Warrants",
+    "sector": "Biotechnology",
+    "total_cost": {
+     "value": 66300000,
+     "raw": "66.3"
+    },
+    "fair_value": {
+     "value": 40200000,
+     "raw": "40.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pellam Pharma, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Biotechnology",
+    "total_cost": {
+     "value": 240800000,
+     "raw": "240.8"
+    },
+    "fair_value": {
+     "value": 463300000,
+     "raw": "463.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pellam Pharma, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Biotechnology",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 9900000,
+     "raw": "9.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Orrin Battery Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Climate technology",
+    "total_cost": {
+     "value": 595800000,
+     "raw": "595.8"
+    },
+    "fair_value": {
+     "value": 707900000,
+     "raw": "707.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Orrin Battery Holdings, LLC",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Climate technology",
+    "total_cost": {
+     "value": 639300000,
+     "raw": "639.3"
+    },
+    "fair_value": {
+     "value": 481000000,
+     "raw": "481.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ironvale Identity, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Cybersecurity",
+    "total_cost": {
+     "value": 335600000,
+     "raw": "335.6"
+    },
+    "fair_value": {
+     "value": 96500000,
+     "raw": "96.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ironvale Identity, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Cybersecurity",
+    "total_cost": {
+     "value": 351900000,
+     "raw": "351.9"
+    },
+    "fair_value": {
+     "value": 141700000,
+     "raw": "141.7"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Marlowe Health Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Digital health",
+    "total_cost": {
+     "value": 279500000,
+     "raw": "279.5"
+    },
+    "fair_value": {
+     "value": 290400000,
+     "raw": "290.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Oakhaven Labs Holdings, LLC",
+    "instrument_type": "Convertible notes",
+    "sector": "Enterprise software",
+    "total_cost": {
+     "value": 213500000,
+     "raw": "213.5"
+    },
+    "fair_value": {
+     "value": 199300000,
+     "raw": "199.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Northfold Wallet Technologies, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 255400000,
+     "raw": "255.4"
+    },
+    "fair_value": {
+     "value": 265400000,
+     "raw": "265.4"
+    },
+    "source": {
+     "page": 4
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4
+   ],
+   "totalCost": {
+    "value": 3607600000,
+    "raw": "3,607.6"
+   },
+   "totalFairValue": {
+    "value": 3099300000,
+    "raw": "3,099.3"
+   },
+   "totalPartnersCapital": {
+    "value": 3391200000,
+    "raw": "3,391.2"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Saltmarsh Ventures I, L.P.",
+  "general_partner": "Saltmarsh Capital GP I, LLC",
+  "audit_firm": "Wexcombe Hale LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Venture Capital",
+  "period_end": "2024-12-31",
+  "total_partners_capital": 3391200000,
+  "total_investments_fair_value": 3099300000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-10-classic-venture-sector",
+  "pdf": "synth-10-classic-venture-sector.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 9,
+  "dimensions": {
+   "style": "classic_serif",
+   "hierarchy": "sector",
+   "numfmt": "millions",
+   "length": "short",
+   "fund_type": "venture",
+   "extras": "multicurrency",
+   "scanned": false,
+   "orientation_soi": "portrait",
+   "flags": [
+    "multicurrency"
+   ]
+  },
+  "edge_case": "",
+  "units": 1000000,
+  "units_label": "millions",
+  "text_layer": true,
+  "page_count": 8,
+  "soi_page_count": 1,
+  "expected_row_count": 12,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 3607600000,
+   "total_fv": 3099300000,
+   "cash": 253100000,
+   "assets": 3421400000,
+   "liab": 30200000,
+   "pc": 3391200000,
+   "income": 97400000,
+   "exp": 68900000,
+   "nii": 28500000,
+   "R": 92300000,
+   "U": -133500000,
+   "ops": -12700000
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Biotechnology",
+    "cost": 936600000,
+    "fair_value": 917100000,
+    "pct_of_partners_capital": 0.270435
+   },
+   {
+    "sector": "Climate technology",
+    "cost": 1235100000,
+    "fair_value": 1188900000,
+    "pct_of_partners_capital": 0.350584
+   },
+   {
+    "sector": "Cybersecurity",
+    "cost": 687500000,
+    "fair_value": 238200000,
+    "pct_of_partners_capital": 0.070241
+   },
+   {
+    "sector": "Digital health",
+    "cost": 279500000,
+    "fair_value": 290400000,
+    "pct_of_partners_capital": 0.085633
+   },
+   {
+    "sector": "Enterprise software",
+    "cost": 213500000,
+    "fair_value": 199300000,
+    "pct_of_partners_capital": 0.05877
+   },
+   {
+    "sector": "Fintech",
+    "cost": 255400000,
+    "fair_value": 265400000,
+    "pct_of_partners_capital": 0.078261
+   }
+  ],
+  "fx": {
+   "EUR": {
+    "rate": 1.085,
+    "usd": 443900000,
+    "local": 409124424
+   }
+  },
+  "fair_value_levels": {
+   "Equity": {
+    "1": 0,
+    "2": 0,
+    "3": 2849900000,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 50100000,
+    "NAV": 0
+   },
+   "Debt": {
+    "1": 0,
+    "2": 0,
+    "3": 199300000,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}

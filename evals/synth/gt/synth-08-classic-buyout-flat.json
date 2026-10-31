@@ -1,0 +1,1053 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Ashgrove Lending Holdings, Inc.",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 778379,
+     "raw": "778,379"
+    },
+    "fair_value": {
+     "value": 1044297,
+     "raw": "1,044,297"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Energy Holdings, LLC",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 128296,
+     "raw": "128,296"
+    },
+    "fair_value": {
+     "value": 165073,
+     "raw": "165,073"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bexley Energy Holdings, LLC",
+    "instrument_type": "Senior secured term loan",
+    "total_cost": {
+     "value": 290776,
+     "raw": "290,776"
+    },
+    "fair_value": {
+     "value": 298749,
+     "raw": "298,749"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Cloud Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 1137827,
+     "raw": "1,137,827"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Fleet Pte. Ltd.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 1274016,
+     "raw": "1,274,016"
+    },
+    "fair_value": {
+     "value": 1389903,
+     "raw": "1,389,903"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Fleet Pte. Ltd.",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 2234712,
+     "raw": "2,234,712"
+    },
+    "fair_value": {
+     "value": 3732117,
+     "raw": "3,732,117"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Fleet Pte. Ltd.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 3318022,
+     "raw": "3,318,022"
+    },
+    "fair_value": {
+     "value": 3498893,
+     "raw": "3,498,893"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Underwriters, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 160026,
+     "raw": "160,026"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Capital, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 958437,
+     "raw": "958,437"
+    },
+    "fair_value": {
+     "value": 1678241,
+     "raw": "1,678,241"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Capital, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 114293,
+     "raw": "114,293"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cullen Diagnostics Ltd.",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 2230187,
+     "raw": "2,230,187"
+    },
+    "fair_value": {
+     "value": 2406529,
+     "raw": "2,406,529"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dunmore Care, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 843098,
+     "raw": "843,098"
+    },
+    "fair_value": {
+     "value": 298725,
+     "raw": "298,725"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fallowfield Analytics, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 2149816,
+     "raw": "2,149,816"
+    },
+    "fair_value": {
+     "value": 1177529,
+     "raw": "1,177,529"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fallowfield Grid S.A.S.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 402464,
+     "raw": "402,464"
+    },
+    "fair_value": {
+     "value": 362464,
+     "raw": "362,464"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fallowfield Tooling GmbH",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 507486,
+     "raw": "507,486"
+    },
+    "fair_value": {
+     "value": 684506,
+     "raw": "684,506"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fallowfield Tooling GmbH",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 70216,
+     "raw": "70,216"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fenwick Freight S.A.S.",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 307881,
+     "raw": "307,881"
+    },
+    "fair_value": {
+     "value": 520011,
+     "raw": "520,011"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fenwick Freight S.A.S.",
+    "instrument_type": "Senior secured term loan",
+    "total_cost": {
+     "value": 632426,
+     "raw": "632,426"
+    },
+    "fair_value": {
+     "value": 670372,
+     "raw": "670,372"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fenwick Freight S.A.S.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 695513,
+     "raw": "695,513"
+    },
+    "fair_value": {
+     "value": 611192,
+     "raw": "611,192"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Garrow Fabrication Ltda.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 1081512,
+     "raw": "1,081,512"
+    },
+    "fair_value": {
+     "value": 1957085,
+     "raw": "1,957,085"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Garrow Grid Corp.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 618349,
+     "raw": "618,349"
+    },
+    "fair_value": {
+     "value": 882316,
+     "raw": "882,316"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Hartsmoor Capital Pvt. Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 391988,
+     "raw": "391,988"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Hartsmoor Home Goods Corp.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 597743,
+     "raw": "597,743"
+    },
+    "fair_value": {
+     "value": 649868,
+     "raw": "649,868"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ironvale Cloud Pvt. Ltd.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 1053262,
+     "raw": "1,053,262"
+    },
+    "fair_value": {
+     "value": 655041,
+     "raw": "655,041"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ironvale Cloud Pvt. Ltd.",
+    "instrument_type": "Senior secured term loan",
+    "total_cost": {
+     "value": 4334936,
+     "raw": "4,334,936"
+    },
+    "fair_value": {
+     "value": 4479931,
+     "raw": "4,479,931"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ironvale Cloud Pvt. Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 179106,
+     "raw": "179,106"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ironvale Tooling Group, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 297210,
+     "raw": "297,210"
+    },
+    "fair_value": {
+     "value": 404747,
+     "raw": "404,747"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ivelow Logistics Technologies, Inc.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 603655,
+     "raw": "603,655"
+    },
+    "fair_value": {
+     "value": 639874,
+     "raw": "639,874"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ivelow Pipeline GmbH",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 4904576,
+     "raw": "4,904,576"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ivelow Pipeline GmbH",
+    "instrument_type": "Senior secured term loan",
+    "total_cost": {
+     "value": 5801202,
+     "raw": "5,801,202"
+    },
+    "fair_value": {
+     "value": 5776983,
+     "raw": "5,776,983"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ivelow Pipeline GmbH",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 7597123,
+     "raw": "7,597,123"
+    },
+    "fair_value": {
+     "value": 6702606,
+     "raw": "6,702,606"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lindqvist Pipeline ULC",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 756323,
+     "raw": "756,323"
+    },
+    "fair_value": {
+     "value": 242730,
+     "raw": "242,730"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lorrimer Therapy S.A.S.",
+    "instrument_type": "Membership units",
+    "total_cost": {
+     "value": 474280,
+     "raw": "474,280"
+    },
+    "fair_value": {
+     "value": 747912,
+     "raw": "747,912"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lorrimer Therapy S.A.S.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 91302,
+     "raw": "91,302"
+    },
+    "fair_value": {
+     "value": 240922,
+     "raw": "240,922"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Norcastle Data Pte. Ltd.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 478999,
+     "raw": "478,999"
+    },
+    "fair_value": {
+     "value": 507843,
+     "raw": "507,843"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Norcastle Energy Holdings, LLC",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 1049621,
+     "raw": "1,049,621"
+    },
+    "fair_value": {
+     "value": 1080075,
+     "raw": "1,080,075"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Quillon Components Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 2592966,
+     "raw": "2,592,966"
+    },
+    "fair_value": {
+     "value": 2003110,
+     "raw": "2,003,110"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rosewick Outdoor GmbH",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 2241552,
+     "raw": "2,241,552"
+    },
+    "fair_value": {
+     "value": 1049536,
+     "raw": "1,049,536"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rosewick Outdoor GmbH",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 1523058,
+     "raw": "1,523,058"
+    },
+    "fair_value": {
+     "value": 1054517,
+     "raw": "1,054,517"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rosewick Outdoor GmbH",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 1116141,
+     "raw": "1,116,141"
+    },
+    "fair_value": {
+     "value": 1064709,
+     "raw": "1,064,709"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stanmoor Cloud GmbH",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 1109315,
+     "raw": "1,109,315"
+    },
+    "fair_value": {
+     "value": 962653,
+     "raw": "962,653"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stanmoor Payments Holdings, LLC",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 281047,
+     "raw": "281,047"
+    },
+    "fair_value": {
+     "value": 311367,
+     "raw": "311,367"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stanmoor Payments Holdings, LLC",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 616131,
+     "raw": "616,131"
+    },
+    "fair_value": {
+     "value": 645732,
+     "raw": "645,732"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Thornby Drilling Services, Inc.",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 758632,
+     "raw": "758,632"
+    },
+    "fair_value": {
+     "value": 871796,
+     "raw": "871,796"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ulverton Pipeline Ltda.",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 1244307,
+     "raw": "1,244,307"
+    },
+    "fair_value": {
+     "value": 1790918,
+     "raw": "1,790,918"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ulverton Pipeline Ltda.",
+    "instrument_type": "Senior secured term loan",
+    "total_cost": {
+     "value": 1637071,
+     "raw": "1,637,071"
+    },
+    "fair_value": {
+     "value": 1692389,
+     "raw": "1,692,389"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ulverton Pipeline Ltda.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 2462979,
+     "raw": "2,462,979"
+    },
+    "fair_value": {
+     "value": 2562595,
+     "raw": "2,562,595"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Valdane Home Goods Holdings, LLC",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 398816,
+     "raw": "398,816"
+    },
+    "fair_value": {
+     "value": 839376,
+     "raw": "839,376"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Valdane Home Goods Holdings, LLC",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 686235,
+     "raw": "686,235"
+    },
+    "fair_value": {
+     "value": 752882,
+     "raw": "752,882"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Valdane Home Goods Holdings, LLC",
+    "instrument_type": "Membership units",
+    "total_cost": {
+     "value": 546863,
+     "raw": "546,863"
+    },
+    "fair_value": {
+     "value": 941920,
+     "raw": "941,920"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Whitlock Advisory Holdings, Inc.",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 566781,
+     "raw": "566,781"
+    },
+    "fair_value": {
+     "value": 637762,
+     "raw": "637,762"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Whitlock Advisory Holdings, Inc.",
+    "instrument_type": "Membership units",
+    "total_cost": {
+     "value": 1338837,
+     "raw": "1,338,837"
+    },
+    "fair_value": {
+     "value": 2006488,
+     "raw": "2,006,488"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Whitlock Energy Group, Inc.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 677430,
+     "raw": "677,430"
+    },
+    "fair_value": {
+     "value": 1703908,
+     "raw": "1,703,908"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Whitlock Energy Group, Inc.",
+    "instrument_type": "Preferred stock",
+    "total_cost": {
+     "value": 321402,
+     "raw": "321,402"
+    },
+    "fair_value": {
+     "value": 231849,
+     "raw": "231,849"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Whitlock Energy Group, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 93309,
+     "raw": "93,309"
+    },
+    "fair_value": {
+     "value": 213902,
+     "raw": "213,902"
+    },
+    "source": {
+     "page": 5
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5
+   ],
+   "totalCost": {
+    "value": 67842301,
+    "raw": "67,842,301"
+   },
+   "totalFairValue": {
+    "value": 65759572,
+    "raw": "65,759,572"
+   },
+   "totalPartnersCapital": {
+    "value": 70685562,
+    "raw": "70,685,562"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Ingleby Capital Partners II, L.P.",
+  "general_partner": "Ingleby Capital GP II, LLC",
+  "audit_firm": "Tallis Greer LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Equity",
+  "period_end": "2025-12-31",
+  "total_partners_capital": 70685562,
+  "total_investments_fair_value": 65759572,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-08-classic-buyout-flat",
+  "pdf": "synth-08-classic-buyout-flat.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 7,
+  "dimensions": {
+   "style": "classic_serif",
+   "hierarchy": "flat",
+   "numfmt": "dollars_first",
+   "length": "medium",
+   "fund_type": "buyout",
+   "extras": "multicurrency",
+   "scanned": false,
+   "orientation_soi": "portrait",
+   "flags": [
+    "multicurrency"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "text_layer": true,
+  "page_count": 9,
+  "soi_page_count": 2,
+  "expected_row_count": 55,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 67842301,
+   "total_fv": 65759572,
+   "cash": 5196025,
+   "assets": 71496899,
+   "liab": 811337,
+   "pc": 70685562,
+   "income": 2888058,
+   "exp": 1282598,
+   "nii": 1605460,
+   "R": 231071,
+   "U": -270970,
+   "ops": 1565561
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Business services",
+    "cost": 1905618,
+    "fair_value": 2644250,
+    "pct_of_partners_capital": 0.037409
+   },
+   {
+    "sector": "Consumer products",
+    "cost": 7110408,
+    "fair_value": 6352808,
+    "pct_of_partners_capital": 0.089874
+   },
+   {
+    "sector": "Energy services",
+    "cost": 28743860,
+    "fair_value": 24578353,
+    "pct_of_partners_capital": 0.347714
+   },
+   {
+    "sector": "Financial services",
+    "cost": 2633994,
+    "fair_value": 4345944,
+    "pct_of_partners_capital": 0.061483
+   },
+   {
+    "sector": "Healthcare services",
+    "cost": 3638867,
+    "fair_value": 3694088,
+    "pct_of_partners_capital": 0.052261
+   },
+   {
+    "sector": "Industrial manufacturing",
+    "cost": 4479174,
+    "fair_value": 5119664,
+    "pct_of_partners_capital": 0.072429
+   },
+   {
+    "sector": "Software and technology",
+    "cost": 10264155,
+    "fair_value": 7962103,
+    "pct_of_partners_capital": 0.112641
+   },
+   {
+    "sector": "Transportation and logistics",
+    "cost": 9066225,
+    "fair_value": 11062362,
+    "pct_of_partners_capital": 0.156501
+   }
+  ],
+  "fx": {
+   "EUR": {
+    "rate": 1.085,
+    "usd": 20518599,
+    "local": 18911151
+   },
+   "GBP": {
+    "rate": 1.265,
+    "usd": 2406529,
+    "local": 1902394
+   },
+   "CAD": {
+    "rate": 0.741,
+    "usd": 242730,
+    "local": 327571
+   }
+  },
+  "fair_value_levels": {
+   "Equity": {
+    "1": 10051653,
+    "2": 0,
+    "3": 26339173,
+    "NAV": 0
+   },
+   "Debt": {
+    "1": 0,
+    "2": 2033830,
+    "3": 25964463,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 1370453,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "1",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "1",
+   "3",
+   "3",
+   "3",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "1",
+   "3",
+   "3",
+   "3",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "1",
+   "1",
+   "1",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}

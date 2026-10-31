@@ -1,0 +1,2578 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Amberly Digital S.A.S.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 8300000,
+     "raw": "8.3"
+    },
+    "fair_value": {
+     "value": 10200000,
+     "raw": "10.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Greywell Medical Ltd.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 26200000,
+     "raw": "26.2"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stanmoor Property Group, Inc.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 9500000,
+     "raw": "9.5"
+    },
+    "fair_value": {
+     "value": 12400000,
+     "raw": "12.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ulverton Claims Holdings, Inc.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 44400000,
+     "raw": "44.4"
+    },
+    "fair_value": {
+     "value": 36200000,
+     "raw": "36.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ulverton Medical Technologies, Inc.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 13900000,
+     "raw": "13.9"
+    },
+    "fair_value": {
+     "value": 8900000,
+     "raw": "8.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ulverton Realty Services, Inc.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 12100000,
+     "raw": "12.1"
+    },
+    "fair_value": {
+     "value": 8100000,
+     "raw": "8.1"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Vantry Materials Pte. Ltd.",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 16600000,
+     "raw": "16.6"
+    },
+    "fair_value": {
+     "value": 13800000,
+     "raw": "13.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Wexford Materials ULC",
+    "instrument_type": "Preferred equity",
+    "total_cost": {
+     "value": 28200000,
+     "raw": "28.2"
+    },
+    "fair_value": {
+     "value": 24300000,
+     "raw": "24.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Alder Digital, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 6600000,
+     "raw": "6.6"
+    },
+    "fair_value": {
+     "value": 6700000,
+     "raw": "6.7"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Alder Funding Pte. Ltd.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 5100000,
+     "raw": "5.1"
+    },
+    "fair_value": {
+     "value": 5100000,
+     "raw": "5.1"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Apparel Corp.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 37100000,
+     "raw": "37.1"
+    },
+    "fair_value": {
+     "value": 36000000,
+     "raw": "36.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Apparel GmbH",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 7400000,
+     "raw": "7.4"
+    },
+    "fair_value": {
+     "value": 7300000,
+     "raw": "7.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Apparel GmbH",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 13100000,
+     "raw": "13.1"
+    },
+    "fair_value": {
+     "value": 13000000,
+     "raw": "13.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Applications Pvt. Ltd.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 134600000,
+     "raw": "134.6"
+    },
+    "fair_value": {
+     "value": 134700000,
+     "raw": "134.7"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Digital S.A.S.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 17000000,
+     "raw": "17.0"
+    },
+    "fair_value": {
+     "value": 17500000,
+     "raw": "17.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Industries Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 50000000,
+     "raw": "50.0"
+    },
+    "fair_value": {
+     "value": 49800000,
+     "raw": "49.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Apparel Corp.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 35700000,
+     "raw": "35.7"
+    },
+    "fair_value": {
+     "value": 35900000,
+     "raw": "35.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ashgrove Apparel Corp.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 30600000,
+     "raw": "30.6"
+    },
+    "fair_value": {
+     "value": 31600000,
+     "raw": "31.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Brokerage ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 62500000,
+     "raw": "62.5"
+    },
+    "fair_value": {
+     "value": 64800000,
+     "raw": "64.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Retail Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 78100000,
+     "raw": "78.1"
+    },
+    "fair_value": {
+     "value": 74600000,
+     "raw": "74.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Funding Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 14200000,
+     "raw": "14.2"
+    },
+    "fair_value": {
+     "value": 14400000,
+     "raw": "14.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Staffing Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 119500000,
+     "raw": "119.5"
+    },
+    "fair_value": {
+     "value": 116300000,
+     "raw": "116.3"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Carrow Staffing Holdings, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 153300000,
+     "raw": "153.3"
+    },
+    "fair_value": {
+     "value": 154500000,
+     "raw": "154.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Claims Pvt. Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 6600000,
+     "raw": "6.6"
+    },
+    "fair_value": {
+     "value": 6400000,
+     "raw": "6.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Claims Pvt. Ltd.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 16700000,
+     "raw": "16.7"
+    },
+    "fair_value": {
+     "value": 16000000,
+     "raw": "16.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Outsourcing Holdings, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 16100000,
+     "raw": "16.1"
+    },
+    "fair_value": {
+     "value": 15800000,
+     "raw": "15.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Corvane Receivables Corp.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 33600000,
+     "raw": "33.6"
+    },
+    "fair_value": {
+     "value": 33600000,
+     "raw": "33.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Cullen Digital Corp.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 17300000,
+     "raw": "17.3"
+    },
+    "fair_value": {
+     "value": 18100000,
+     "raw": "18.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Cullen Realty Services Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 18500000,
+     "raw": "18.5"
+    },
+    "fair_value": {
+     "value": 18300000,
+     "raw": "18.3"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Cullen Realty Services Ltd.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 18300000,
+     "raw": "18.3"
+    },
+    "fair_value": {
+     "value": 17800000,
+     "raw": "17.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Apparel Holdings, Inc.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 147700000,
+     "raw": "147.7"
+    },
+    "fair_value": {
+     "value": 148600000,
+     "raw": "148.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Brokerage ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 5000000,
+     "raw": "5.0"
+    },
+    "fair_value": {
+     "value": 5100000,
+     "raw": "5.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Equipment Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 7800000,
+     "raw": "7.8"
+    },
+    "fair_value": {
+     "value": 7500000,
+     "raw": "7.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dellwood Equipment Group, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 5300000,
+     "raw": "5.3"
+    },
+    "fair_value": {
+     "value": 5500000,
+     "raw": "5.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Pharmacy, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 133200000,
+     "raw": "133.2"
+    },
+    "fair_value": {
+     "value": 131800000,
+     "raw": "131.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Risk S.A.S.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 99300000,
+     "raw": "99.3"
+    },
+    "fair_value": {
+     "value": 99600000,
+     "raw": "99.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dunmore Risk S.A.S.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 108500000,
+     "raw": "108.5"
+    },
+    "fair_value": {
+     "value": 108800000,
+     "raw": "108.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Aerospace GmbH",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 16100000,
+     "raw": "16.1"
+    },
+    "fair_value": {
+     "value": 15900000,
+     "raw": "15.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Brokerage GmbH",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 25700000,
+     "raw": "25.7"
+    },
+    "fair_value": {
+     "value": 25300000,
+     "raw": "25.3"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Brokerage GmbH",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 22700000,
+     "raw": "22.7"
+    },
+    "fair_value": {
+     "value": 22600000,
+     "raw": "22.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Brokerage Pte. Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 11000000,
+     "raw": "11.0"
+    },
+    "fair_value": {
+     "value": 10800000,
+     "raw": "10.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Brokerage Pte. Ltd.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 18100000,
+     "raw": "18.1"
+    },
+    "fair_value": {
+     "value": 17800000,
+     "raw": "17.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Embry Finance Corp.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 38100000,
+     "raw": "38.1"
+    },
+    "fair_value": {
+     "value": 38200000,
+     "raw": "38.2"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Advisory Pte. Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 41300000,
+     "raw": "41.3"
+    },
+    "fair_value": {
+     "value": 40600000,
+     "raw": "40.6"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fallowfield Advisory Pte. Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 29900000,
+     "raw": "29.9"
+    },
+    "fair_value": {
+     "value": 30200000,
+     "raw": "30.2"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fenwick Dental ULC",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 52100000,
+     "raw": "52.1"
+    },
+    "fair_value": {
+     "value": 49700000,
+     "raw": "49.7"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fenwick Retail Pte. Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 58100000,
+     "raw": "58.1"
+    },
+    "fair_value": {
+     "value": 57300000,
+     "raw": "57.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Garrow Dental Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 105500000,
+     "raw": "105.5"
+    },
+    "fair_value": {
+     "value": 111800000,
+     "raw": "111.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Garrow Health Holdings, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 14500000,
+     "raw": "14.5"
+    },
+    "fair_value": {
+     "value": 15200000,
+     "raw": "15.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Garrow Materials, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 17400000,
+     "raw": "17.4"
+    },
+    "fair_value": {
+     "value": 15800000,
+     "raw": "15.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Garrow Receivables Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 28900000,
+     "raw": "28.9"
+    },
+    "fair_value": {
+     "value": 27800000,
+     "raw": "27.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Garrow Receivables Holdings, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 50500000,
+     "raw": "50.5"
+    },
+    "fair_value": {
+     "value": 47200000,
+     "raw": "47.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Greywell Medical Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 27800000,
+     "raw": "27.8"
+    },
+    "fair_value": {
+     "value": 27300000,
+     "raw": "27.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Leasing Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 83000000,
+     "raw": "83.0"
+    },
+    "fair_value": {
+     "value": 78100000,
+     "raw": "78.1"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Leasing Holdings, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 99300000,
+     "raw": "99.3"
+    },
+    "fair_value": {
+     "value": 95200000,
+     "raw": "95.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Realty Services Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 130800000,
+     "raw": "130.8"
+    },
+    "fair_value": {
+     "value": 127400000,
+     "raw": "127.4"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Halvard Retail Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 79000000,
+     "raw": "79.0"
+    },
+    "fair_value": {
+     "value": 78200000,
+     "raw": "78.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Health Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 95600000,
+     "raw": "95.6"
+    },
+    "fair_value": {
+     "value": 96600000,
+     "raw": "96.6"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Health Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 80100000,
+     "raw": "80.1"
+    },
+    "fair_value": {
+     "value": 80900000,
+     "raw": "80.9"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Outsourcing Holdings, LLC",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 11900000,
+     "raw": "11.9"
+    },
+    "fair_value": {
+     "value": 11800000,
+     "raw": "11.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hartsmoor Retail Ltda.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 18700000,
+     "raw": "18.7"
+    },
+    "fair_value": {
+     "value": 18100000,
+     "raw": "18.1"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Claims Pte. Ltd.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 10600000,
+     "raw": "10.6"
+    },
+    "fair_value": {
+     "value": 11200000,
+     "raw": "11.2"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Funding Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 56000000,
+     "raw": "56.0"
+    },
+    "fair_value": {
+     "value": 55300000,
+     "raw": "55.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Ivelow Materials GmbH",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 16400000,
+     "raw": "16.4"
+    },
+    "fair_value": {
+     "value": 16800000,
+     "raw": "16.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Advisory Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 15100000,
+     "raw": "15.1"
+    },
+    "fair_value": {
+     "value": 15000000,
+     "raw": "15.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Aerospace Corp.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 22400000,
+     "raw": "22.4"
+    },
+    "fair_value": {
+     "value": 22000000,
+     "raw": "22.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jessop Medical Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 19000000,
+     "raw": "19.0"
+    },
+    "fair_value": {
+     "value": 18700000,
+     "raw": "18.7"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kestrel Software Corp.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 17600000,
+     "raw": "17.6"
+    },
+    "fair_value": {
+     "value": 18000000,
+     "raw": "18.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Industries, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 20200000,
+     "raw": "20.2"
+    },
+    "fair_value": {
+     "value": 19700000,
+     "raw": "19.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lindqvist Insurance Services Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 163200000,
+     "raw": "163.2"
+    },
+    "fair_value": {
+     "value": 156500000,
+     "raw": "156.5"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lindqvist Insurance Services Group, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 81100000,
+     "raw": "81.1"
+    },
+    "fair_value": {
+     "value": 75800000,
+     "raw": "75.8"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lorrimer Aerospace Ltda.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 69200000,
+     "raw": "69.2"
+    },
+    "fair_value": {
+     "value": 69200000,
+     "raw": "69.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lorrimer Digital Pte. Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 20000000,
+     "raw": "20.0"
+    },
+    "fair_value": {
+     "value": 19400000,
+     "raw": "19.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lorrimer Realty Services Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 3800000,
+     "raw": "3.8"
+    },
+    "fair_value": {
+     "value": 3700000,
+     "raw": "3.7"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Mereton Leasing Technologies, Inc.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 18900000,
+     "raw": "18.9"
+    },
+    "fair_value": {
+     "value": 19000000,
+     "raw": "19.0"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Medical Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 26100000,
+     "raw": "26.1"
+    },
+    "fair_value": {
+     "value": 24300000,
+     "raw": "24.3"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Medical Group, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 34000000,
+     "raw": "34.0"
+    },
+    "fair_value": {
+     "value": 33800000,
+     "raw": "33.8"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Medical Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 38300000,
+     "raw": "38.3"
+    },
+    "fair_value": {
+     "value": 37400000,
+     "raw": "37.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Norcastle Medical Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 61800000,
+     "raw": "61.8"
+    },
+    "fair_value": {
+     "value": 58900000,
+     "raw": "58.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Brokerage GmbH",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 26900000,
+     "raw": "26.9"
+    },
+    "fair_value": {
+     "value": 27200000,
+     "raw": "27.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Insurance Services Corp.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 4800000,
+     "raw": "4.8"
+    },
+    "fair_value": {
+     "value": 4600000,
+     "raw": "4.6"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Insurance Services Corp.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 5100000,
+     "raw": "5.1"
+    },
+    "fair_value": {
+     "value": 5100000,
+     "raw": "5.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Software Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 6100000,
+     "raw": "6.1"
+    },
+    "fair_value": {
+     "value": 5900000,
+     "raw": "5.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Northfold Software Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 5100000,
+     "raw": "5.1"
+    },
+    "fair_value": {
+     "value": 4800000,
+     "raw": "4.8"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Aerospace Group, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 15900000,
+     "raw": "15.9"
+    },
+    "fair_value": {
+     "value": 15500000,
+     "raw": "15.5"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Aerospace Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 9600000,
+     "raw": "9.6"
+    },
+    "fair_value": {
+     "value": 9900000,
+     "raw": "9.9"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Leasing Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 127800000,
+     "raw": "127.8"
+    },
+    "fair_value": {
+     "value": 118800000,
+     "raw": "118.8"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Leasing Technologies, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 86600000,
+     "raw": "86.6"
+    },
+    "fair_value": {
+     "value": 82600000,
+     "raw": "82.6"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Oakhaven Leisure Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 138300000,
+     "raw": "138.3"
+    },
+    "fair_value": {
+     "value": 135200000,
+     "raw": "135.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Brokerage Ltd.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 63600000,
+     "raw": "63.6"
+    },
+    "fair_value": {
+     "value": 59600000,
+     "raw": "59.6"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Staffing Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 25100000,
+     "raw": "25.1"
+    },
+    "fair_value": {
+     "value": 24400000,
+     "raw": "24.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Apparel Group, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 24400000,
+     "raw": "24.4"
+    },
+    "fair_value": {
+     "value": 24200000,
+     "raw": "24.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Pellam Finance, Inc.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 48700000,
+     "raw": "48.7"
+    },
+    "fair_value": {
+     "value": 47400000,
+     "raw": "47.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Pellam Materials Corp.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 15900000,
+     "raw": "15.9"
+    },
+    "fair_value": {
+     "value": 15900000,
+     "raw": "15.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Penhallow Claims S.A.S.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 62900000,
+     "raw": "62.9"
+    },
+    "fair_value": {
+     "value": 61700000,
+     "raw": "61.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Quillon Applications Corp.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 36400000,
+     "raw": "36.4"
+    },
+    "fair_value": {
+     "value": 36900000,
+     "raw": "36.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Quillon Industries Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 27800000,
+     "raw": "27.8"
+    },
+    "fair_value": {
+     "value": 26600000,
+     "raw": "26.6"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Quillon Industries Group, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 12900000,
+     "raw": "12.9"
+    },
+    "fair_value": {
+     "value": 13000000,
+     "raw": "13.0"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Quillon Leasing Pvt. Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 48400000,
+     "raw": "48.4"
+    },
+    "fair_value": {
+     "value": 51300000,
+     "raw": "51.3"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Quillon Restaurants S.A.S.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 20200000,
+     "raw": "20.2"
+    },
+    "fair_value": {
+     "value": 19400000,
+     "raw": "19.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Insurance Services Corp.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 32200000,
+     "raw": "32.2"
+    },
+    "fair_value": {
+     "value": 31900000,
+     "raw": "31.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Pharmacy Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 11000000,
+     "raw": "11.0"
+    },
+    "fair_value": {
+     "value": 11100000,
+     "raw": "11.1"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Radnor Pharmacy Holdings, LLC",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 11100000,
+     "raw": "11.1"
+    },
+    "fair_value": {
+     "value": 11300000,
+     "raw": "11.3"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Rosewick Digital Corp.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 18100000,
+     "raw": "18.1"
+    },
+    "fair_value": {
+     "value": 17900000,
+     "raw": "17.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Rosewick Health Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 65500000,
+     "raw": "65.5"
+    },
+    "fair_value": {
+     "value": 67100000,
+     "raw": "67.1"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Brokerage Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 8100000,
+     "raw": "8.1"
+    },
+    "fair_value": {
+     "value": 7900000,
+     "raw": "7.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Brokerage Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 14800000,
+     "raw": "14.8"
+    },
+    "fair_value": {
+     "value": 14900000,
+     "raw": "14.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Claims Ltd.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 41700000,
+     "raw": "41.7"
+    },
+    "fair_value": {
+     "value": 40300000,
+     "raw": "40.3"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Finance, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 55300000,
+     "raw": "55.3"
+    },
+    "fair_value": {
+     "value": 50900000,
+     "raw": "50.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Sedley Finance, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 33700000,
+     "raw": "33.7"
+    },
+    "fair_value": {
+     "value": 33400000,
+     "raw": "33.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Claims Technologies, Inc.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 18900000,
+     "raw": "18.9"
+    },
+    "fair_value": {
+     "value": 18500000,
+     "raw": "18.5"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Digital Group, Inc.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 6700000,
+     "raw": "6.7"
+    },
+    "fair_value": {
+     "value": 6500000,
+     "raw": "6.5"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Stanmoor Software Group, Inc.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 41300000,
+     "raw": "41.3"
+    },
+    "fair_value": {
+     "value": 40900000,
+     "raw": "40.9"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Brokerage Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 10600000,
+     "raw": "10.6"
+    },
+    "fair_value": {
+     "value": 10700000,
+     "raw": "10.7"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Materials Pvt. Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 10800000,
+     "raw": "10.8"
+    },
+    "fair_value": {
+     "value": 10400000,
+     "raw": "10.4"
+    },
+    "source": {
+     "page": 8
+    }
+   },
+   {
+    "company_name": "Tamsin Materials Pvt. Ltd.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 18900000,
+     "raw": "18.9"
+    },
+    "fair_value": {
+     "value": 19700000,
+     "raw": "19.7"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Tamsin Staffing GmbH",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 92900000,
+     "raw": "92.9"
+    },
+    "fair_value": {
+     "value": 94400000,
+     "raw": "94.4"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Thornby Pharmacy Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 60100000,
+     "raw": "60.1"
+    },
+    "fair_value": {
+     "value": 60600000,
+     "raw": "60.6"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Ulverton Medical Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 20800000,
+     "raw": "20.8"
+    },
+    "fair_value": {
+     "value": 21200000,
+     "raw": "21.2"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Ulverton Outsourcing S.A.S.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 18900000,
+     "raw": "18.9"
+    },
+    "fair_value": {
+     "value": 18400000,
+     "raw": "18.4"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Valdane Aerospace Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 17800000,
+     "raw": "17.8"
+    },
+    "fair_value": {
+     "value": 17600000,
+     "raw": "17.6"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Valdane Restaurants ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 1900000,
+     "raw": "1.9"
+    },
+    "fair_value": {
+     "value": 1800000,
+     "raw": "1.8"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Valdane Title Ltd.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 20000000,
+     "raw": "20.0"
+    },
+    "fair_value": {
+     "value": 20000000,
+     "raw": "20.0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Vantry Insurance Services, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 8600000,
+     "raw": "8.6"
+    },
+    "fair_value": {
+     "value": 9000000,
+     "raw": "9.0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Vantry Medical, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 22400000,
+     "raw": "22.4"
+    },
+    "fair_value": {
+     "value": 22000000,
+     "raw": "22.0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Wexford Materials ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 13900000,
+     "raw": "13.9"
+    },
+    "fair_value": {
+     "value": 13700000,
+     "raw": "13.7"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Wexford Realty Services Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 9700000,
+     "raw": "9.7"
+    },
+    "fair_value": {
+     "value": 9800000,
+     "raw": "9.8"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Wexford Staffing, Inc.",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 19800000,
+     "raw": "19.8"
+    },
+    "fair_value": {
+     "value": 19300000,
+     "raw": "19.3"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Wexford Technologies, Inc.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 17600000,
+     "raw": "17.6"
+    },
+    "fair_value": {
+     "value": 17700000,
+     "raw": "17.7"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Whitlock Leisure ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 26500000,
+     "raw": "26.5"
+    },
+    "fair_value": {
+     "value": 25500000,
+     "raw": "25.5"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yarrow Health Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 35900000,
+     "raw": "35.9"
+    },
+    "fair_value": {
+     "value": 35900000,
+     "raw": "35.9"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Aerospace Corp.",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 14200000,
+     "raw": "14.2"
+    },
+    "fair_value": {
+     "value": 14100000,
+     "raw": "14.1"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Aerospace Corp.",
+    "instrument_type": "Revolving credit facility",
+    "total_cost": {
+     "value": 12900000,
+     "raw": "12.9"
+    },
+    "fair_value": {
+     "value": 12700000,
+     "raw": "12.7"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Digital GmbH",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 4700000,
+     "raw": "4.7"
+    },
+    "fair_value": {
+     "value": 4700000,
+     "raw": "4.7"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Health Ltd.",
+    "instrument_type": "Unitranche loan",
+    "total_cost": {
+     "value": 49500000,
+     "raw": "49.5"
+    },
+    "fair_value": {
+     "value": 47000000,
+     "raw": "47.0"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Yewdale Technologies Group, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 8100000,
+     "raw": "8.1"
+    },
+    "fair_value": {
+     "value": 7600000,
+     "raw": "7.6"
+    },
+    "source": {
+     "page": 9
+    }
+   },
+   {
+    "company_name": "Zephra Aerospace ULC",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 177700000,
+     "raw": "177.7"
+    },
+    "fair_value": {
+     "value": 173500000,
+     "raw": "173.5"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Zephra Equipment GmbH",
+    "instrument_type": "Second lien term loan",
+    "total_cost": {
+     "value": 8100000,
+     "raw": "8.1"
+    },
+    "fair_value": {
+     "value": 8000000,
+     "raw": "8.0"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Zephra Equipment GmbH",
+    "instrument_type": "Subordinated notes",
+    "total_cost": {
+     "value": 17500000,
+     "raw": "17.5"
+    },
+    "fair_value": {
+     "value": 17800000,
+     "raw": "17.8"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Zephra Pharmacy Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 99300000,
+     "raw": "99.3"
+    },
+    "fair_value": {
+     "value": 97300000,
+     "raw": "97.3"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Zephra Receivables Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "total_cost": {
+     "value": 46100000,
+     "raw": "46.1"
+    },
+    "fair_value": {
+     "value": 46700000,
+     "raw": "46.7"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Alder Funding Pte. Ltd.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 500000,
+     "raw": "0.5"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Carrow Dental S.A.S.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 1000000,
+     "raw": "1.0"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Halvard Medical Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 1300000,
+     "raw": "1.3"
+    },
+    "fair_value": {
+     "value": 400000,
+     "raw": "0.4"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Orrin Receivables Technologies, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 7100000,
+     "raw": "7.1"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Radnor Outsourcing S.A.S.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 1100000,
+     "raw": "1.1"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Sedley Technologies Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 1500000,
+     "raw": "1.5"
+    },
+    "fair_value": {
+     "value": 4000000,
+     "raw": "4.0"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Thornby Medical ULC",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 2200000,
+     "raw": "2.2"
+    },
+    "fair_value": {
+     "value": 4300000,
+     "raw": "4.3"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Valdane Equipment Technologies, Inc.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 2400000,
+     "raw": "2.4"
+    },
+    "fair_value": {
+     "value": 2100000,
+     "raw": "2.1"
+    },
+    "source": {
+     "page": 10
+    }
+   },
+   {
+    "company_name": "Zephra Claims Holdings, LLC",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 800000,
+     "raw": "0.8"
+    },
+    "fair_value": {
+     "value": 1500000,
+     "raw": "1.5"
+    },
+    "source": {
+     "page": 10
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "totalCost": {
+    "value": 5452000000,
+    "raw": "5,452.0"
+   },
+   "totalFairValue": {
+    "value": 5345200000,
+    "raw": "5,345.2"
+   },
+   "totalPartnersCapital": {
+    "value": 4155500000,
+    "raw": "4,155.5"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Pinecroft Direct Lending Fund V, L.P.",
+  "general_partner": "Pinecroft Capital GP V, LLC",
+  "audit_firm": "Doverell & Marsh LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Credit",
+  "period_end": "2024-12-31",
+  "total_partners_capital": 4155500000,
+  "total_investments_fair_value": 5345200000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-18-wide-credit-asset_class",
+  "pdf": "synth-18-wide-credit-asset_class.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 17,
+  "dimensions": {
+   "style": "wide_typewriter",
+   "hierarchy": "asset_class",
+   "numfmt": "millions",
+   "length": "long",
+   "fund_type": "credit",
+   "extras": "multicurrency",
+   "scanned": false,
+   "orientation_soi": "landscape",
+   "flags": [
+    "multicurrency"
+   ]
+  },
+  "edge_case": "",
+  "units": 1000000,
+  "units_label": "millions",
+  "text_layer": true,
+  "page_count": 14,
+  "soi_page_count": 7,
+  "expected_row_count": 150,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 5452000000,
+   "total_fv": 5345200000,
+   "cash": 350600000,
+   "assets": 5743500000,
+   "liab": 1588000000,
+   "pc": 4155500000,
+   "income": 467800000,
+   "exp": 239600000,
+   "nii": 228200000,
+   "R": 243600000,
+   "U": 589800000,
+   "ops": 1061600000
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Business services",
+    "cost": 543800000,
+    "fair_value": 541800000,
+    "pct_of_partners_capital": 0.130381
+   },
+   {
+    "sector": "Consumer",
+    "cost": 716800000,
+    "fair_value": 706700000,
+    "pct_of_partners_capital": 0.170064
+   },
+   {
+    "sector": "Healthcare",
+    "cost": 1107200000,
+    "fair_value": 1074500000,
+    "pct_of_partners_capital": 0.258573
+   },
+   {
+    "sector": "Industrials",
+    "cost": 645900000,
+    "fair_value": 630800000,
+    "pct_of_partners_capital": 0.151799
+   },
+   {
+    "sector": "Insurance services",
+    "cost": 974400000,
+    "fair_value": 949800000,
+    "pct_of_partners_capital": 0.228565
+   },
+   {
+    "sector": "Real estate services",
+    "cost": 222700000,
+    "fair_value": 217500000,
+    "pct_of_partners_capital": 0.05234
+   },
+   {
+    "sector": "Software",
+    "cost": 367000000,
+    "fair_value": 371500000,
+    "pct_of_partners_capital": 0.0894
+   },
+   {
+    "sector": "Specialty finance",
+    "cost": 874200000,
+    "fair_value": 852600000,
+    "pct_of_partners_capital": 0.205174
+   }
+  ],
+  "fx": {
+   "EUR": {
+    "rate": 1.085,
+    "usd": 590700000,
+    "local": 544423963
+   },
+   "GBP": {
+    "rate": 1.265,
+    "usd": 451200000,
+    "local": 356679842
+   },
+   "CAD": {
+    "rate": 0.741,
+    "usd": 362700000,
+    "local": 489473684
+   }
+  },
+  "fair_value_levels": {
+   "Equity": {
+    "1": 0,
+    "2": 0,
+    "3": 113900000,
+    "NAV": 0
+   },
+   "Debt": {
+    "1": 0,
+    "2": 1249700000,
+    "3": 3959600000,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 22000000,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}

@@ -1,0 +1,1094 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Kestrel Facilities ULC",
+    "instrument_type": "Revolving credit facility",
+    "sector": "Business services",
+    "total_cost": {
+     "value": 3162818,
+     "raw": "3,162,818"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Norcastle Facilities ULC",
+    "instrument_type": "Unitranche loan",
+    "sector": "Business services",
+    "total_cost": {
+     "value": 2263913,
+     "raw": "2,263,913"
+    },
+    "fair_value": {
+     "value": 2262582,
+     "raw": "2,262,582"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Wexford Staffing Holdings, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Business services",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 743612,
+     "raw": "743,612"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yarrow Outsourcing Corp.",
+    "instrument_type": "Second lien term loan",
+    "sector": "Business services",
+    "total_cost": {
+     "value": 4956475,
+     "raw": "4,956,475"
+    },
+    "fair_value": {
+     "value": 4955821,
+     "raw": "4,955,821"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yarrow Outsourcing Pvt. Ltd.",
+    "instrument_type": "Unitranche loan",
+    "sector": "Business services",
+    "total_cost": {
+     "value": 3514747,
+     "raw": "3,514,747"
+    },
+    "fair_value": {
+     "value": 3586677,
+     "raw": "3,586,677"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yarrow Outsourcing Pvt. Ltd.",
+    "instrument_type": "Warrants",
+    "sector": "Business services",
+    "total_cost": {
+     "value": 104702,
+     "raw": "104,702"
+    },
+    "fair_value": {
+     "value": 113896,
+     "raw": "113,896"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Greywell Leisure Holdings, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 880220,
+     "raw": "880,220"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Penhallow Restaurants Group, Inc.",
+    "instrument_type": "Preferred equity",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 2937981,
+     "raw": "2,937,981"
+    },
+    "fair_value": {
+     "value": 2892930,
+     "raw": "2,892,930"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Valdane Leisure Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 2328179,
+     "raw": "2,328,179"
+    },
+    "fair_value": {
+     "value": 2364796,
+     "raw": "2,364,796"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Alder Dental Holdings, Inc.",
+    "instrument_type": "Unitranche loan",
+    "sector": "Healthcare",
+    "total_cost": {
+     "value": 3219969,
+     "raw": "3,219,969"
+    },
+    "fair_value": {
+     "value": 3137562,
+     "raw": "3,137,562"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dunmore Dental Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "sector": "Healthcare",
+    "total_cost": {
+     "value": 2542515,
+     "raw": "2,542,515"
+    },
+    "fair_value": {
+     "value": 2519971,
+     "raw": "2,519,971"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dunmore Dental Holdings, LLC",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare",
+    "total_cost": {
+     "value": 3571370,
+     "raw": "3,571,370"
+    },
+    "fair_value": {
+     "value": 3525579,
+     "raw": "3,525,579"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Hartsmoor Health Holdings, LLC",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare",
+    "total_cost": {
+     "value": 944283,
+     "raw": "944,283"
+    },
+    "fair_value": {
+     "value": 923911,
+     "raw": "923,911"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Medical ULC",
+    "instrument_type": "Revolving credit facility",
+    "sector": "Healthcare",
+    "total_cost": {
+     "value": 3016517,
+     "raw": "3,016,517"
+    },
+    "fair_value": {
+     "value": 3062264,
+     "raw": "3,062,264"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Thornby Health S.A.S.",
+    "instrument_type": "Second lien term loan",
+    "sector": "Healthcare",
+    "total_cost": {
+     "value": 1787681,
+     "raw": "1,787,681"
+    },
+    "fair_value": {
+     "value": 1856980,
+     "raw": "1,856,980"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Equipment, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Industrials",
+    "total_cost": {
+     "value": 7623045,
+     "raw": "7,623,045"
+    },
+    "fair_value": {
+     "value": 7453184,
+     "raw": "7,453,184"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Industries Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "sector": "Industrials",
+    "total_cost": {
+     "value": 2564941,
+     "raw": "2,564,941"
+    },
+    "fair_value": {
+     "value": 2508228,
+     "raw": "2,508,228"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Carrow Industries Holdings, LLC",
+    "instrument_type": "Subordinated notes",
+    "sector": "Industrials",
+    "total_cost": {
+     "value": 1553184,
+     "raw": "1,553,184"
+    },
+    "fair_value": {
+     "value": 1604126,
+     "raw": "1,604,126"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Wexford Materials Pvt. Ltd.",
+    "instrument_type": "First lien term loan",
+    "sector": "Industrials",
+    "total_cost": {
+     "value": 3155871,
+     "raw": "3,155,871"
+    },
+    "fair_value": {
+     "value": 3022646,
+     "raw": "3,022,646"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Insurance Services S.A.S.",
+    "instrument_type": "First lien term loan",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 1037630,
+     "raw": "1,037,630"
+    },
+    "fair_value": {
+     "value": 1032221,
+     "raw": "1,032,221"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Insurance Services S.A.S.",
+    "instrument_type": "Revolving credit facility",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 687096,
+     "raw": "687,096"
+    },
+    "fair_value": {
+     "value": 669449,
+     "raw": "669,449"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Greywell Insurance Services Technologies, Inc.",
+    "instrument_type": "First lien term loan",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 3036770,
+     "raw": "3,036,770"
+    },
+    "fair_value": {
+     "value": 3042746,
+     "raw": "3,042,746"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Greywell Insurance Services Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 4828695,
+     "raw": "4,828,695"
+    },
+    "fair_value": {
+     "value": 4527913,
+     "raw": "4,527,913"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Marlowe Brokerage Pte. Ltd.",
+    "instrument_type": "Second lien term loan",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 5670315,
+     "raw": "5,670,315"
+    },
+    "fair_value": {
+     "value": 5370519,
+     "raw": "5,370,519"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Marlowe Brokerage Pte. Ltd.",
+    "instrument_type": "Warrants",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 197388,
+     "raw": "197,388"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Northfold Risk Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 16927204,
+     "raw": "16,927,204"
+    },
+    "fair_value": {
+     "value": 16245650,
+     "raw": "16,245,650"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Quillon Claims GmbH",
+    "instrument_type": "First lien term loan",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 11424737,
+     "raw": "11,424,737"
+    },
+    "fair_value": {
+     "value": 11386154,
+     "raw": "11,386,154"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Tamsin Brokerage Corp.",
+    "instrument_type": "First lien term loan",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 4513364,
+     "raw": "4,513,364"
+    },
+    "fair_value": {
+     "value": 4705353,
+     "raw": "4,705,353"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Tamsin Brokerage Corp.",
+    "instrument_type": "Preferred equity",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 1746558,
+     "raw": "1,746,558"
+    },
+    "fair_value": {
+     "value": 1557601,
+     "raw": "1,557,601"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Tamsin Claims Pvt. Ltd.",
+    "instrument_type": "Second lien term loan",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 4380112,
+     "raw": "4,380,112"
+    },
+    "fair_value": {
+     "value": 4293001,
+     "raw": "4,293,001"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Tamsin Claims Pvt. Ltd.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 4010989,
+     "raw": "4,010,989"
+    },
+    "fair_value": {
+     "value": 4100551,
+     "raw": "4,100,551"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Zephra Insurance Services Pte. Ltd.",
+    "instrument_type": "First lien term loan",
+    "sector": "Insurance services",
+    "total_cost": {
+     "value": 3108050,
+     "raw": "3,108,050"
+    },
+    "fair_value": {
+     "value": 3114732,
+     "raw": "3,114,732"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Bracken Title Holdings, LLC",
+    "instrument_type": "Revolving credit facility",
+    "sector": "Real estate services",
+    "total_cost": {
+     "value": 1919913,
+     "raw": "1,919,913"
+    },
+    "fair_value": {
+     "value": 1959585,
+     "raw": "1,959,585"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Realty Services S.A.S.",
+    "instrument_type": "First lien term loan",
+    "sector": "Real estate services",
+    "total_cost": {
+     "value": 2325683,
+     "raw": "2,325,683"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Greywell Realty Services ULC",
+    "instrument_type": "First lien term loan",
+    "sector": "Real estate services",
+    "total_cost": {
+     "value": 12913214,
+     "raw": "12,913,214"
+    },
+    "fair_value": {
+     "value": 12972061,
+     "raw": "12,972,061"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ironvale Property Technologies, Inc.",
+    "instrument_type": "Revolving credit facility",
+    "sector": "Real estate services",
+    "total_cost": {
+     "value": 2693460,
+     "raw": "2,693,460"
+    },
+    "fair_value": {
+     "value": 2615488,
+     "raw": "2,615,488"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Lorrimer Property GmbH",
+    "instrument_type": "Unitranche loan",
+    "sector": "Real estate services",
+    "total_cost": {
+     "value": 6212791,
+     "raw": "6,212,791"
+    },
+    "fair_value": {
+     "value": 6112851,
+     "raw": "6,112,851"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Lorrimer Property GmbH",
+    "instrument_type": "Subordinated notes",
+    "sector": "Real estate services",
+    "total_cost": {
+     "value": 3921282,
+     "raw": "3,921,282"
+    },
+    "fair_value": {
+     "value": 4095844,
+     "raw": "4,095,844"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Pellam Property Ltd.",
+    "instrument_type": "Preferred equity",
+    "sector": "Real estate services",
+    "total_cost": {
+     "value": 1278556,
+     "raw": "1,278,556"
+    },
+    "fair_value": {
+     "value": 1562402,
+     "raw": "1,562,402"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Whitlock Title, Inc.",
+    "instrument_type": "Unitranche loan",
+    "sector": "Real estate services",
+    "total_cost": {
+     "value": 3806227,
+     "raw": "3,806,227"
+    },
+    "fair_value": {
+     "value": 3687215,
+     "raw": "3,687,215"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Brindle Applications Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "sector": "Software",
+    "total_cost": {
+     "value": 1561167,
+     "raw": "1,561,167"
+    },
+    "fair_value": {
+     "value": 1563244,
+     "raw": "1,563,244"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Brindle Applications Holdings, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Software",
+    "total_cost": {
+     "value": 1600635,
+     "raw": "1,600,635"
+    },
+    "fair_value": {
+     "value": 1513903,
+     "raw": "1,513,903"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Technologies Technologies, Inc.",
+    "instrument_type": "Second lien term loan",
+    "sector": "Software",
+    "total_cost": {
+     "value": 2919430,
+     "raw": "2,919,430"
+    },
+    "fair_value": {
+     "value": 2845788,
+     "raw": "2,845,788"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Technologies Holdings, Inc.",
+    "instrument_type": "First lien term loan",
+    "sector": "Software",
+    "total_cost": {
+     "value": 1508740,
+     "raw": "1,508,740"
+    },
+    "fair_value": {
+     "value": 1481426,
+     "raw": "1,481,426"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Hartsmoor Software Technologies, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Software",
+    "total_cost": {
+     "value": 2655110,
+     "raw": "2,655,110"
+    },
+    "fair_value": {
+     "value": 2683751,
+     "raw": "2,683,751"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Thornby Applications Group, Inc.",
+    "instrument_type": "First lien term loan",
+    "sector": "Software",
+    "total_cost": {
+     "value": 14542725,
+     "raw": "14,542,725"
+    },
+    "fair_value": {
+     "value": 14220240,
+     "raw": "14,220,240"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Underhill Software Holdings, LLC",
+    "instrument_type": "First lien term loan",
+    "sector": "Software",
+    "total_cost": {
+     "value": 10463249,
+     "raw": "10,463,249"
+    },
+    "fair_value": {
+     "value": 10295239,
+     "raw": "10,295,239"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Underhill Software Holdings, LLC",
+    "instrument_type": "Warrants",
+    "sector": "Software",
+    "total_cost": {
+     "value": 1147289,
+     "raw": "1,147,289"
+    },
+    "fair_value": {
+     "value": 1987426,
+     "raw": "1,987,426"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Cullen Leasing GmbH",
+    "instrument_type": "Preferred equity",
+    "sector": "Specialty finance",
+    "total_cost": {
+     "value": 1635723,
+     "raw": "1,635,723"
+    },
+    "fair_value": {
+     "value": 1550146,
+     "raw": "1,550,146"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Greywell Finance Ltd.",
+    "instrument_type": "First lien term loan",
+    "sector": "Specialty finance",
+    "total_cost": {
+     "value": 885192,
+     "raw": "885,192"
+    },
+    "fair_value": {
+     "value": 877510,
+     "raw": "877,510"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Receivables Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "sector": "Specialty finance",
+    "total_cost": {
+     "value": 1193802,
+     "raw": "1,193,802"
+    },
+    "fair_value": {
+     "value": 1224266,
+     "raw": "1,224,266"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Receivables Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "sector": "Specialty finance",
+    "total_cost": {
+     "value": 833262,
+     "raw": "833,262"
+    },
+    "fair_value": {
+     "value": 849073,
+     "raw": "849,073"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Jessop Receivables, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Specialty finance",
+    "total_cost": {
+     "value": 3724229,
+     "raw": "3,724,229"
+    },
+    "fair_value": {
+     "value": 3712064,
+     "raw": "3,712,064"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Quillon Leasing Holdings, LLC",
+    "instrument_type": "Second lien term loan",
+    "sector": "Specialty finance",
+    "total_cost": {
+     "value": 2601568,
+     "raw": "2,601,568"
+    },
+    "fair_value": {
+     "value": 2461982,
+     "raw": "2,461,982"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Quillon Leasing Holdings, LLC",
+    "instrument_type": "Unitranche loan",
+    "sector": "Specialty finance",
+    "total_cost": {
+     "value": 2016437,
+     "raw": "2,016,437"
+    },
+    "fair_value": {
+     "value": 2054116,
+     "raw": "2,054,116"
+    },
+    "source": {
+     "page": 6
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5,
+    6
+   ],
+   "totalCost": {
+    "value": 195859615,
+    "raw": "195,859,615"
+   },
+   "totalFairValue": {
+    "value": 189103663,
+    "raw": "189,103,663"
+   },
+   "totalPartnersCapital": {
+    "value": 162098785,
+    "raw": "162,098,785"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Ardent Direct Lending Fund V, L.P.",
+  "general_partner": "Ardent Capital GP V, LLC",
+  "audit_firm": "Askew, Rane & Co. LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Credit",
+  "period_end": "2025-09-30",
+  "total_partners_capital": 162098785,
+  "total_investments_fair_value": 189103663,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-06-boxed-credit-sector",
+  "pdf": "synth-06-boxed-credit-sector.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 5,
+  "dimensions": {
+   "style": "boxed_grid",
+   "hierarchy": "sector",
+   "numfmt": "dollars_first",
+   "length": "medium",
+   "fund_type": "credit",
+   "extras": "footnotes",
+   "scanned": false,
+   "orientation_soi": "landscape",
+   "flags": [
+    "footnotes"
+   ]
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "text_layer": true,
+  "page_count": 10,
+  "soi_page_count": 3,
+  "expected_row_count": 55,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 195859615,
+   "total_fv": 189103663,
+   "cash": 11359982,
+   "assets": 203911971,
+   "liab": 41813186,
+   "pc": 162098785,
+   "income": 20270611,
+   "exp": 7294285,
+   "nii": 12976326,
+   "R": -188763,
+   "U": 13805650,
+   "ops": 26593213
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Business services",
+    "cost": 14002655,
+    "fair_value": 11662588,
+    "pct_of_partners_capital": 0.071947
+   },
+   {
+    "sector": "Consumer",
+    "cost": 6146380,
+    "fair_value": 5257726,
+    "pct_of_partners_capital": 0.032435
+   },
+   {
+    "sector": "Healthcare",
+    "cost": 15082335,
+    "fair_value": 15026267,
+    "pct_of_partners_capital": 0.092698
+   },
+   {
+    "sector": "Industrials",
+    "cost": 14897041,
+    "fair_value": 14588184,
+    "pct_of_partners_capital": 0.089996
+   },
+   {
+    "sector": "Insurance services",
+    "cost": 61371520,
+    "fair_value": 60243278,
+    "pct_of_partners_capital": 0.371645
+   },
+   {
+    "sector": "Real estate services",
+    "cost": 35071126,
+    "fair_value": 33005446,
+    "pct_of_partners_capital": 0.203613
+   },
+   {
+    "sector": "Software",
+    "cost": 36398345,
+    "fair_value": 36591017,
+    "pct_of_partners_capital": 0.225733
+   },
+   {
+    "sector": "Specialty finance",
+    "cost": 12890213,
+    "fair_value": 12729157,
+    "pct_of_partners_capital": 0.078527
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Debt": {
+    "1": 0,
+    "2": 84969839,
+    "3": 93528423,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 3042322,
+    "NAV": 0
+   },
+   "Equity": {
+    "1": 0,
+    "2": 0,
+    "3": 7563079,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "2",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "2",
+   "2",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}

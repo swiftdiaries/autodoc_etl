@@ -1,0 +1,322 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Brindle Therapeutics Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 8690306,
+     "raw": "8,690,306"
+    },
+    "fair_value": {
+     "value": 32865011,
+     "raw": "32,865,011"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Therapeutics Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 9356955,
+     "raw": "9,356,955"
+    },
+    "fair_value": {
+     "value": 9516265,
+     "raw": "9,516,265"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fallowfield Therapeutics Corp.",
+    "instrument_type": "Series A preferred stock",
+    "total_cost": {
+     "value": 10916785,
+     "raw": "10,916,785"
+    },
+    "fair_value": {
+     "value": 40197937,
+     "raw": "40,197,937"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Garrow Market Pte. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 1707727,
+     "raw": "1,707,727"
+    },
+    "fair_value": {
+     "value": 1765400,
+     "raw": "1,765,400"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Orrin Platform Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 1770491,
+     "raw": "1,770,491"
+    },
+    "fair_value": {
+     "value": 2459214,
+     "raw": "2,459,214"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Orrin Platform Holdings, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 1506373,
+     "raw": "1,506,373"
+    },
+    "fair_value": {
+     "value": 1251012,
+     "raw": "1,251,012"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pellam Security Corp.",
+    "instrument_type": "Common stock",
+    "total_cost": {
+     "value": 1936125,
+     "raw": "1,936,125"
+    },
+    "fair_value": {
+     "value": 3436285,
+     "raw": "3,436,285"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stanmoor Shield Corp.",
+    "instrument_type": "Series B preferred stock",
+    "total_cost": {
+     "value": 1615750,
+     "raw": "1,615,750"
+    },
+    "fair_value": {
+     "value": 1237018,
+     "raw": "1,237,018"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Stanmoor Shield Corp.",
+    "instrument_type": "Series C preferred stock",
+    "total_cost": {
+     "value": 565653,
+     "raw": "565,653"
+    },
+    "fair_value": {
+     "value": 542102,
+     "raw": "542,102"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Orrin Platform Holdings, Inc.",
+    "instrument_type": "Convertible notes",
+    "total_cost": {
+     "value": 2195383,
+     "raw": "2,195,383"
+    },
+    "fair_value": {
+     "value": 2327106,
+     "raw": "2,327,106"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Brindle Therapeutics Holdings, LLC",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 571221,
+     "raw": "571,221"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fallowfield Therapeutics Corp.",
+    "instrument_type": "Warrants",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 1358352,
+     "raw": "1,358,352"
+    },
+    "source": {
+     "page": 4
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4
+   ],
+   "totalCost": {
+    "value": 40261548,
+    "raw": "40,261,548"
+   },
+   "totalFairValue": {
+    "value": 97526923,
+    "raw": "97,526,923"
+   },
+   "totalPartnersCapital": {
+    "value": 102439472,
+    "raw": "102,439,472"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Dovetail Ventures II, L.P.",
+  "general_partner": "Dovetail Capital GP II, LLC",
+  "audit_firm": "Harrow & Lyle LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Venture Capital",
+  "period_end": "2024-12-31",
+  "total_partners_capital": 102439472,
+  "total_investments_fair_value": 97526923,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-17-wide-venture-asset_class",
+  "pdf": "synth-17-wide-venture-asset_class.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 16,
+  "dimensions": {
+   "style": "wide_typewriter",
+   "hierarchy": "asset_class",
+   "numfmt": "dollars_first",
+   "length": "short",
+   "fund_type": "venture",
+   "extras": "none",
+   "scanned": false,
+   "orientation_soi": "landscape",
+   "flags": []
+  },
+  "edge_case": "",
+  "units": 1,
+  "units_label": "dollars",
+  "text_layer": true,
+  "page_count": 8,
+  "soi_page_count": 1,
+  "expected_row_count": 12,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 40261548,
+   "total_fv": 97526923,
+   "cash": 4871278,
+   "assets": 103461836,
+   "liab": 1022364,
+   "pc": 102439472,
+   "income": 990459,
+   "exp": 2041869,
+   "nii": -1051410,
+   "R": 3841474,
+   "U": 12005577,
+   "ops": 14795641
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Biotechnology",
+    "cost": 28964046,
+    "fair_value": 84508786,
+    "pct_of_partners_capital": 0.824963
+   },
+   {
+    "sector": "Consumer internet",
+    "cost": 1707727,
+    "fair_value": 1765400,
+    "pct_of_partners_capital": 0.017234
+   },
+   {
+    "sector": "Cybersecurity",
+    "cost": 4117528,
+    "fair_value": 5215405,
+    "pct_of_partners_capital": 0.050912
+   },
+   {
+    "sector": "Enterprise software",
+    "cost": 5472247,
+    "fair_value": 6037332,
+    "pct_of_partners_capital": 0.058936
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Equity": {
+    "1": 0,
+    "2": 0,
+    "3": 93270244,
+    "NAV": 0
+   },
+   "Debt": {
+    "1": 0,
+    "2": 0,
+    "3": 2327106,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 1929573,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}

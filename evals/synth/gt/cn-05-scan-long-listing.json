@@ -1,0 +1,6960 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Bolin Semiconductor Co., Ltd.",
+    "company_name_zh": "柏霖半导体有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 39148000,
+     "raw": "39,148"
+    },
+    "fair_value": {
+     "value": 48009000,
+     "raw": "48,009"
+    },
+    "unrealized_gain_loss": {
+     "value": 8861000,
+     "raw": "8,861"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Boyan Chip Design Group Co., Ltd.",
+    "company_name_zh": "博衍芯片设计集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 53017000,
+     "raw": "53,017"
+    },
+    "fair_value": {
+     "value": 61909000,
+     "raw": "61,909"
+    },
+    "unrealized_gain_loss": {
+     "value": 8892000,
+     "raw": "8,892"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Haoran Photonics Group Co., Ltd.",
+    "company_name_zh": "皓然光电集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 8794000,
+     "raw": "8,794"
+    },
+    "fair_value": {
+     "value": 26401000,
+     "raw": "26,401"
+    },
+    "unrealized_gain_loss": {
+     "value": 17607000,
+     "raw": "17,607"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Huaxu Semiconductor Group Co., Ltd.",
+    "company_name_zh": "华煦半导体集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 12784000,
+     "raw": "12,784"
+    },
+    "fair_value": {
+     "value": 23860000,
+     "raw": "23,860"
+    },
+    "unrealized_gain_loss": {
+     "value": 11076000,
+     "raw": "11,076"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Jinglan Microelectronics Co., Ltd.",
+    "company_name_zh": "璟澜微电子有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 82510000,
+     "raw": "82,510"
+    },
+    "fair_value": {
+     "value": 79208000,
+     "raw": "79,208"
+    },
+    "unrealized_gain_loss": {
+     "value": -3302000,
+     "raw": "(3,302)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Kaiwei Microelectronics Group Co., Ltd.",
+    "company_name_zh": "凯威微电子集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 41399000,
+     "raw": "41,399"
+    },
+    "fair_value": {
+     "value": 54528000,
+     "raw": "54,528"
+    },
+    "unrealized_gain_loss": {
+     "value": 13129000,
+     "raw": "13,129"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Linyuan Photonics Co., Ltd.",
+    "company_name_zh": "霖源光电有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 30979000,
+     "raw": "30,979"
+    },
+    "fair_value": {
+     "value": 18305000,
+     "raw": "18,305"
+    },
+    "unrealized_gain_loss": {
+     "value": -12674000,
+     "raw": "(12,674)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Linyuan Semiconductor Holdings Co., Ltd.",
+    "company_name_zh": "霖源半导体控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 24745000,
+     "raw": "24,745"
+    },
+    "fair_value": {
+     "value": 22744000,
+     "raw": "22,744"
+    },
+    "unrealized_gain_loss": {
+     "value": -2001000,
+     "raw": "(2,001)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Mingzhe Microelectronics Group Co., Ltd.",
+    "company_name_zh": "明喆微电子集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 84088000,
+     "raw": "84,088"
+    },
+    "fair_value": {
+     "value": 151331000,
+     "raw": "151,331"
+    },
+    "unrealized_gain_loss": {
+     "value": 67243000,
+     "raw": "67,243"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Mingzhe Microelectronics Holdings Co., Ltd.",
+    "company_name_zh": "明喆微电子控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 46944000,
+     "raw": "46,944"
+    },
+    "fair_value": {
+     "value": 16610000,
+     "raw": "16,610"
+    },
+    "unrealized_gain_loss": {
+     "value": -30334000,
+     "raw": "(30,334)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Nuoda Chip Design Holdings Co., Ltd.",
+    "company_name_zh": "诺达芯片设计控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 15003000,
+     "raw": "15,003"
+    },
+    "fair_value": {
+     "value": 35140000,
+     "raw": "35,140"
+    },
+    "unrealized_gain_loss": {
+     "value": 20137000,
+     "raw": "20,137"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Nuoda Photonics Co., Ltd.",
+    "company_name_zh": "诺达光电有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 31750000,
+     "raw": "31,750"
+    },
+    "fair_value": {
+     "value": 42970000,
+     "raw": "42,970"
+    },
+    "unrealized_gain_loss": {
+     "value": 11220000,
+     "raw": "11,220"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Pengzhi Semiconductor Group Co., Ltd.",
+    "company_name_zh": "鹏智半导体集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 73147000,
+     "raw": "73,147"
+    },
+    "fair_value": {
+     "value": 68706000,
+     "raw": "68,706"
+    },
+    "unrealized_gain_loss": {
+     "value": -4441000,
+     "raw": "(4,441)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Qiyuan Microelectronics Group Co., Ltd.",
+    "company_name_zh": "启元微电子集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 69871000,
+     "raw": "69,871"
+    },
+    "fair_value": {
+     "value": 137566000,
+     "raw": "137,566"
+    },
+    "unrealized_gain_loss": {
+     "value": 67695000,
+     "raw": "67,695"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ruoshan Semiconductor Group Co., Ltd.",
+    "company_name_zh": "若杉半导体集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 74451000,
+     "raw": "74,451"
+    },
+    "fair_value": {
+     "value": 56426000,
+     "raw": "56,426"
+    },
+    "unrealized_gain_loss": {
+     "value": -18025000,
+     "raw": "(18,025)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Shengtai Chip Design Co., Ltd.",
+    "company_name_zh": "晟泰芯片设计有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 31487000,
+     "raw": "31,487"
+    },
+    "fair_value": {
+     "value": 19716000,
+     "raw": "19,716"
+    },
+    "unrealized_gain_loss": {
+     "value": -11771000,
+     "raw": "(11,771)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Shengtai Semiconductor Group Co., Ltd.",
+    "company_name_zh": "晟泰半导体集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 66763000,
+     "raw": "66,763"
+    },
+    "fair_value": {
+     "value": 121011000,
+     "raw": "121,011"
+    },
+    "unrealized_gain_loss": {
+     "value": 54248000,
+     "raw": "54,248"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Sihai Semiconductor Group Co., Ltd.",
+    "company_name_zh": "思海半导体集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 33279000,
+     "raw": "33,279"
+    },
+    "fair_value": {
+     "value": 103964000,
+     "raw": "103,964"
+    },
+    "unrealized_gain_loss": {
+     "value": 70685000,
+     "raw": "70,685"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Wenjun Chip Design Co., Ltd.",
+    "company_name_zh": "文骏芯片设计有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 62409000,
+     "raw": "62,409"
+    },
+    "fair_value": {
+     "value": 85676000,
+     "raw": "85,676"
+    },
+    "unrealized_gain_loss": {
+     "value": 23267000,
+     "raw": "23,267"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Wenjun Photonics Group Co., Ltd.",
+    "company_name_zh": "文骏光电集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 24936000,
+     "raw": "24,936"
+    },
+    "fair_value": {
+     "value": 29044000,
+     "raw": "29,044"
+    },
+    "unrealized_gain_loss": {
+     "value": 4108000,
+     "raw": "4,108"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Wenjun Semiconductor Group Co., Ltd.",
+    "company_name_zh": "文骏半导体集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 16489000,
+     "raw": "16,489"
+    },
+    "fair_value": {
+     "value": 24363000,
+     "raw": "24,363"
+    },
+    "unrealized_gain_loss": {
+     "value": 7874000,
+     "raw": "7,874"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Xiangrui Semiconductor Holdings Co., Ltd.",
+    "company_name_zh": "祥睿半导体控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 27787000,
+     "raw": "27,787"
+    },
+    "fair_value": {
+     "value": 70202000,
+     "raw": "70,202"
+    },
+    "unrealized_gain_loss": {
+     "value": 42415000,
+     "raw": "42,415"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Yuncheng Photonics Group Co., Ltd.",
+    "company_name_zh": "云澄光电集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 124974000,
+     "raw": "124,974"
+    },
+    "fair_value": {
+     "value": 561134000,
+     "raw": "561,134"
+    },
+    "unrealized_gain_loss": {
+     "value": 436160000,
+     "raw": "436,160"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Zhenxi Semiconductor Group Co., Ltd.",
+    "company_name_zh": "臻熙半导体集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 116560000,
+     "raw": "116,560"
+    },
+    "fair_value": {
+     "value": 116811000,
+     "raw": "116,811"
+    },
+    "unrealized_gain_loss": {
+     "value": 251000,
+     "raw": "251"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Bolin Biopharma Group Co., Ltd.",
+    "company_name_zh": "柏霖生物医药集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 151904000,
+     "raw": "151,904"
+    },
+    "fair_value": {
+     "value": 66024000,
+     "raw": "66,024"
+    },
+    "unrealized_gain_loss": {
+     "value": -85880000,
+     "raw": "(85,880)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Dongxuan Biopharma Holdings Co., Ltd.",
+    "company_name_zh": "东轩生物医药控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 56702000,
+     "raw": "56,702"
+    },
+    "fair_value": {
+     "value": 40087000,
+     "raw": "40,087"
+    },
+    "unrealized_gain_loss": {
+     "value": -16615000,
+     "raw": "(16,615)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Dongxuan Genomics Co., Ltd.",
+    "company_name_zh": "东轩基因有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 41509000,
+     "raw": "41,509"
+    },
+    "fair_value": {
+     "value": 19596000,
+     "raw": "19,596"
+    },
+    "unrealized_gain_loss": {
+     "value": -21913000,
+     "raw": "(21,913)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Enxi Biopharma Holdings Co., Ltd.",
+    "company_name_zh": "恩熙生物医药控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 13476000,
+     "raw": "13,476"
+    },
+    "fair_value": {
+     "value": 19038000,
+     "raw": "19,038"
+    },
+    "unrealized_gain_loss": {
+     "value": 5562000,
+     "raw": "5,562"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Enxi Therapeutics Group Co., Ltd.",
+    "company_name_zh": "恩熙制药集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 51429000,
+     "raw": "51,429"
+    },
+    "fair_value": {
+     "value": 82850000,
+     "raw": "82,850"
+    },
+    "unrealized_gain_loss": {
+     "value": 31421000,
+     "raw": "31,421"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Guanlan Biopharma Group Co., Ltd.",
+    "company_name_zh": "观澜生物医药集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 99223000,
+     "raw": "99,223"
+    },
+    "fair_value": {
+     "value": 170890000,
+     "raw": "170,890"
+    },
+    "unrealized_gain_loss": {
+     "value": 71667000,
+     "raw": "71,667"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Guanlan Biotech Co., Ltd.",
+    "company_name_zh": "观澜生物科技有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 33421000,
+     "raw": "33,421"
+    },
+    "fair_value": {
+     "value": 30773000,
+     "raw": "30,773"
+    },
+    "unrealized_gain_loss": {
+     "value": -2648000,
+     "raw": "(2,648)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Huaxu Therapeutics Co., Ltd.",
+    "company_name_zh": "华煦制药有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 29823000,
+     "raw": "29,823"
+    },
+    "fair_value": {
+     "value": 64777000,
+     "raw": "64,777"
+    },
+    "unrealized_gain_loss": {
+     "value": 34954000,
+     "raw": "34,954"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Huaxu Therapeutics Group Co., Ltd.",
+    "company_name_zh": "华煦制药集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 28416000,
+     "raw": "28,416"
+    },
+    "fair_value": {
+     "value": 29544000,
+     "raw": "29,544"
+    },
+    "unrealized_gain_loss": {
+     "value": 1128000,
+     "raw": "1,128"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Jiaheng Genomics Co., Ltd.",
+    "company_name_zh": "嘉珩基因有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 127723000,
+     "raw": "127,723"
+    },
+    "fair_value": {
+     "value": 215019000,
+     "raw": "215,019"
+    },
+    "unrealized_gain_loss": {
+     "value": 87296000,
+     "raw": "87,296"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Lanxu Genomics Group Co., Ltd.",
+    "company_name_zh": "岚旭基因集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 65793000,
+     "raw": "65,793"
+    },
+    "fair_value": {
+     "value": 23566000,
+     "raw": "23,566"
+    },
+    "unrealized_gain_loss": {
+     "value": -42227000,
+     "raw": "(42,227)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Liangyi Genomics Co., Ltd.",
+    "company_name_zh": "梁谊基因有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 5799000,
+     "raw": "5,799"
+    },
+    "fair_value": {
+     "value": 6040000,
+     "raw": "6,040"
+    },
+    "unrealized_gain_loss": {
+     "value": 241000,
+     "raw": "241"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Mingzhe Therapeutics Group Co., Ltd.",
+    "company_name_zh": "明喆制药集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 43811000,
+     "raw": "43,811"
+    },
+    "fair_value": {
+     "value": 115490000,
+     "raw": "115,490"
+    },
+    "unrealized_gain_loss": {
+     "value": 71679000,
+     "raw": "71,679"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Moyun Biopharma Co., Ltd.",
+    "company_name_zh": "墨筠生物医药有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 28431000,
+     "raw": "28,431"
+    },
+    "fair_value": {
+     "value": 26522000,
+     "raw": "26,522"
+    },
+    "unrealized_gain_loss": {
+     "value": -1909000,
+     "raw": "(1,909)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Pengzhi Biotech Group Co., Ltd.",
+    "company_name_zh": "鹏智生物科技集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 24683000,
+     "raw": "24,683"
+    },
+    "fair_value": {
+     "value": 24294000,
+     "raw": "24,294"
+    },
+    "unrealized_gain_loss": {
+     "value": -389000,
+     "raw": "(389)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Qiyuan Therapeutics Co., Ltd.",
+    "company_name_zh": "启元制药有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 14527000,
+     "raw": "14,527"
+    },
+    "fair_value": {
+     "value": 31214000,
+     "raw": "31,214"
+    },
+    "unrealized_gain_loss": {
+     "value": 16687000,
+     "raw": "16,687"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ruiyu Therapeutics Holdings Co., Ltd.",
+    "company_name_zh": "瑞宇制药控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 428015000,
+     "raw": "428,015"
+    },
+    "fair_value": {
+     "value": 468332000,
+     "raw": "468,332"
+    },
+    "unrealized_gain_loss": {
+     "value": 40317000,
+     "raw": "40,317"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Ruoshan Biopharma Co., Ltd.",
+    "company_name_zh": "若杉生物医药有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 12620000,
+     "raw": "12,620"
+    },
+    "fair_value": {
+     "value": 25843000,
+     "raw": "25,843"
+    },
+    "unrealized_gain_loss": {
+     "value": 13223000,
+     "raw": "13,223"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Sihai Genomics Group Co., Ltd.",
+    "company_name_zh": "思海基因集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 51711000,
+     "raw": "51,711"
+    },
+    "fair_value": {
+     "value": 27049000,
+     "raw": "27,049"
+    },
+    "unrealized_gain_loss": {
+     "value": -24662000,
+     "raw": "(24,662)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Taiyuan Therapeutics Group Co., Ltd.",
+    "company_name_zh": "泰源制药集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 51481000,
+     "raw": "51,481"
+    },
+    "fair_value": {
+     "value": 58796000,
+     "raw": "58,796"
+    },
+    "unrealized_gain_loss": {
+     "value": 7315000,
+     "raw": "7,315"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Tianxu Biotech Co., Ltd.",
+    "company_name_zh": "天旭生物科技有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 35682000,
+     "raw": "35,682"
+    },
+    "fair_value": {
+     "value": 13118000,
+     "raw": "13,118"
+    },
+    "unrealized_gain_loss": {
+     "value": -22564000,
+     "raw": "(22,564)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Yaoguang Biopharma Group Co., Ltd.",
+    "company_name_zh": "耀光生物医药集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 26694000,
+     "raw": "26,694"
+    },
+    "fair_value": {
+     "value": 26694000,
+     "raw": "26,694"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Yaoguang Genomics Holdings Co., Ltd.",
+    "company_name_zh": "耀光基因控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 52383000,
+     "raw": "52,383"
+    },
+    "fair_value": {
+     "value": 50934000,
+     "raw": "50,934"
+    },
+    "unrealized_gain_loss": {
+     "value": -1449000,
+     "raw": "(1,449)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Yichen Biopharma Co., Ltd.",
+    "company_name_zh": "屹辰生物医药有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 86798000,
+     "raw": "86,798"
+    },
+    "fair_value": {
+     "value": 67982000,
+     "raw": "67,982"
+    },
+    "unrealized_gain_loss": {
+     "value": -18816000,
+     "raw": "(18,816)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Yichen Therapeutics Co., Ltd.",
+    "company_name_zh": "屹辰制药有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 103688000,
+     "raw": "103,688"
+    },
+    "fair_value": {
+     "value": 67981000,
+     "raw": "67,981"
+    },
+    "unrealized_gain_loss": {
+     "value": -35707000,
+     "raw": "(35,707)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Yunhe Biotech Group Co., Ltd.",
+    "company_name_zh": "韵和生物科技集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 45707000,
+     "raw": "45,707"
+    },
+    "fair_value": {
+     "value": 44126000,
+     "raw": "44,126"
+    },
+    "unrealized_gain_loss": {
+     "value": -1581000,
+     "raw": "(1,581)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Zeyu Biotech Co., Ltd.",
+    "company_name_zh": "泽宇生物科技有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 4186000,
+     "raw": "4,186"
+    },
+    "fair_value": {
+     "value": 6940000,
+     "raw": "6,940"
+    },
+    "unrealized_gain_loss": {
+     "value": 2754000,
+     "raw": "2,754"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Boyan Solar Co., Ltd.",
+    "company_name_zh": "博衍光伏有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 22666000,
+     "raw": "22,666"
+    },
+    "fair_value": {
+     "value": 33265000,
+     "raw": "33,265"
+    },
+    "unrealized_gain_loss": {
+     "value": 10599000,
+     "raw": "10,599"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Chengfeng Battery Group Co., Ltd.",
+    "company_name_zh": "承锋电池集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 88405000,
+     "raw": "88,405"
+    },
+    "fair_value": {
+     "value": 63511000,
+     "raw": "63,511"
+    },
+    "unrealized_gain_loss": {
+     "value": -24894000,
+     "raw": "(24,894)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Dongxuan Energy Storage Co., Ltd.",
+    "company_name_zh": "东轩储能有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 12364000,
+     "raw": "12,364"
+    },
+    "fair_value": {
+     "value": 45612000,
+     "raw": "45,612"
+    },
+    "unrealized_gain_loss": {
+     "value": 33248000,
+     "raw": "33,248"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Dongxuan New Energy Group Co., Ltd.",
+    "company_name_zh": "东轩新能源集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 72738000,
+     "raw": "72,738"
+    },
+    "fair_value": {
+     "value": 67829000,
+     "raw": "67,829"
+    },
+    "unrealized_gain_loss": {
+     "value": -4909000,
+     "raw": "(4,909)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Enxi Battery Holdings Co., Ltd.",
+    "company_name_zh": "恩熙电池控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 8216000,
+     "raw": "8,216"
+    },
+    "fair_value": {
+     "value": 7800000,
+     "raw": "7,800"
+    },
+    "unrealized_gain_loss": {
+     "value": -416000,
+     "raw": "(416)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Enxi Energy Storage Group Co., Ltd.",
+    "company_name_zh": "恩熙储能集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 75830000,
+     "raw": "75,830"
+    },
+    "fair_value": {
+     "value": 103070000,
+     "raw": "103,070"
+    },
+    "unrealized_gain_loss": {
+     "value": 27240000,
+     "raw": "27,240"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Enxi Energy Storage Holdings Co., Ltd.",
+    "company_name_zh": "恩熙储能控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 24208000,
+     "raw": "24,208"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -24208000,
+     "raw": "(24,208)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Fengrui Battery Holdings Co., Ltd.",
+    "company_name_zh": "峰锐电池控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 67616000,
+     "raw": "67,616"
+    },
+    "fair_value": {
+     "value": 53273000,
+     "raw": "53,273"
+    },
+    "unrealized_gain_loss": {
+     "value": -14343000,
+     "raw": "(14,343)"
+    },
+    "source": {
+     "page": 2
+    }
+   },
+   {
+    "company_name": "Fengrui Solar Group Co., Ltd.",
+    "company_name_zh": "峰锐光伏集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 16480000,
+     "raw": "16,480"
+    },
+    "fair_value": {
+     "value": 25544000,
+     "raw": "25,544"
+    },
+    "unrealized_gain_loss": {
+     "value": 9064000,
+     "raw": "9,064"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Guanlan Energy Storage Holdings Co., Ltd.",
+    "company_name_zh": "观澜储能控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 38739000,
+     "raw": "38,739"
+    },
+    "fair_value": {
+     "value": 47483000,
+     "raw": "47,483"
+    },
+    "unrealized_gain_loss": {
+     "value": 8744000,
+     "raw": "8,744"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Guanlan Solar Group Co., Ltd.",
+    "company_name_zh": "观澜光伏集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 8196000,
+     "raw": "8,196"
+    },
+    "fair_value": {
+     "value": 8596000,
+     "raw": "8,596"
+    },
+    "unrealized_gain_loss": {
+     "value": 400000,
+     "raw": "400"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Jinglan Energy Storage Holdings Co., Ltd.",
+    "company_name_zh": "璟澜储能控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 98196000,
+     "raw": "98,196"
+    },
+    "fair_value": {
+     "value": 87298000,
+     "raw": "87,298"
+    },
+    "unrealized_gain_loss": {
+     "value": -10898000,
+     "raw": "(10,898)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Kaiwei Battery Co., Ltd.",
+    "company_name_zh": "凯威电池有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 15642000,
+     "raw": "15,642"
+    },
+    "fair_value": {
+     "value": 29159000,
+     "raw": "29,159"
+    },
+    "unrealized_gain_loss": {
+     "value": 13517000,
+     "raw": "13,517"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Kaiwei New Energy Group Co., Ltd.",
+    "company_name_zh": "凯威新能源集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 189196000,
+     "raw": "189,196"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -189196000,
+     "raw": "(189,196)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Linyuan Battery Holdings Co., Ltd.",
+    "company_name_zh": "霖源电池控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 8451000,
+     "raw": "8,451"
+    },
+    "fair_value": {
+     "value": 7969000,
+     "raw": "7,969"
+    },
+    "unrealized_gain_loss": {
+     "value": -482000,
+     "raw": "(482)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Linyuan New Energy Co., Ltd.",
+    "company_name_zh": "霖源新能源有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 17198000,
+     "raw": "17,198"
+    },
+    "fair_value": {
+     "value": 14445000,
+     "raw": "14,445"
+    },
+    "unrealized_gain_loss": {
+     "value": -2753000,
+     "raw": "(2,753)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Mingzhe New Energy Group Co., Ltd.",
+    "company_name_zh": "明喆新能源集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 44524000,
+     "raw": "44,524"
+    },
+    "fair_value": {
+     "value": 55444000,
+     "raw": "55,444"
+    },
+    "unrealized_gain_loss": {
+     "value": 10920000,
+     "raw": "10,920"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Qingzhuo Battery Group Co., Ltd.",
+    "company_name_zh": "清卓电池集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 22228000,
+     "raw": "22,228"
+    },
+    "fair_value": {
+     "value": 101863000,
+     "raw": "101,863"
+    },
+    "unrealized_gain_loss": {
+     "value": 79635000,
+     "raw": "79,635"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Ruoshan Battery Holdings Co., Ltd.",
+    "company_name_zh": "若杉电池控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 53076000,
+     "raw": "53,076"
+    },
+    "fair_value": {
+     "value": 116420000,
+     "raw": "116,420"
+    },
+    "unrealized_gain_loss": {
+     "value": 63344000,
+     "raw": "63,344"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Ruoshan Solar Holdings Co., Ltd.",
+    "company_name_zh": "若杉光伏控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 114771000,
+     "raw": "114,771"
+    },
+    "fair_value": {
+     "value": 85921000,
+     "raw": "85,921"
+    },
+    "unrealized_gain_loss": {
+     "value": -28850000,
+     "raw": "(28,850)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Shuhang Solar Co., Ltd.",
+    "company_name_zh": "舒航光伏有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 48975000,
+     "raw": "48,975"
+    },
+    "fair_value": {
+     "value": 58629000,
+     "raw": "58,629"
+    },
+    "unrealized_gain_loss": {
+     "value": 9654000,
+     "raw": "9,654"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Tianxu Solar Group Co., Ltd.",
+    "company_name_zh": "天旭光伏集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 78540000,
+     "raw": "78,540"
+    },
+    "fair_value": {
+     "value": 119711000,
+     "raw": "119,711"
+    },
+    "unrealized_gain_loss": {
+     "value": 41171000,
+     "raw": "41,171"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Wenjun New Energy Holdings Co., Ltd.",
+    "company_name_zh": "文骏新能源控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 117197000,
+     "raw": "117,197"
+    },
+    "fair_value": {
+     "value": 55192000,
+     "raw": "55,192"
+    },
+    "unrealized_gain_loss": {
+     "value": -62005000,
+     "raw": "(62,005)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Xiangrui Energy Storage Group Co., Ltd.",
+    "company_name_zh": "祥睿储能集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 40894000,
+     "raw": "40,894"
+    },
+    "fair_value": {
+     "value": 29394000,
+     "raw": "29,394"
+    },
+    "unrealized_gain_loss": {
+     "value": -11500000,
+     "raw": "(11,500)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Yuncheng Energy Storage Co., Ltd.",
+    "company_name_zh": "云澄储能有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 38594000,
+     "raw": "38,594"
+    },
+    "fair_value": {
+     "value": 74088000,
+     "raw": "74,088"
+    },
+    "unrealized_gain_loss": {
+     "value": 35494000,
+     "raw": "35,494"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Yunhe Solar Holdings Co., Ltd.",
+    "company_name_zh": "韵和光伏控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 66216000,
+     "raw": "66,216"
+    },
+    "fair_value": {
+     "value": 36615000,
+     "raw": "36,615"
+    },
+    "unrealized_gain_loss": {
+     "value": -29601000,
+     "raw": "(29,601)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Dingshi Robotics Group Co., Ltd.",
+    "company_name_zh": "鼎石机器人集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 15610000,
+     "raw": "15,610"
+    },
+    "fair_value": {
+     "value": 21127000,
+     "raw": "21,127"
+    },
+    "unrealized_gain_loss": {
+     "value": 5517000,
+     "raw": "5,517"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Enxi Automation Co., Ltd.",
+    "company_name_zh": "恩熙自动化有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 93657000,
+     "raw": "93,657"
+    },
+    "fair_value": {
+     "value": 96228000,
+     "raw": "96,228"
+    },
+    "unrealized_gain_loss": {
+     "value": 2571000,
+     "raw": "2,571"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Enxi Automation Holdings Co., Ltd.",
+    "company_name_zh": "恩熙自动化控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 51050000,
+     "raw": "51,050"
+    },
+    "fair_value": {
+     "value": 22184000,
+     "raw": "22,184"
+    },
+    "unrealized_gain_loss": {
+     "value": -28866000,
+     "raw": "(28,866)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Enxi Precision Machinery Group Co., Ltd.",
+    "company_name_zh": "恩熙精密机械集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 18313000,
+     "raw": "18,313"
+    },
+    "fair_value": {
+     "value": 10598000,
+     "raw": "10,598"
+    },
+    "unrealized_gain_loss": {
+     "value": -7715000,
+     "raw": "(7,715)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Enxi Robotics Group Co., Ltd.",
+    "company_name_zh": "恩熙机器人集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 122202000,
+     "raw": "122,202"
+    },
+    "fair_value": {
+     "value": 110511000,
+     "raw": "110,511"
+    },
+    "unrealized_gain_loss": {
+     "value": -11691000,
+     "raw": "(11,691)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Fuyao Precision Machinery Co., Ltd.",
+    "company_name_zh": "福曜精密机械有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 34356000,
+     "raw": "34,356"
+    },
+    "fair_value": {
+     "value": 36985000,
+     "raw": "36,985"
+    },
+    "unrealized_gain_loss": {
+     "value": 2629000,
+     "raw": "2,629"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Fuyao Robotics Holdings Co., Ltd.",
+    "company_name_zh": "福曜机器人控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 55551000,
+     "raw": "55,551"
+    },
+    "fair_value": {
+     "value": 43339000,
+     "raw": "43,339"
+    },
+    "unrealized_gain_loss": {
+     "value": -12212000,
+     "raw": "(12,212)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Guanlan Robotics Holdings Co., Ltd.",
+    "company_name_zh": "观澜机器人控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 13068000,
+     "raw": "13,068"
+    },
+    "fair_value": {
+     "value": 24675000,
+     "raw": "24,675"
+    },
+    "unrealized_gain_loss": {
+     "value": 11607000,
+     "raw": "11,607"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Hanqi Automation Group Co., Ltd.",
+    "company_name_zh": "瀚启自动化集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 8430000,
+     "raw": "8,430"
+    },
+    "fair_value": {
+     "value": 6572000,
+     "raw": "6,572"
+    },
+    "unrealized_gain_loss": {
+     "value": -1858000,
+     "raw": "(1,858)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Haoran Precision Machinery Holdings Co., Ltd.",
+    "company_name_zh": "皓然精密机械控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 157400000,
+     "raw": "157,400"
+    },
+    "fair_value": {
+     "value": 128796000,
+     "raw": "128,796"
+    },
+    "unrealized_gain_loss": {
+     "value": -28604000,
+     "raw": "(28,604)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Haoran Robotics Co., Ltd.",
+    "company_name_zh": "皓然机器人有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 17696000,
+     "raw": "17,696"
+    },
+    "fair_value": {
+     "value": 40341000,
+     "raw": "40,341"
+    },
+    "unrealized_gain_loss": {
+     "value": 22645000,
+     "raw": "22,645"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Lanxu Automation Holdings Co., Ltd.",
+    "company_name_zh": "岚旭自动化控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 15231000,
+     "raw": "15,231"
+    },
+    "fair_value": {
+     "value": 41716000,
+     "raw": "41,716"
+    },
+    "unrealized_gain_loss": {
+     "value": 26485000,
+     "raw": "26,485"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Mingzhe Robotics Holdings Co., Ltd.",
+    "company_name_zh": "明喆机器人控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 98768000,
+     "raw": "98,768"
+    },
+    "fair_value": {
+     "value": 500532000,
+     "raw": "500,532"
+    },
+    "unrealized_gain_loss": {
+     "value": 401764000,
+     "raw": "401,764"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Nuoda Automation Holdings Co., Ltd.",
+    "company_name_zh": "诺达自动化控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 26735000,
+     "raw": "26,735"
+    },
+    "fair_value": {
+     "value": 14165000,
+     "raw": "14,165"
+    },
+    "unrealized_gain_loss": {
+     "value": -12570000,
+     "raw": "(12,570)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Sihai Precision Machinery Group Co., Ltd.",
+    "company_name_zh": "思海精密机械集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 14421000,
+     "raw": "14,421"
+    },
+    "fair_value": {
+     "value": 17791000,
+     "raw": "17,791"
+    },
+    "unrealized_gain_loss": {
+     "value": 3370000,
+     "raw": "3,370"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Wenjun Intelligent Equipment Group Co., Ltd.",
+    "company_name_zh": "文骏智能装备集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 51026000,
+     "raw": "51,026"
+    },
+    "fair_value": {
+     "value": 111973000,
+     "raw": "111,973"
+    },
+    "unrealized_gain_loss": {
+     "value": 60947000,
+     "raw": "60,947"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Xinyao Precision Machinery Co., Ltd.",
+    "company_name_zh": "昕曜精密机械有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 13168000,
+     "raw": "13,168"
+    },
+    "fair_value": {
+     "value": 8729000,
+     "raw": "8,729"
+    },
+    "unrealized_gain_loss": {
+     "value": -4439000,
+     "raw": "(4,439)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Yaoguang Robotics Co., Ltd.",
+    "company_name_zh": "耀光机器人有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 240849000,
+     "raw": "240,849"
+    },
+    "fair_value": {
+     "value": 272609000,
+     "raw": "272,609"
+    },
+    "unrealized_gain_loss": {
+     "value": 31760000,
+     "raw": "31,760"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Zeyu Robotics Co., Ltd.",
+    "company_name_zh": "泽宇机器人有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 24165000,
+     "raw": "24,165"
+    },
+    "fair_value": {
+     "value": 23233000,
+     "raw": "23,233"
+    },
+    "unrealized_gain_loss": {
+     "value": -932000,
+     "raw": "(932)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Zhuoyue Robotics Group Co., Ltd.",
+    "company_name_zh": "卓越机器人集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 39117000,
+     "raw": "39,117"
+    },
+    "fair_value": {
+     "value": 39117000,
+     "raw": "39,117"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Boyan Cloud Group Co., Ltd.",
+    "company_name_zh": "博衍云计算集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 236103000,
+     "raw": "236,103"
+    },
+    "fair_value": {
+     "value": 417081000,
+     "raw": "417,081"
+    },
+    "unrealized_gain_loss": {
+     "value": 180978000,
+     "raw": "180,978"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Dongxuan Information Technology Holdings Co., Ltd.",
+    "company_name_zh": "东轩信息技术控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 68455000,
+     "raw": "68,455"
+    },
+    "fair_value": {
+     "value": 194160000,
+     "raw": "194,160"
+    },
+    "unrealized_gain_loss": {
+     "value": 125705000,
+     "raw": "125,705"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Enxi Data Group Co., Ltd.",
+    "company_name_zh": "恩熙数据集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 198041000,
+     "raw": "198,041"
+    },
+    "fair_value": {
+     "value": 157362000,
+     "raw": "157,362"
+    },
+    "unrealized_gain_loss": {
+     "value": -40679000,
+     "raw": "(40,679)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Fengrui Information Technology Holdings Co., Ltd.",
+    "company_name_zh": "峰锐信息技术控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 24894000,
+     "raw": "24,894"
+    },
+    "fair_value": {
+     "value": 22451000,
+     "raw": "22,451"
+    },
+    "unrealized_gain_loss": {
+     "value": -2443000,
+     "raw": "(2,443)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Guanlan Information Technology Holdings Co., Ltd.",
+    "company_name_zh": "观澜信息技术控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 184056000,
+     "raw": "184,056"
+    },
+    "fair_value": {
+     "value": 99823000,
+     "raw": "99,823"
+    },
+    "unrealized_gain_loss": {
+     "value": -84233000,
+     "raw": "(84,233)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Guanlan Software Co., Ltd.",
+    "company_name_zh": "观澜软件有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 29766000,
+     "raw": "29,766"
+    },
+    "fair_value": {
+     "value": 12729000,
+     "raw": "12,729"
+    },
+    "unrealized_gain_loss": {
+     "value": -17037000,
+     "raw": "(17,037)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Haoran Cloud Holdings Co., Ltd.",
+    "company_name_zh": "皓然云计算控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 37599000,
+     "raw": "37,599"
+    },
+    "fair_value": {
+     "value": 37599000,
+     "raw": "37,599"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Huaxu Cloud Co., Ltd.",
+    "company_name_zh": "华煦云计算有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 8079000,
+     "raw": "8,079"
+    },
+    "fair_value": {
+     "value": 9149000,
+     "raw": "9,149"
+    },
+    "unrealized_gain_loss": {
+     "value": 1070000,
+     "raw": "1,070"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Jinglan Information Technology Group Co., Ltd.",
+    "company_name_zh": "璟澜信息技术集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 15940000,
+     "raw": "15,940"
+    },
+    "fair_value": {
+     "value": 27251000,
+     "raw": "27,251"
+    },
+    "unrealized_gain_loss": {
+     "value": 11311000,
+     "raw": "11,311"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Kaiwei Data Holdings Co., Ltd.",
+    "company_name_zh": "凯威数据控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 26980000,
+     "raw": "26,980"
+    },
+    "fair_value": {
+     "value": 39972000,
+     "raw": "39,972"
+    },
+    "unrealized_gain_loss": {
+     "value": 12992000,
+     "raw": "12,992"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Mingzhe Data Holdings Co., Ltd.",
+    "company_name_zh": "明喆数据控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 13815000,
+     "raw": "13,815"
+    },
+    "fair_value": {
+     "value": 22367000,
+     "raw": "22,367"
+    },
+    "unrealized_gain_loss": {
+     "value": 8552000,
+     "raw": "8,552"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Pengzhi Information Technology Co., Ltd.",
+    "company_name_zh": "鹏智信息技术有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 103780000,
+     "raw": "103,780"
+    },
+    "fair_value": {
+     "value": 26012000,
+     "raw": "26,012"
+    },
+    "unrealized_gain_loss": {
+     "value": -77768000,
+     "raw": "(77,768)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Qiyuan Data Group Co., Ltd.",
+    "company_name_zh": "启元数据集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 40934000,
+     "raw": "40,934"
+    },
+    "fair_value": {
+     "value": 40934000,
+     "raw": "40,934"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Xinyao Cloud Group Co., Ltd.",
+    "company_name_zh": "昕曜云计算集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 29664000,
+     "raw": "29,664"
+    },
+    "fair_value": {
+     "value": 67287000,
+     "raw": "67,287"
+    },
+    "unrealized_gain_loss": {
+     "value": 37623000,
+     "raw": "37,623"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Xinyao Data Holdings Co., Ltd.",
+    "company_name_zh": "昕曜数据控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 9375000,
+     "raw": "9,375"
+    },
+    "fair_value": {
+     "value": 16537000,
+     "raw": "16,537"
+    },
+    "unrealized_gain_loss": {
+     "value": 7162000,
+     "raw": "7,162"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Yaoguang Data Holdings Co., Ltd.",
+    "company_name_zh": "耀光数据控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 4394000,
+     "raw": "4,394"
+    },
+    "fair_value": {
+     "value": 8549000,
+     "raw": "8,549"
+    },
+    "unrealized_gain_loss": {
+     "value": 4155000,
+     "raw": "4,155"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Yichen Information Technology Group Co., Ltd.",
+    "company_name_zh": "屹辰信息技术集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 55326000,
+     "raw": "55,326"
+    },
+    "fair_value": {
+     "value": 38227000,
+     "raw": "38,227"
+    },
+    "unrealized_gain_loss": {
+     "value": -17099000,
+     "raw": "(17,099)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Yuncheng Information Technology Group Co., Ltd.",
+    "company_name_zh": "云澄信息技术集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 71703000,
+     "raw": "71,703"
+    },
+    "fair_value": {
+     "value": 64584000,
+     "raw": "64,584"
+    },
+    "unrealized_gain_loss": {
+     "value": -7119000,
+     "raw": "(7,119)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Yuncheng Software Group Co., Ltd.",
+    "company_name_zh": "云澄软件集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 69404000,
+     "raw": "69,404"
+    },
+    "fair_value": {
+     "value": 82060000,
+     "raw": "82,060"
+    },
+    "unrealized_gain_loss": {
+     "value": 12656000,
+     "raw": "12,656"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Yunhe Data Holdings Co., Ltd.",
+    "company_name_zh": "韵和数据控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 18761000,
+     "raw": "18,761"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -18761000,
+     "raw": "(18,761)"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Zhenxi Cloud Holdings Co., Ltd.",
+    "company_name_zh": "臻熙云计算控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 86318000,
+     "raw": "86,318"
+    },
+    "fair_value": {
+     "value": 86318000,
+     "raw": "86,318"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 3
+    }
+   },
+   {
+    "company_name": "Bolin Retail Co., Ltd.",
+    "company_name_zh": "柏霖零售有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 47997000,
+     "raw": "47,997"
+    },
+    "fair_value": {
+     "value": 24816000,
+     "raw": "24,816"
+    },
+    "unrealized_gain_loss": {
+     "value": -23181000,
+     "raw": "(23,181)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cuiheng Brands Group Co., Ltd.",
+    "company_name_zh": "翠衡品牌集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 28807000,
+     "raw": "28,807"
+    },
+    "fair_value": {
+     "value": 61680000,
+     "raw": "61,680"
+    },
+    "unrealized_gain_loss": {
+     "value": 32873000,
+     "raw": "32,873"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cuiheng Home Furnishing Group Co., Ltd.",
+    "company_name_zh": "翠衡家居集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 18379000,
+     "raw": "18,379"
+    },
+    "fair_value": {
+     "value": 18379000,
+     "raw": "18,379"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Dingshi Home Furnishing Holdings Co., Ltd.",
+    "company_name_zh": "鼎石家居控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 162010000,
+     "raw": "162,010"
+    },
+    "fair_value": {
+     "value": 295512000,
+     "raw": "295,512"
+    },
+    "unrealized_gain_loss": {
+     "value": 133502000,
+     "raw": "133,502"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Guanlan Home Furnishing Group Co., Ltd.",
+    "company_name_zh": "观澜家居集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 53457000,
+     "raw": "53,457"
+    },
+    "fair_value": {
+     "value": 53457000,
+     "raw": "53,457"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Haoran Brands Group Co., Ltd.",
+    "company_name_zh": "皓然品牌集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 33651000,
+     "raw": "33,651"
+    },
+    "fair_value": {
+     "value": 27416000,
+     "raw": "27,416"
+    },
+    "unrealized_gain_loss": {
+     "value": -6235000,
+     "raw": "(6,235)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kunlun Brands Group Co., Ltd.",
+    "company_name_zh": "坤仑品牌集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 46417000,
+     "raw": "46,417"
+    },
+    "fair_value": {
+     "value": 71547000,
+     "raw": "71,547"
+    },
+    "unrealized_gain_loss": {
+     "value": 25130000,
+     "raw": "25,130"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Mingzhe Retail Co., Ltd.",
+    "company_name_zh": "明喆零售有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 76262000,
+     "raw": "76,262"
+    },
+    "fair_value": {
+     "value": 98238000,
+     "raw": "98,238"
+    },
+    "unrealized_gain_loss": {
+     "value": 21976000,
+     "raw": "21,976"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Qingzhuo Brands Holdings Co., Ltd.",
+    "company_name_zh": "清卓品牌控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 79268000,
+     "raw": "79,268"
+    },
+    "fair_value": {
+     "value": 38352000,
+     "raw": "38,352"
+    },
+    "unrealized_gain_loss": {
+     "value": -40916000,
+     "raw": "(40,916)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Qiyuan Retail Group Co., Ltd.",
+    "company_name_zh": "启元零售集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 42822000,
+     "raw": "42,822"
+    },
+    "fair_value": {
+     "value": 60225000,
+     "raw": "60,225"
+    },
+    "unrealized_gain_loss": {
+     "value": 17403000,
+     "raw": "17,403"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ruiyu Brands Co., Ltd.",
+    "company_name_zh": "瑞宇品牌有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 23465000,
+     "raw": "23,465"
+    },
+    "fair_value": {
+     "value": 11376000,
+     "raw": "11,376"
+    },
+    "unrealized_gain_loss": {
+     "value": -12089000,
+     "raw": "(12,089)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ruiyu Home Furnishing Group Co., Ltd.",
+    "company_name_zh": "瑞宇家居集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 4138000,
+     "raw": "4,138"
+    },
+    "fair_value": {
+     "value": 6676000,
+     "raw": "6,676"
+    },
+    "unrealized_gain_loss": {
+     "value": 2538000,
+     "raw": "2,538"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Shengtai Foods Co., Ltd.",
+    "company_name_zh": "晟泰食品有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 35729000,
+     "raw": "35,729"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -35729000,
+     "raw": "(35,729)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Sihai Foods Holdings Co., Ltd.",
+    "company_name_zh": "思海食品控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 65984000,
+     "raw": "65,984"
+    },
+    "fair_value": {
+     "value": 22053000,
+     "raw": "22,053"
+    },
+    "unrealized_gain_loss": {
+     "value": -43931000,
+     "raw": "(43,931)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Taiyuan Home Furnishing Holdings Co., Ltd.",
+    "company_name_zh": "泰源家居控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 117676000,
+     "raw": "117,676"
+    },
+    "fair_value": {
+     "value": 75567000,
+     "raw": "75,567"
+    },
+    "unrealized_gain_loss": {
+     "value": -42109000,
+     "raw": "(42,109)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Tianxu Brands Holdings Co., Ltd.",
+    "company_name_zh": "天旭品牌控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 17017000,
+     "raw": "17,017"
+    },
+    "fair_value": {
+     "value": 20443000,
+     "raw": "20,443"
+    },
+    "unrealized_gain_loss": {
+     "value": 3426000,
+     "raw": "3,426"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Wenjun Brands Group Co., Ltd.",
+    "company_name_zh": "文骏品牌集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 54911000,
+     "raw": "54,911"
+    },
+    "fair_value": {
+     "value": 100880000,
+     "raw": "100,880"
+    },
+    "unrealized_gain_loss": {
+     "value": 45969000,
+     "raw": "45,969"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Xiangrui Foods Holdings Co., Ltd.",
+    "company_name_zh": "祥睿食品控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 5819000,
+     "raw": "5,819"
+    },
+    "fair_value": {
+     "value": 7827000,
+     "raw": "7,827"
+    },
+    "unrealized_gain_loss": {
+     "value": 2008000,
+     "raw": "2,008"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Xinyao Brands Group Co., Ltd.",
+    "company_name_zh": "昕曜品牌集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 49888000,
+     "raw": "49,888"
+    },
+    "fair_value": {
+     "value": 32533000,
+     "raw": "32,533"
+    },
+    "unrealized_gain_loss": {
+     "value": -17355000,
+     "raw": "(17,355)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Xinyao Retail Holdings Co., Ltd.",
+    "company_name_zh": "昕曜零售控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 26282000,
+     "raw": "26,282"
+    },
+    "fair_value": {
+     "value": 164896000,
+     "raw": "164,896"
+    },
+    "unrealized_gain_loss": {
+     "value": 138614000,
+     "raw": "138,614"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yaoguang Home Furnishing Holdings Co., Ltd.",
+    "company_name_zh": "耀光家居控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 61818000,
+     "raw": "61,818"
+    },
+    "fair_value": {
+     "value": 93254000,
+     "raw": "93,254"
+    },
+    "unrealized_gain_loss": {
+     "value": 31436000,
+     "raw": "31,436"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Zhuoyue Brands Group Co., Ltd.",
+    "company_name_zh": "卓越品牌集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 15302000,
+     "raw": "15,302"
+    },
+    "fair_value": {
+     "value": 10936000,
+     "raw": "10,936"
+    },
+    "unrealized_gain_loss": {
+     "value": -4366000,
+     "raw": "(4,366)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bolin Diagnostics Co., Ltd.",
+    "company_name_zh": "柏霖诊断有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 22775000,
+     "raw": "22,775"
+    },
+    "fair_value": {
+     "value": 29709000,
+     "raw": "29,709"
+    },
+    "unrealized_gain_loss": {
+     "value": 6934000,
+     "raw": "6,934"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Enxi Diagnostics Co., Ltd.",
+    "company_name_zh": "恩熙诊断有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 38521000,
+     "raw": "38,521"
+    },
+    "fair_value": {
+     "value": 75489000,
+     "raw": "75,489"
+    },
+    "unrealized_gain_loss": {
+     "value": 36968000,
+     "raw": "36,968"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Hanqi Surgical Co., Ltd.",
+    "company_name_zh": "瀚启手术有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 10380000,
+     "raw": "10,380"
+    },
+    "fair_value": {
+     "value": 11308000,
+     "raw": "11,308"
+    },
+    "unrealized_gain_loss": {
+     "value": 928000,
+     "raw": "928"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kunlun Diagnostics Holdings Co., Ltd.",
+    "company_name_zh": "坤仑诊断控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 11284000,
+     "raw": "11,284"
+    },
+    "fair_value": {
+     "value": 18181000,
+     "raw": "18,181"
+    },
+    "unrealized_gain_loss": {
+     "value": 6897000,
+     "raw": "6,897"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lanxu Medical Devices Co., Ltd.",
+    "company_name_zh": "岚旭医疗器械有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 38419000,
+     "raw": "38,419"
+    },
+    "fair_value": {
+     "value": 46480000,
+     "raw": "46,480"
+    },
+    "unrealized_gain_loss": {
+     "value": 8061000,
+     "raw": "8,061"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lanxu Surgical Group Co., Ltd.",
+    "company_name_zh": "岚旭手术集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 22640000,
+     "raw": "22,640"
+    },
+    "fair_value": {
+     "value": 36657000,
+     "raw": "36,657"
+    },
+    "unrealized_gain_loss": {
+     "value": 14017000,
+     "raw": "14,017"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Liangyi Diagnostics Group Co., Ltd.",
+    "company_name_zh": "梁谊诊断集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 32310000,
+     "raw": "32,310"
+    },
+    "fair_value": {
+     "value": 91933000,
+     "raw": "91,933"
+    },
+    "unrealized_gain_loss": {
+     "value": 59623000,
+     "raw": "59,623"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Linyuan Surgical Group Co., Ltd.",
+    "company_name_zh": "霖源手术集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 55205000,
+     "raw": "55,205"
+    },
+    "fair_value": {
+     "value": 163754000,
+     "raw": "163,754"
+    },
+    "unrealized_gain_loss": {
+     "value": 108549000,
+     "raw": "108,549"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Mingzhe Surgical Co., Ltd.",
+    "company_name_zh": "明喆手术有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 6098000,
+     "raw": "6,098"
+    },
+    "fair_value": {
+     "value": 13683000,
+     "raw": "13,683"
+    },
+    "unrealized_gain_loss": {
+     "value": 7585000,
+     "raw": "7,585"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Moyun Diagnostics Group Co., Ltd.",
+    "company_name_zh": "墨筠诊断集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 33953000,
+     "raw": "33,953"
+    },
+    "fair_value": {
+     "value": 22148000,
+     "raw": "22,148"
+    },
+    "unrealized_gain_loss": {
+     "value": -11805000,
+     "raw": "(11,805)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Moyun Surgical Group Co., Ltd.",
+    "company_name_zh": "墨筠手术集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 11346000,
+     "raw": "11,346"
+    },
+    "fair_value": {
+     "value": 7585000,
+     "raw": "7,585"
+    },
+    "unrealized_gain_loss": {
+     "value": -3761000,
+     "raw": "(3,761)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Moyun Surgical Holdings Co., Ltd.",
+    "company_name_zh": "墨筠手术控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 160821000,
+     "raw": "160,821"
+    },
+    "fair_value": {
+     "value": 242620000,
+     "raw": "242,620"
+    },
+    "unrealized_gain_loss": {
+     "value": 81799000,
+     "raw": "81,799"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ruiyu Surgical Co., Ltd.",
+    "company_name_zh": "瑞宇手术有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 27199000,
+     "raw": "27,199"
+    },
+    "fair_value": {
+     "value": 37260000,
+     "raw": "37,260"
+    },
+    "unrealized_gain_loss": {
+     "value": 10061000,
+     "raw": "10,061"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Sihai Medical Devices Holdings Co., Ltd.",
+    "company_name_zh": "思海医疗器械控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 41810000,
+     "raw": "41,810"
+    },
+    "fair_value": {
+     "value": 22382000,
+     "raw": "22,382"
+    },
+    "unrealized_gain_loss": {
+     "value": -19428000,
+     "raw": "(19,428)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Sihai Surgical Holdings Co., Ltd.",
+    "company_name_zh": "思海手术控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 47262000,
+     "raw": "47,262"
+    },
+    "fair_value": {
+     "value": 60282000,
+     "raw": "60,282"
+    },
+    "unrealized_gain_loss": {
+     "value": 13020000,
+     "raw": "13,020"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Taiyuan Surgical Group Co., Ltd.",
+    "company_name_zh": "泰源手术集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 23865000,
+     "raw": "23,865"
+    },
+    "fair_value": {
+     "value": 68213000,
+     "raw": "68,213"
+    },
+    "unrealized_gain_loss": {
+     "value": 44348000,
+     "raw": "44,348"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Tianxu Diagnostics Group Co., Ltd.",
+    "company_name_zh": "天旭诊断集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 31439000,
+     "raw": "31,439"
+    },
+    "fair_value": {
+     "value": 25221000,
+     "raw": "25,221"
+    },
+    "unrealized_gain_loss": {
+     "value": -6218000,
+     "raw": "(6,218)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Tianxu Diagnostics Holdings Co., Ltd.",
+    "company_name_zh": "天旭诊断控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 30409000,
+     "raw": "30,409"
+    },
+    "fair_value": {
+     "value": 26187000,
+     "raw": "26,187"
+    },
+    "unrealized_gain_loss": {
+     "value": -4222000,
+     "raw": "(4,222)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Weiheng Diagnostics Holdings Co., Ltd.",
+    "company_name_zh": "维衡诊断控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 36703000,
+     "raw": "36,703"
+    },
+    "fair_value": {
+     "value": 31760000,
+     "raw": "31,760"
+    },
+    "unrealized_gain_loss": {
+     "value": -4943000,
+     "raw": "(4,943)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yuncheng Medical Devices Co., Ltd.",
+    "company_name_zh": "云澄医疗器械有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 40998000,
+     "raw": "40,998"
+    },
+    "fair_value": {
+     "value": 78766000,
+     "raw": "78,766"
+    },
+    "unrealized_gain_loss": {
+     "value": 37768000,
+     "raw": "37,768"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Yunhe Imaging Holdings Co., Ltd.",
+    "company_name_zh": "韵和影像控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 73778000,
+     "raw": "73,778"
+    },
+    "fair_value": {
+     "value": 73778000,
+     "raw": "73,778"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Zeyu Surgical Co., Ltd.",
+    "company_name_zh": "泽宇手术有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 19501000,
+     "raw": "19,501"
+    },
+    "fair_value": {
+     "value": 12369000,
+     "raw": "12,369"
+    },
+    "unrealized_gain_loss": {
+     "value": -7132000,
+     "raw": "(7,132)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Zhenxi Medical Devices Holdings Co., Ltd.",
+    "company_name_zh": "臻熙医疗器械控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 79822000,
+     "raw": "79,822"
+    },
+    "fair_value": {
+     "value": 79822000,
+     "raw": "79,822"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Zhenxi Surgical Group Co., Ltd.",
+    "company_name_zh": "臻熙手术集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 6344000,
+     "raw": "6,344"
+    },
+    "fair_value": {
+     "value": 9876000,
+     "raw": "9,876"
+    },
+    "unrealized_gain_loss": {
+     "value": 3532000,
+     "raw": "3,532"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Zhenxi Surgical Holdings Co., Ltd.",
+    "company_name_zh": "臻熙手术控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 36343000,
+     "raw": "36,343"
+    },
+    "fair_value": {
+     "value": 36343000,
+     "raw": "36,343"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Zhuoyue Diagnostics Co., Ltd.",
+    "company_name_zh": "卓越诊断有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 31812000,
+     "raw": "31,812"
+    },
+    "fair_value": {
+     "value": 54020000,
+     "raw": "54,020"
+    },
+    "unrealized_gain_loss": {
+     "value": 22208000,
+     "raw": "22,208"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Zhuoyue Diagnostics Group Co., Ltd.",
+    "company_name_zh": "卓越诊断集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 17892000,
+     "raw": "17,892"
+    },
+    "fair_value": {
+     "value": 23279000,
+     "raw": "23,279"
+    },
+    "unrealized_gain_loss": {
+     "value": 5387000,
+     "raw": "5,387"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bolin Advanced Ceramics Holdings Co., Ltd.",
+    "company_name_zh": "柏霖先进陶瓷控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 15350000,
+     "raw": "15,350"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -15350000,
+     "raw": "(15,350)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Chengfeng Specialty Chemicals Co., Ltd.",
+    "company_name_zh": "承锋特种化工有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 25365000,
+     "raw": "25,365"
+    },
+    "fair_value": {
+     "value": 21701000,
+     "raw": "21,701"
+    },
+    "unrealized_gain_loss": {
+     "value": -3664000,
+     "raw": "(3,664)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Cuiheng New Materials Co., Ltd.",
+    "company_name_zh": "翠衡新材料有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 57722000,
+     "raw": "57,722"
+    },
+    "fair_value": {
+     "value": 124304000,
+     "raw": "124,304"
+    },
+    "unrealized_gain_loss": {
+     "value": 66582000,
+     "raw": "66,582"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fengrui New Materials Co., Ltd.",
+    "company_name_zh": "峰锐新材料有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 8209000,
+     "raw": "8,209"
+    },
+    "fair_value": {
+     "value": 6172000,
+     "raw": "6,172"
+    },
+    "unrealized_gain_loss": {
+     "value": -2037000,
+     "raw": "(2,037)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Haoran Advanced Ceramics Holdings Co., Ltd.",
+    "company_name_zh": "皓然先进陶瓷控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 20220000,
+     "raw": "20,220"
+    },
+    "fair_value": {
+     "value": 12481000,
+     "raw": "12,481"
+    },
+    "unrealized_gain_loss": {
+     "value": -7739000,
+     "raw": "(7,739)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Haoran Composites Group Co., Ltd.",
+    "company_name_zh": "皓然复合材料集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 60445000,
+     "raw": "60,445"
+    },
+    "fair_value": {
+     "value": 128619000,
+     "raw": "128,619"
+    },
+    "unrealized_gain_loss": {
+     "value": 68174000,
+     "raw": "68,174"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lanxu Advanced Ceramics Co., Ltd.",
+    "company_name_zh": "岚旭先进陶瓷有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 143931000,
+     "raw": "143,931"
+    },
+    "fair_value": {
+     "value": 201811000,
+     "raw": "201,811"
+    },
+    "unrealized_gain_loss": {
+     "value": 57880000,
+     "raw": "57,880"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Lanxu Advanced Ceramics Group Co., Ltd.",
+    "company_name_zh": "岚旭先进陶瓷集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 23616000,
+     "raw": "23,616"
+    },
+    "fair_value": {
+     "value": 18810000,
+     "raw": "18,810"
+    },
+    "unrealized_gain_loss": {
+     "value": -4806000,
+     "raw": "(4,806)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Liangyi New Materials Group Co., Ltd.",
+    "company_name_zh": "梁谊新材料集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 18642000,
+     "raw": "18,642"
+    },
+    "fair_value": {
+     "value": 18642000,
+     "raw": "18,642"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Mingzhe New Materials Holdings Co., Ltd.",
+    "company_name_zh": "明喆新材料控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 45478000,
+     "raw": "45,478"
+    },
+    "fair_value": {
+     "value": 38304000,
+     "raw": "38,304"
+    },
+    "unrealized_gain_loss": {
+     "value": -7174000,
+     "raw": "(7,174)"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Qingzhuo Specialty Chemicals Group Co., Ltd.",
+    "company_name_zh": "清卓特种化工集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 25630000,
+     "raw": "25,630"
+    },
+    "fair_value": {
+     "value": 25630000,
+     "raw": "25,630"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Shengtai New Materials Holdings Co., Ltd.",
+    "company_name_zh": "晟泰新材料控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 46502000,
+     "raw": "46,502"
+    },
+    "fair_value": {
+     "value": 121483000,
+     "raw": "121,483"
+    },
+    "unrealized_gain_loss": {
+     "value": 74981000,
+     "raw": "74,981"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Wenjun Specialty Chemicals Co., Ltd.",
+    "company_name_zh": "文骏特种化工有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 89623000,
+     "raw": "89,623"
+    },
+    "fair_value": {
+     "value": 206506000,
+     "raw": "206,506"
+    },
+    "unrealized_gain_loss": {
+     "value": 116883000,
+     "raw": "116,883"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Xiangrui Composites Co., Ltd.",
+    "company_name_zh": "祥睿复合材料有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 8510000,
+     "raw": "8,510"
+    },
+    "fair_value": {
+     "value": 8510000,
+     "raw": "8,510"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Xinyao New Materials Holdings Co., Ltd.",
+    "company_name_zh": "昕曜新材料控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 58228000,
+     "raw": "58,228"
+    },
+    "fair_value": {
+     "value": 33786000,
+     "raw": "33,786"
+    },
+    "unrealized_gain_loss": {
+     "value": -24442000,
+     "raw": "(24,442)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yaoguang Specialty Chemicals Co., Ltd.",
+    "company_name_zh": "耀光特种化工有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 31011000,
+     "raw": "31,011"
+    },
+    "fair_value": {
+     "value": 42746000,
+     "raw": "42,746"
+    },
+    "unrealized_gain_loss": {
+     "value": 11735000,
+     "raw": "11,735"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yichen Advanced Ceramics Co., Ltd.",
+    "company_name_zh": "屹辰先进陶瓷有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 126401000,
+     "raw": "126,401"
+    },
+    "fair_value": {
+     "value": 155674000,
+     "raw": "155,674"
+    },
+    "unrealized_gain_loss": {
+     "value": 29273000,
+     "raw": "29,273"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yichen Advanced Ceramics Group Co., Ltd.",
+    "company_name_zh": "屹辰先进陶瓷集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 14612000,
+     "raw": "14,612"
+    },
+    "fair_value": {
+     "value": 22334000,
+     "raw": "22,334"
+    },
+    "unrealized_gain_loss": {
+     "value": 7722000,
+     "raw": "7,722"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yichen Advanced Ceramics Holdings Co., Ltd.",
+    "company_name_zh": "屹辰先进陶瓷控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 52087000,
+     "raw": "52,087"
+    },
+    "fair_value": {
+     "value": 22121000,
+     "raw": "22,121"
+    },
+    "unrealized_gain_loss": {
+     "value": -29966000,
+     "raw": "(29,966)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Zhenxi Composites Group Co., Ltd.",
+    "company_name_zh": "臻熙复合材料集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 88049000,
+     "raw": "88,049"
+    },
+    "fair_value": {
+     "value": 96677000,
+     "raw": "96,677"
+    },
+    "unrealized_gain_loss": {
+     "value": 8628000,
+     "raw": "8,628"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Zhenxi Composites Holdings Co., Ltd.",
+    "company_name_zh": "臻熙复合材料控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 111227000,
+     "raw": "111,227"
+    },
+    "fair_value": {
+     "value": 101164000,
+     "raw": "101,164"
+    },
+    "unrealized_gain_loss": {
+     "value": -10063000,
+     "raw": "(10,063)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Zhenxi New Materials Co., Ltd.",
+    "company_name_zh": "臻熙新材料有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 71470000,
+     "raw": "71,470"
+    },
+    "fair_value": {
+     "value": 71470000,
+     "raw": "71,470"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Zhuoyue Specialty Chemicals Group Co., Ltd.",
+    "company_name_zh": "卓越特种化工集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 10492000,
+     "raw": "10,492"
+    },
+    "fair_value": {
+     "value": 26728000,
+     "raw": "26,728"
+    },
+    "unrealized_gain_loss": {
+     "value": 16236000,
+     "raw": "16,236"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Anjie Credit Technology Group Co., Ltd.",
+    "company_name_zh": "安杰信用科技集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 53862000,
+     "raw": "53,862"
+    },
+    "fair_value": {
+     "value": 33268000,
+     "raw": "33,268"
+    },
+    "unrealized_gain_loss": {
+     "value": -20594000,
+     "raw": "(20,594)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Anjie Fintech Co., Ltd.",
+    "company_name_zh": "安杰金融科技有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 16487000,
+     "raw": "16,487"
+    },
+    "fair_value": {
+     "value": 24801000,
+     "raw": "24,801"
+    },
+    "unrealized_gain_loss": {
+     "value": 8314000,
+     "raw": "8,314"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Bolin Risk Management Group Co., Ltd.",
+    "company_name_zh": "柏霖风控集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 44451000,
+     "raw": "44,451"
+    },
+    "fair_value": {
+     "value": 74273000,
+     "raw": "74,273"
+    },
+    "unrealized_gain_loss": {
+     "value": 29822000,
+     "raw": "29,822"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Boyan Payment Holdings Co., Ltd.",
+    "company_name_zh": "博衍支付控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 60648000,
+     "raw": "60,648"
+    },
+    "fair_value": {
+     "value": 32071000,
+     "raw": "32,071"
+    },
+    "unrealized_gain_loss": {
+     "value": -28577000,
+     "raw": "(28,577)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Enxi Payment Group Co., Ltd.",
+    "company_name_zh": "恩熙支付集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 76830000,
+     "raw": "76,830"
+    },
+    "fair_value": {
+     "value": 169318000,
+     "raw": "169,318"
+    },
+    "unrealized_gain_loss": {
+     "value": 92488000,
+     "raw": "92,488"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Fuyao Risk Management Group Co., Ltd.",
+    "company_name_zh": "福曜风控集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 57328000,
+     "raw": "57,328"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -57328000,
+     "raw": "(57,328)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Hanqi Payment Group Co., Ltd.",
+    "company_name_zh": "瀚启支付集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 47201000,
+     "raw": "47,201"
+    },
+    "fair_value": {
+     "value": 51950000,
+     "raw": "51,950"
+    },
+    "unrealized_gain_loss": {
+     "value": 4749000,
+     "raw": "4,749"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Hanqi Payment Holdings Co., Ltd.",
+    "company_name_zh": "瀚启支付控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 55024000,
+     "raw": "55,024"
+    },
+    "fair_value": {
+     "value": 68612000,
+     "raw": "68,612"
+    },
+    "unrealized_gain_loss": {
+     "value": 13588000,
+     "raw": "13,588"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Jiaheng Credit Technology Holdings Co., Ltd.",
+    "company_name_zh": "嘉珩信用科技控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 15879000,
+     "raw": "15,879"
+    },
+    "fair_value": {
+     "value": 42542000,
+     "raw": "42,542"
+    },
+    "unrealized_gain_loss": {
+     "value": 26663000,
+     "raw": "26,663"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Jiaheng Payment Co., Ltd.",
+    "company_name_zh": "嘉珩支付有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 94064000,
+     "raw": "94,064"
+    },
+    "fair_value": {
+     "value": 83522000,
+     "raw": "83,522"
+    },
+    "unrealized_gain_loss": {
+     "value": -10542000,
+     "raw": "(10,542)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Jinglan Risk Management Co., Ltd.",
+    "company_name_zh": "璟澜风控有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 80261000,
+     "raw": "80,261"
+    },
+    "fair_value": {
+     "value": 31222000,
+     "raw": "31,222"
+    },
+    "unrealized_gain_loss": {
+     "value": -49039000,
+     "raw": "(49,039)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Kunlun Credit Technology Co., Ltd.",
+    "company_name_zh": "坤仑信用科技有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 42505000,
+     "raw": "42,505"
+    },
+    "fair_value": {
+     "value": 43657000,
+     "raw": "43,657"
+    },
+    "unrealized_gain_loss": {
+     "value": 1152000,
+     "raw": "1,152"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Kunlun Credit Technology Holdings Co., Ltd.",
+    "company_name_zh": "坤仑信用科技控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 113432000,
+     "raw": "113,432"
+    },
+    "fair_value": {
+     "value": 113572000,
+     "raw": "113,572"
+    },
+    "unrealized_gain_loss": {
+     "value": 140000,
+     "raw": "140"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Lanxu Payment Group Co., Ltd.",
+    "company_name_zh": "岚旭支付集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 25360000,
+     "raw": "25,360"
+    },
+    "fair_value": {
+     "value": 53753000,
+     "raw": "53,753"
+    },
+    "unrealized_gain_loss": {
+     "value": 28393000,
+     "raw": "28,393"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Lanxu Risk Management Group Co., Ltd.",
+    "company_name_zh": "岚旭风控集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 25110000,
+     "raw": "25,110"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -25110000,
+     "raw": "(25,110)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Liangyi Credit Technology Holdings Co., Ltd.",
+    "company_name_zh": "梁谊信用科技控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 34029000,
+     "raw": "34,029"
+    },
+    "fair_value": {
+     "value": 34936000,
+     "raw": "34,936"
+    },
+    "unrealized_gain_loss": {
+     "value": 907000,
+     "raw": "907"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Linyuan Payment Group Co., Ltd.",
+    "company_name_zh": "霖源支付集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 2908000,
+     "raw": "2,908"
+    },
+    "fair_value": {
+     "value": 7223000,
+     "raw": "7,223"
+    },
+    "unrealized_gain_loss": {
+     "value": 4315000,
+     "raw": "4,315"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Moyun Risk Management Co., Ltd.",
+    "company_name_zh": "墨筠风控有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 12443000,
+     "raw": "12,443"
+    },
+    "fair_value": {
+     "value": 18794000,
+     "raw": "18,794"
+    },
+    "unrealized_gain_loss": {
+     "value": 6351000,
+     "raw": "6,351"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Pengzhi Payment Group Co., Ltd.",
+    "company_name_zh": "鹏智支付集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 21735000,
+     "raw": "21,735"
+    },
+    "fair_value": {
+     "value": 30004000,
+     "raw": "30,004"
+    },
+    "unrealized_gain_loss": {
+     "value": 8269000,
+     "raw": "8,269"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Qiyuan Risk Management Group Co., Ltd.",
+    "company_name_zh": "启元风控集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 51396000,
+     "raw": "51,396"
+    },
+    "fair_value": {
+     "value": 105607000,
+     "raw": "105,607"
+    },
+    "unrealized_gain_loss": {
+     "value": 54211000,
+     "raw": "54,211"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ruiyu Fintech Co., Ltd.",
+    "company_name_zh": "瑞宇金融科技有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 27186000,
+     "raw": "27,186"
+    },
+    "fair_value": {
+     "value": 11132000,
+     "raw": "11,132"
+    },
+    "unrealized_gain_loss": {
+     "value": -16054000,
+     "raw": "(16,054)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Tianxu Credit Technology Group Co., Ltd.",
+    "company_name_zh": "天旭信用科技集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 62052000,
+     "raw": "62,052"
+    },
+    "fair_value": {
+     "value": 45386000,
+     "raw": "45,386"
+    },
+    "unrealized_gain_loss": {
+     "value": -16666000,
+     "raw": "(16,666)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Wenjun Fintech Holdings Co., Ltd.",
+    "company_name_zh": "文骏金融科技控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 85047000,
+     "raw": "85,047"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -85047000,
+     "raw": "(85,047)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Xiangrui Payment Co., Ltd.",
+    "company_name_zh": "祥睿支付有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 19779000,
+     "raw": "19,779"
+    },
+    "fair_value": {
+     "value": 7273000,
+     "raw": "7,273"
+    },
+    "unrealized_gain_loss": {
+     "value": -12506000,
+     "raw": "(12,506)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Xinyao Payment Group Co., Ltd.",
+    "company_name_zh": "昕曜支付集团有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 29001000,
+     "raw": "29,001"
+    },
+    "fair_value": {
+     "value": 54622000,
+     "raw": "54,622"
+    },
+    "unrealized_gain_loss": {
+     "value": 25621000,
+     "raw": "25,621"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yichen Credit Technology Holdings Co., Ltd.",
+    "company_name_zh": "屹辰信用科技控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 38701000,
+     "raw": "38,701"
+    },
+    "fair_value": {
+     "value": 21154000,
+     "raw": "21,154"
+    },
+    "unrealized_gain_loss": {
+     "value": -17547000,
+     "raw": "(17,547)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yichen Fintech Co., Ltd.",
+    "company_name_zh": "屹辰金融科技有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 21395000,
+     "raw": "21,395"
+    },
+    "fair_value": {
+     "value": 46954000,
+     "raw": "46,954"
+    },
+    "unrealized_gain_loss": {
+     "value": 25559000,
+     "raw": "25,559"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Yichen Fintech Holdings Co., Ltd.",
+    "company_name_zh": "屹辰金融科技控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 140329000,
+     "raw": "140,329"
+    },
+    "fair_value": {
+     "value": 169027000,
+     "raw": "169,027"
+    },
+    "unrealized_gain_loss": {
+     "value": 28698000,
+     "raw": "28,698"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Zhuoyue Payment Co., Ltd.",
+    "company_name_zh": "卓越支付有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 28797000,
+     "raw": "28,797"
+    },
+    "fair_value": {
+     "value": 27574000,
+     "raw": "27,574"
+    },
+    "unrealized_gain_loss": {
+     "value": -1223000,
+     "raw": "(1,223)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Chengfeng Warehousing Co., Ltd.",
+    "company_name_zh": "承锋仓储有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 61668000,
+     "raw": "61,668"
+    },
+    "fair_value": {
+     "value": 66123000,
+     "raw": "66,123"
+    },
+    "unrealized_gain_loss": {
+     "value": 4455000,
+     "raw": "4,455"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Cuiheng Logistics Co., Ltd.",
+    "company_name_zh": "翠衡物流有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 19203000,
+     "raw": "19,203"
+    },
+    "fair_value": {
+     "value": 32899000,
+     "raw": "32,899"
+    },
+    "unrealized_gain_loss": {
+     "value": 13696000,
+     "raw": "13,696"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Cuiheng Supply Chain Group Co., Ltd.",
+    "company_name_zh": "翠衡供应链集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 35748000,
+     "raw": "35,748"
+    },
+    "fair_value": {
+     "value": 57785000,
+     "raw": "57,785"
+    },
+    "unrealized_gain_loss": {
+     "value": 22037000,
+     "raw": "22,037"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dongxuan Logistics Co., Ltd.",
+    "company_name_zh": "东轩物流有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 126809000,
+     "raw": "126,809"
+    },
+    "fair_value": {
+     "value": 384427000,
+     "raw": "384,427"
+    },
+    "unrealized_gain_loss": {
+     "value": 257618000,
+     "raw": "257,618"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dongxuan Logistics Holdings Co., Ltd.",
+    "company_name_zh": "东轩物流控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 15042000,
+     "raw": "15,042"
+    },
+    "fair_value": {
+     "value": 22163000,
+     "raw": "22,163"
+    },
+    "unrealized_gain_loss": {
+     "value": 7121000,
+     "raw": "7,121"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Dongxuan Warehousing Holdings Co., Ltd.",
+    "company_name_zh": "东轩仓储控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 19055000,
+     "raw": "19,055"
+    },
+    "fair_value": {
+     "value": 17257000,
+     "raw": "17,257"
+    },
+    "unrealized_gain_loss": {
+     "value": -1798000,
+     "raw": "(1,798)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Jiaheng Supply Chain Holdings Co., Ltd.",
+    "company_name_zh": "嘉珩供应链控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 48863000,
+     "raw": "48,863"
+    },
+    "fair_value": {
+     "value": 84091000,
+     "raw": "84,091"
+    },
+    "unrealized_gain_loss": {
+     "value": 35228000,
+     "raw": "35,228"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Liangyi Supply Chain Group Co., Ltd.",
+    "company_name_zh": "梁谊供应链集团有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 41435000,
+     "raw": "41,435"
+    },
+    "fair_value": {
+     "value": 43503000,
+     "raw": "43,503"
+    },
+    "unrealized_gain_loss": {
+     "value": 2068000,
+     "raw": "2,068"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Linyuan Cold Chain Group Co., Ltd.",
+    "company_name_zh": "霖源冷链集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 571665000,
+     "raw": "571,665"
+    },
+    "fair_value": {
+     "value": 571665000,
+     "raw": "571,665"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Linyuan Cold Chain Holdings Co., Ltd.",
+    "company_name_zh": "霖源冷链控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 171668000,
+     "raw": "171,668"
+    },
+    "fair_value": {
+     "value": 751907000,
+     "raw": "751,907"
+    },
+    "unrealized_gain_loss": {
+     "value": 580239000,
+     "raw": "580,239"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Nuoda Cold Chain Co., Ltd.",
+    "company_name_zh": "诺达冷链有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 50990000,
+     "raw": "50,990"
+    },
+    "fair_value": {
+     "value": 86808000,
+     "raw": "86,808"
+    },
+    "unrealized_gain_loss": {
+     "value": 35818000,
+     "raw": "35,818"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Pengzhi Supply Chain Group Co., Ltd.",
+    "company_name_zh": "鹏智供应链集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 34237000,
+     "raw": "34,237"
+    },
+    "fair_value": {
+     "value": 61578000,
+     "raw": "61,578"
+    },
+    "unrealized_gain_loss": {
+     "value": 27341000,
+     "raw": "27,341"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Ruoshan Warehousing Holdings Co., Ltd.",
+    "company_name_zh": "若杉仓储控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 52333000,
+     "raw": "52,333"
+    },
+    "fair_value": {
+     "value": 54103000,
+     "raw": "54,103"
+    },
+    "unrealized_gain_loss": {
+     "value": 1770000,
+     "raw": "1,770"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Shengtai Warehousing Holdings Co., Ltd.",
+    "company_name_zh": "晟泰仓储控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 5704000,
+     "raw": "5,704"
+    },
+    "fair_value": {
+     "value": 10595000,
+     "raw": "10,595"
+    },
+    "unrealized_gain_loss": {
+     "value": 4891000,
+     "raw": "4,891"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Shuhang Supply Chain Holdings Co., Ltd.",
+    "company_name_zh": "舒航供应链控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 90236000,
+     "raw": "90,236"
+    },
+    "fair_value": {
+     "value": 192893000,
+     "raw": "192,893"
+    },
+    "unrealized_gain_loss": {
+     "value": 102657000,
+     "raw": "102,657"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Shuhang Warehousing Group Co., Ltd.",
+    "company_name_zh": "舒航仓储集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 16496000,
+     "raw": "16,496"
+    },
+    "fair_value": {
+     "value": 33581000,
+     "raw": "33,581"
+    },
+    "unrealized_gain_loss": {
+     "value": 17085000,
+     "raw": "17,085"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Tianxu Supply Chain Group Co., Ltd.",
+    "company_name_zh": "天旭供应链集团有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 39176000,
+     "raw": "39,176"
+    },
+    "fair_value": {
+     "value": 26393000,
+     "raw": "26,393"
+    },
+    "unrealized_gain_loss": {
+     "value": -12783000,
+     "raw": "(12,783)"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Weiheng Cold Chain Co., Ltd.",
+    "company_name_zh": "维衡冷链有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 109578000,
+     "raw": "109,578"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -109578000,
+     "raw": "(109,578)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Xiangrui Logistics Holdings Co., Ltd.",
+    "company_name_zh": "祥睿物流控股有限公司",
+    "instrument_type": "Preferred shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 11567000,
+     "raw": "11,567"
+    },
+    "fair_value": {
+     "value": 6116000,
+     "raw": "6,116"
+    },
+    "unrealized_gain_loss": {
+     "value": -5451000,
+     "raw": "(5,451)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Zeyu Warehousing Holdings Co., Ltd.",
+    "company_name_zh": "泽宇仓储控股有限公司",
+    "instrument_type": "Convertible bonds",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 15146000,
+     "raw": "15,146"
+    },
+    "fair_value": {
+     "value": 13523000,
+     "raw": "13,523"
+    },
+    "unrealized_gain_loss": {
+     "value": -1623000,
+     "raw": "(1,623)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Zhenxi Warehousing Holdings Co., Ltd.",
+    "company_name_zh": "臻熙仓储控股有限公司",
+    "instrument_type": "Ordinary shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 117245000,
+     "raw": "117,245"
+    },
+    "fair_value": {
+     "value": 132373000,
+     "raw": "132,373"
+    },
+    "unrealized_gain_loss": {
+     "value": 15128000,
+     "raw": "15,128"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Linyuan Microelectronics Holdings Co., Ltd.",
+    "company_name_zh": "霖源微电子控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 13285000,
+     "raw": "13,285"
+    },
+    "fair_value": {
+     "value": 29908000,
+     "raw": "29,908"
+    },
+    "unrealized_gain_loss": {
+     "value": 16623000,
+     "raw": "16,623"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Nuoda Chip Design Co., Ltd.",
+    "company_name_zh": "诺达芯片设计有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 30829000,
+     "raw": "30,829"
+    },
+    "fair_value": {
+     "value": 62943000,
+     "raw": "62,943"
+    },
+    "unrealized_gain_loss": {
+     "value": 32114000,
+     "raw": "32,114"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Qingzhuo Chip Design Holdings Co., Ltd.",
+    "company_name_zh": "清卓芯片设计控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Semiconductors",
+    "total_cost": {
+     "value": 56773000,
+     "raw": "56,773"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -56773000,
+     "raw": "(56,773)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Guanlan Biotech Holdings Co., Ltd.",
+    "company_name_zh": "观澜生物科技控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 109775000,
+     "raw": "109,775"
+    },
+    "fair_value": {
+     "value": 155105000,
+     "raw": "155,105"
+    },
+    "unrealized_gain_loss": {
+     "value": 45330000,
+     "raw": "45,330"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Taiyuan Biotech Co., Ltd.",
+    "company_name_zh": "泰源生物科技有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Biopharma",
+    "total_cost": {
+     "value": 9275000,
+     "raw": "9,275"
+    },
+    "fair_value": {
+     "value": 5792000,
+     "raw": "5,792"
+    },
+    "unrealized_gain_loss": {
+     "value": -3483000,
+     "raw": "(3,483)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fuyao Solar Co., Ltd.",
+    "company_name_zh": "福曜光伏有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 29760000,
+     "raw": "29,760"
+    },
+    "fair_value": {
+     "value": 55492000,
+     "raw": "55,492"
+    },
+    "unrealized_gain_loss": {
+     "value": 25732000,
+     "raw": "25,732"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Zeyu Battery Co., Ltd.",
+    "company_name_zh": "泽宇电池有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "New energy",
+    "total_cost": {
+     "value": 36920000,
+     "raw": "36,920"
+    },
+    "fair_value": {
+     "value": 59818000,
+     "raw": "59,818"
+    },
+    "unrealized_gain_loss": {
+     "value": 22898000,
+     "raw": "22,898"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Chengfeng Precision Machinery Group Co., Ltd.",
+    "company_name_zh": "承锋精密机械集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 34394000,
+     "raw": "34,394"
+    },
+    "fair_value": {
+     "value": 45601000,
+     "raw": "45,601"
+    },
+    "unrealized_gain_loss": {
+     "value": 11207000,
+     "raw": "11,207"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Cuiheng Intelligent Equipment Co., Ltd.",
+    "company_name_zh": "翠衡智能装备有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 8576000,
+     "raw": "8,576"
+    },
+    "fair_value": {
+     "value": 7765000,
+     "raw": "7,765"
+    },
+    "unrealized_gain_loss": {
+     "value": -811000,
+     "raw": "(811)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Dingshi Robotics Holdings Co., Ltd.",
+    "company_name_zh": "鼎石机器人控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 104879000,
+     "raw": "104,879"
+    },
+    "fair_value": {
+     "value": 138334000,
+     "raw": "138,334"
+    },
+    "unrealized_gain_loss": {
+     "value": 33455000,
+     "raw": "33,455"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Qingzhuo Intelligent Equipment Holdings Co., Ltd.",
+    "company_name_zh": "清卓智能装备控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Advanced manufacturing",
+    "total_cost": {
+     "value": 35604000,
+     "raw": "35,604"
+    },
+    "fair_value": {
+     "value": 45019000,
+     "raw": "45,019"
+    },
+    "unrealized_gain_loss": {
+     "value": 9415000,
+     "raw": "9,415"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fuyao Information Technology Co., Ltd.",
+    "company_name_zh": "福曜信息技术有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 59898000,
+     "raw": "59,898"
+    },
+    "fair_value": {
+     "value": 90473000,
+     "raw": "90,473"
+    },
+    "unrealized_gain_loss": {
+     "value": 30575000,
+     "raw": "30,575"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Lanxu Cloud Co., Ltd.",
+    "company_name_zh": "岚旭云计算有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 42392000,
+     "raw": "42,392"
+    },
+    "fair_value": {
+     "value": 97014000,
+     "raw": "97,014"
+    },
+    "unrealized_gain_loss": {
+     "value": 54622000,
+     "raw": "54,622"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Xiangrui Information Technology Holdings Co., Ltd.",
+    "company_name_zh": "祥睿信息技术控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 46638000,
+     "raw": "46,638"
+    },
+    "fair_value": {
+     "value": 47764000,
+     "raw": "47,764"
+    },
+    "unrealized_gain_loss": {
+     "value": 1126000,
+     "raw": "1,126"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Yaoguang Data Group Co., Ltd.",
+    "company_name_zh": "耀光数据集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Enterprise services",
+    "total_cost": {
+     "value": 37532000,
+     "raw": "37,532"
+    },
+    "fair_value": {
+     "value": 98928000,
+     "raw": "98,928"
+    },
+    "unrealized_gain_loss": {
+     "value": 61396000,
+     "raw": "61,396"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Huaxu Foods Group Co., Ltd.",
+    "company_name_zh": "华煦食品集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 66066000,
+     "raw": "66,066"
+    },
+    "fair_value": {
+     "value": 72056000,
+     "raw": "72,056"
+    },
+    "unrealized_gain_loss": {
+     "value": 5990000,
+     "raw": "5,990"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Qingzhuo Home Furnishing Co., Ltd.",
+    "company_name_zh": "清卓家居有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 24799000,
+     "raw": "24,799"
+    },
+    "fair_value": {
+     "value": 44155000,
+     "raw": "44,155"
+    },
+    "unrealized_gain_loss": {
+     "value": 19356000,
+     "raw": "19,356"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Taiyuan Foods Co., Ltd.",
+    "company_name_zh": "泰源食品有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 44892000,
+     "raw": "44,892"
+    },
+    "fair_value": {
+     "value": 77163000,
+     "raw": "77,163"
+    },
+    "unrealized_gain_loss": {
+     "value": 32271000,
+     "raw": "32,271"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Zhenxi Brands Co., Ltd.",
+    "company_name_zh": "臻熙品牌有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Consumer",
+    "total_cost": {
+     "value": 59556000,
+     "raw": "59,556"
+    },
+    "fair_value": {
+     "value": 74997000,
+     "raw": "74,997"
+    },
+    "unrealized_gain_loss": {
+     "value": 15441000,
+     "raw": "15,441"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bolin Diagnostics Group Co., Ltd.",
+    "company_name_zh": "柏霖诊断集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 44824000,
+     "raw": "44,824"
+    },
+    "fair_value": {
+     "value": 97919000,
+     "raw": "97,919"
+    },
+    "unrealized_gain_loss": {
+     "value": 53095000,
+     "raw": "53,095"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bolin Surgical Co., Ltd.",
+    "company_name_zh": "柏霖手术有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 40750000,
+     "raw": "40,750"
+    },
+    "fair_value": {
+     "value": 0,
+     "raw": "-"
+    },
+    "unrealized_gain_loss": {
+     "value": -40750000,
+     "raw": "(40,750)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Cuiheng Diagnostics Co., Ltd.",
+    "company_name_zh": "翠衡诊断有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 232842000,
+     "raw": "232,842"
+    },
+    "fair_value": {
+     "value": 489107000,
+     "raw": "489,107"
+    },
+    "unrealized_gain_loss": {
+     "value": 256265000,
+     "raw": "256,265"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kunlun Surgical Holdings Co., Ltd.",
+    "company_name_zh": "坤仑手术控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 32072000,
+     "raw": "32,072"
+    },
+    "fair_value": {
+     "value": 59290000,
+     "raw": "59,290"
+    },
+    "unrealized_gain_loss": {
+     "value": 27218000,
+     "raw": "27,218"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Pengzhi Diagnostics Holdings Co., Ltd.",
+    "company_name_zh": "鹏智诊断控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 18277000,
+     "raw": "18,277"
+    },
+    "fair_value": {
+     "value": 25921000,
+     "raw": "25,921"
+    },
+    "unrealized_gain_loss": {
+     "value": 7644000,
+     "raw": "7,644"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Wenjun Medical Devices Holdings Co., Ltd.",
+    "company_name_zh": "文骏医疗器械控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 27876000,
+     "raw": "27,876"
+    },
+    "fair_value": {
+     "value": 32850000,
+     "raw": "32,850"
+    },
+    "unrealized_gain_loss": {
+     "value": 4974000,
+     "raw": "4,974"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Yuncheng Medical Devices Group Co., Ltd.",
+    "company_name_zh": "云澄医疗器械集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Medical devices",
+    "total_cost": {
+     "value": 15291000,
+     "raw": "15,291"
+    },
+    "fair_value": {
+     "value": 12772000,
+     "raw": "12,772"
+    },
+    "unrealized_gain_loss": {
+     "value": -2519000,
+     "raw": "(2,519)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Boyan Advanced Ceramics Group Co., Ltd.",
+    "company_name_zh": "博衍先进陶瓷集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 19338000,
+     "raw": "19,338"
+    },
+    "fair_value": {
+     "value": 45189000,
+     "raw": "45,189"
+    },
+    "unrealized_gain_loss": {
+     "value": 25851000,
+     "raw": "25,851"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Hanqi Specialty Chemicals Co., Ltd.",
+    "company_name_zh": "瀚启特种化工有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 66156000,
+     "raw": "66,156"
+    },
+    "fair_value": {
+     "value": 103218000,
+     "raw": "103,218"
+    },
+    "unrealized_gain_loss": {
+     "value": 37062000,
+     "raw": "37,062"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Linyuan Specialty Chemicals Holdings Co., Ltd.",
+    "company_name_zh": "霖源特种化工控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 68451000,
+     "raw": "68,451"
+    },
+    "fair_value": {
+     "value": 67579000,
+     "raw": "67,579"
+    },
+    "unrealized_gain_loss": {
+     "value": -872000,
+     "raw": "(872)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Taiyuan Advanced Ceramics Holdings Co., Ltd.",
+    "company_name_zh": "泰源先进陶瓷控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 107619000,
+     "raw": "107,619"
+    },
+    "fair_value": {
+     "value": 245154000,
+     "raw": "245,154"
+    },
+    "unrealized_gain_loss": {
+     "value": 137535000,
+     "raw": "137,535"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Wenjun Composites Co., Ltd.",
+    "company_name_zh": "文骏复合材料有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 12519000,
+     "raw": "12,519"
+    },
+    "fair_value": {
+     "value": 23436000,
+     "raw": "23,436"
+    },
+    "unrealized_gain_loss": {
+     "value": 10917000,
+     "raw": "10,917"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Yunhe Specialty Chemicals Holdings Co., Ltd.",
+    "company_name_zh": "韵和特种化工控股有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "New materials",
+    "total_cost": {
+     "value": 17600000,
+     "raw": "17,600"
+    },
+    "fair_value": {
+     "value": 43907000,
+     "raw": "43,907"
+    },
+    "unrealized_gain_loss": {
+     "value": 26307000,
+     "raw": "26,307"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Haoran Risk Management Group Co., Ltd.",
+    "company_name_zh": "皓然风控集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Fintech",
+    "total_cost": {
+     "value": 60023000,
+     "raw": "60,023"
+    },
+    "fair_value": {
+     "value": 103449000,
+     "raw": "103,449"
+    },
+    "unrealized_gain_loss": {
+     "value": 43426000,
+     "raw": "43,426"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Dongxuan Cold Chain Group Co., Ltd.",
+    "company_name_zh": "东轩冷链集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 88058000,
+     "raw": "88,058"
+    },
+    "fair_value": {
+     "value": 145698000,
+     "raw": "145,698"
+    },
+    "unrealized_gain_loss": {
+     "value": 57640000,
+     "raw": "57,640"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fengrui Supply Chain Group Co., Ltd.",
+    "company_name_zh": "峰锐供应链集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 28169000,
+     "raw": "28,169"
+    },
+    "fair_value": {
+     "value": 24070000,
+     "raw": "24,070"
+    },
+    "unrealized_gain_loss": {
+     "value": -4099000,
+     "raw": "(4,099)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kaiwei Supply Chain Group Co., Ltd.",
+    "company_name_zh": "凯威供应链集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 35051000,
+     "raw": "35,051"
+    },
+    "fair_value": {
+     "value": 35051000,
+     "raw": "35,051"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Qiyuan Supply Chain Group Co., Ltd.",
+    "company_name_zh": "启元供应链集团有限公司",
+    "instrument_type": "Listed shares",
+    "sector": "Logistics",
+    "total_cost": {
+     "value": 36962000,
+     "raw": "36,962"
+    },
+    "fair_value": {
+     "value": 44797000,
+     "raw": "44,797"
+    },
+    "unrealized_gain_loss": {
+     "value": 7835000,
+     "raw": "7,835"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bolin Venture Fund I, L.P.",
+    "company_name_zh": "柏霖创投基金一期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 29791000,
+     "raw": "29,791"
+    },
+    "fair_value": {
+     "value": 33000000,
+     "raw": "33,000"
+    },
+    "unrealized_gain_loss": {
+     "value": 3209000,
+     "raw": "3,209"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Chengfeng Innovation Fund III, L.P.",
+    "company_name_zh": "承锋创新基金三期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 103957000,
+     "raw": "103,957"
+    },
+    "fair_value": {
+     "value": 103957000,
+     "raw": "103,957"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Chengfeng Innovation Fund IV, L.P.",
+    "company_name_zh": "承锋创新基金四期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 50546000,
+     "raw": "50,546"
+    },
+    "fair_value": {
+     "value": 42088000,
+     "raw": "42,088"
+    },
+    "unrealized_gain_loss": {
+     "value": -8458000,
+     "raw": "(8,458)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Chengfeng Venture Fund V, L.P.",
+    "company_name_zh": "承锋创投基金五期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 29885000,
+     "raw": "29,885"
+    },
+    "fair_value": {
+     "value": 26541000,
+     "raw": "26,541"
+    },
+    "unrealized_gain_loss": {
+     "value": -3344000,
+     "raw": "(3,344)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Enxi Innovation Fund III, L.P.",
+    "company_name_zh": "恩熙创新基金三期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 70184000,
+     "raw": "70,184"
+    },
+    "fair_value": {
+     "value": 70184000,
+     "raw": "70,184"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fengrui Growth Fund III, L.P.",
+    "company_name_zh": "峰锐成长基金三期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 11656000,
+     "raw": "11,656"
+    },
+    "fair_value": {
+     "value": 9369000,
+     "raw": "9,369"
+    },
+    "unrealized_gain_loss": {
+     "value": -2287000,
+     "raw": "(2,287)"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fengrui Venture Fund I, L.P.",
+    "company_name_zh": "峰锐创投基金一期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 40675000,
+     "raw": "40,675"
+    },
+    "fair_value": {
+     "value": 42951000,
+     "raw": "42,951"
+    },
+    "unrealized_gain_loss": {
+     "value": 2276000,
+     "raw": "2,276"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fengrui Venture Fund V, L.P.",
+    "company_name_zh": "峰锐创投基金五期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 54602000,
+     "raw": "54,602"
+    },
+    "fair_value": {
+     "value": 54602000,
+     "raw": "54,602"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fuyao Growth Fund I, L.P.",
+    "company_name_zh": "福曜成长基金一期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 28419000,
+     "raw": "28,419"
+    },
+    "fair_value": {
+     "value": 36393000,
+     "raw": "36,393"
+    },
+    "unrealized_gain_loss": {
+     "value": 7974000,
+     "raw": "7,974"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fuyao Innovation Fund I, L.P.",
+    "company_name_zh": "福曜创新基金一期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 32128000,
+     "raw": "32,128"
+    },
+    "fair_value": {
+     "value": 33774000,
+     "raw": "33,774"
+    },
+    "unrealized_gain_loss": {
+     "value": 1646000,
+     "raw": "1,646"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Guanlan Industry Fund IV, L.P.",
+    "company_name_zh": "观澜产业基金四期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 74110000,
+     "raw": "74,110"
+    },
+    "fair_value": {
+     "value": 85377000,
+     "raw": "85,377"
+    },
+    "unrealized_gain_loss": {
+     "value": 11267000,
+     "raw": "11,267"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Haoran Growth Fund VI, L.P.",
+    "company_name_zh": "皓然成长基金六期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 13199000,
+     "raw": "13,199"
+    },
+    "fair_value": {
+     "value": 16301000,
+     "raw": "16,301"
+    },
+    "unrealized_gain_loss": {
+     "value": 3102000,
+     "raw": "3,102"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Jinglan Industry Fund VI, L.P.",
+    "company_name_zh": "璟澜产业基金六期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 13497000,
+     "raw": "13,497"
+    },
+    "fair_value": {
+     "value": 13790000,
+     "raw": "13,790"
+    },
+    "unrealized_gain_loss": {
+     "value": 293000,
+     "raw": "293"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Kunlun Growth Fund II, L.P.",
+    "company_name_zh": "坤仑成长基金二期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 18671000,
+     "raw": "18,671"
+    },
+    "fair_value": {
+     "value": 22677000,
+     "raw": "22,677"
+    },
+    "unrealized_gain_loss": {
+     "value": 4006000,
+     "raw": "4,006"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Lanxu Innovation Fund VIII, L.P.",
+    "company_name_zh": "岚旭创新基金八期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 66075000,
+     "raw": "66,075"
+    },
+    "fair_value": {
+     "value": 99734000,
+     "raw": "99,734"
+    },
+    "unrealized_gain_loss": {
+     "value": 33659000,
+     "raw": "33,659"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Liangyi Venture Fund I, L.P.",
+    "company_name_zh": "梁谊创投基金一期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 52556000,
+     "raw": "52,556"
+    },
+    "fair_value": {
+     "value": 74150000,
+     "raw": "74,150"
+    },
+    "unrealized_gain_loss": {
+     "value": 21594000,
+     "raw": "21,594"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Linyuan Innovation Fund VIII, L.P.",
+    "company_name_zh": "霖源创新基金八期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 21433000,
+     "raw": "21,433"
+    },
+    "fair_value": {
+     "value": 25519000,
+     "raw": "25,519"
+    },
+    "unrealized_gain_loss": {
+     "value": 4086000,
+     "raw": "4,086"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Nuoda Growth Fund V, L.P.",
+    "company_name_zh": "诺达成长基金五期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 21169000,
+     "raw": "21,169"
+    },
+    "fair_value": {
+     "value": 27785000,
+     "raw": "27,785"
+    },
+    "unrealized_gain_loss": {
+     "value": 6616000,
+     "raw": "6,616"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Nuoda Innovation Fund VIII, L.P.",
+    "company_name_zh": "诺达创新基金八期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 25359000,
+     "raw": "25,359"
+    },
+    "fair_value": {
+     "value": 23658000,
+     "raw": "23,658"
+    },
+    "unrealized_gain_loss": {
+     "value": -1701000,
+     "raw": "(1,701)"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ruoshan Growth Fund I, L.P.",
+    "company_name_zh": "若杉成长基金一期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 18566000,
+     "raw": "18,566"
+    },
+    "fair_value": {
+     "value": 25006000,
+     "raw": "25,006"
+    },
+    "unrealized_gain_loss": {
+     "value": 6440000,
+     "raw": "6,440"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Ruoshan Venture Fund VI, L.P.",
+    "company_name_zh": "若杉创投基金六期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 46481000,
+     "raw": "46,481"
+    },
+    "fair_value": {
+     "value": 47203000,
+     "raw": "47,203"
+    },
+    "unrealized_gain_loss": {
+     "value": 722000,
+     "raw": "722"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Shengtai Growth Fund VII, L.P.",
+    "company_name_zh": "晟泰成长基金七期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 133833000,
+     "raw": "133,833"
+    },
+    "fair_value": {
+     "value": 142808000,
+     "raw": "142,808"
+    },
+    "unrealized_gain_loss": {
+     "value": 8975000,
+     "raw": "8,975"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Shuhang Venture Fund VII, L.P.",
+    "company_name_zh": "舒航创投基金七期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 16715000,
+     "raw": "16,715"
+    },
+    "fair_value": {
+     "value": 20877000,
+     "raw": "20,877"
+    },
+    "unrealized_gain_loss": {
+     "value": 4162000,
+     "raw": "4,162"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Tianxu Industry Fund VII, L.P.",
+    "company_name_zh": "天旭产业基金七期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 23821000,
+     "raw": "23,821"
+    },
+    "fair_value": {
+     "value": 18163000,
+     "raw": "18,163"
+    },
+    "unrealized_gain_loss": {
+     "value": -5658000,
+     "raw": "(5,658)"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Weiheng Innovation Fund IV, L.P.",
+    "company_name_zh": "维衡创新基金四期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 11715000,
+     "raw": "11,715"
+    },
+    "fair_value": {
+     "value": 13976000,
+     "raw": "13,976"
+    },
+    "unrealized_gain_loss": {
+     "value": 2261000,
+     "raw": "2,261"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Wenjun Venture Fund V, L.P.",
+    "company_name_zh": "文骏创投基金五期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 15923000,
+     "raw": "15,923"
+    },
+    "fair_value": {
+     "value": 15918000,
+     "raw": "15,918"
+    },
+    "unrealized_gain_loss": {
+     "value": -5000,
+     "raw": "(5)"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Xiangrui Industry Fund III, L.P.",
+    "company_name_zh": "祥睿产业基金三期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 185163000,
+     "raw": "185,163"
+    },
+    "fair_value": {
+     "value": 185163000,
+     "raw": "185,163"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Xiangrui Industry Fund VI, L.P.",
+    "company_name_zh": "祥睿产业基金六期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 45792000,
+     "raw": "45,792"
+    },
+    "fair_value": {
+     "value": 45792000,
+     "raw": "45,792"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Yichen Industry Fund III, L.P.",
+    "company_name_zh": "屹辰产业基金三期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 46386000,
+     "raw": "46,386"
+    },
+    "fair_value": {
+     "value": 36982000,
+     "raw": "36,982"
+    },
+    "unrealized_gain_loss": {
+     "value": -9404000,
+     "raw": "(9,404)"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Yuncheng Growth Fund VIII, L.P.",
+    "company_name_zh": "云澄成长基金八期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 32626000,
+     "raw": "32,626"
+    },
+    "fair_value": {
+     "value": 26990000,
+     "raw": "26,990"
+    },
+    "unrealized_gain_loss": {
+     "value": -5636000,
+     "raw": "(5,636)"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Yunhe Innovation Fund VII, L.P.",
+    "company_name_zh": "韵和创新基金七期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 32542000,
+     "raw": "32,542"
+    },
+    "fair_value": {
+     "value": 36137000,
+     "raw": "36,137"
+    },
+    "unrealized_gain_loss": {
+     "value": 3595000,
+     "raw": "3,595"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Zhuoyue Growth Fund V, L.P.",
+    "company_name_zh": "卓越成长基金五期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 51216000,
+     "raw": "51,216"
+    },
+    "fair_value": {
+     "value": 51216000,
+     "raw": "51,216"
+    },
+    "unrealized_gain_loss": {
+     "value": 0,
+     "raw": "-"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Zhuoyue Venture Fund IV, L.P.",
+    "company_name_zh": "卓越创投基金四期（有限合伙）",
+    "instrument_type": "LP interest",
+    "sector": "Fund investments",
+    "total_cost": {
+     "value": 63183000,
+     "raw": "63,183"
+    },
+    "fair_value": {
+     "value": 88133000,
+     "raw": "88,133"
+    },
+    "unrealized_gain_loss": {
+     "value": 24950000,
+     "raw": "24,950"
+    },
+    "source": {
+     "page": 7
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "totalCost": {
+    "value": 16273852000,
+    "raw": "16,273,852"
+   },
+   "totalFairValue": {
+    "value": 20825776000,
+    "raw": "20,825,776"
+   },
+   "totalPartnersCapital": {
+    "value": 22228223000,
+    "raw": "22,228,223"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Tongshi Evergreen Growth Opportunities Fund (RMB), L.P.",
+  "general_partner": "Tongshi Capital Management Co., Ltd.",
+  "audit_firm": "Shengyi Hongtai CPAs LLP",
+  "accounting_method": "PRC CAS",
+  "fund_type": "Private Equity",
+  "period_end": "2025-09-30",
+  "total_partners_capital": 22228223000,
+  "total_investments_fair_value": 20825776000,
+  "geography": "China",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "cn-05-scan-long-listing",
+  "pdf": "cn-05-scan-long-listing.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py (dense_cn.py)",
+  "seed": 5004,
+  "dimensions": {
+   "style": "dense_cn",
+   "hierarchy": "listing_status",
+   "numfmt": "rmb_thousands",
+   "length": "long",
+   "fund_type": "evergreen",
+   "extras": "none",
+   "currency": "single",
+   "scanned": true,
+   "orientation_soi": "landscape",
+   "flags": [
+    "hairline",
+    "scan"
+   ]
+  },
+  "edge_case": "",
+  "units": 1000,
+  "units_label": "RMB'000",
+  "units_label_zh": "人民币千元",
+  "currency": "CNY",
+  "text_layer": false,
+  "page_count": 8,
+  "soi_page_count": 6,
+  "expected_row_count": 310,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector"
+  ],
+  "page_numbering": "1-based physical page index",
+  "soi_columns": 12,
+  "soi_body_font_pt": 6.2,
+  "soi_rows_per_page_max": 59,
+  "scan_dpi": 175,
+  "statements": {
+   "total_cost": 16273852000,
+   "total_fv": 20825776000,
+   "cash": 1250871000,
+   "assets": 22413662000,
+   "liab": 185439000,
+   "net_assets": 22228223000
+  },
+  "soi_group_subtotals": [
+   {
+    "group": "Unlisted equity investments",
+    "group_zh": "非上市股权投资",
+    "rows": 240,
+    "cost": 12988257000,
+    "fair_value": 16421828000,
+    "unrealized": 3433571000,
+    "pct_of_net_assets": 0.738783
+   },
+   {
+    "group": "Listed equity investments (lock-up)",
+    "group_zh": "上市股权投资（限售期内）",
+    "rows": 37,
+    "cost": 1803721000,
+    "fair_value": 2807734000,
+    "unrealized": 1004013000,
+    "pct_of_net_assets": 0.126314
+   },
+   {
+    "group": "Fund investments",
+    "group_zh": "基金投资",
+    "rows": 33,
+    "cost": 1481874000,
+    "fair_value": 1596214000,
+    "unrealized": 114340000,
+    "pct_of_net_assets": 0.07181
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Unlisted equity investments": {
+    "L1": 0,
+    "L2": 0,
+    "L3": 16421828000
+   },
+   "Listed equity investments (lock-up)": {
+    "L1": 0,
+    "L2": 2807734000,
+    "L3": 0
+   },
+   "Fund investments": {
+    "L1": 0,
+    "L2": 1159542000,
+    "L3": 436672000
+   }
+  },
+  "note_holding_levels": [
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L3",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L3",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L3",
+   "L2",
+   "L2",
+   "L3",
+   "L2",
+   "L3",
+   "L2",
+   "L3",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L2",
+   "L3",
+   "L2",
+   "L2",
+   "L2",
+   "L3",
+   "L3",
+   "L2",
+   "L2",
+   "L3",
+   "L2",
+   "L2"
+  ]
+ }
+}

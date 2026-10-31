@@ -1,0 +1,1167 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Bracken Advisory, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 46200000,
+     "raw": "46.2"
+    },
+    "fair_value": {
+     "value": 65000000,
+     "raw": "65.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Bracken Advisory, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 0,
+     "raw": "\u2014"
+    },
+    "fair_value": {
+     "value": 7500000,
+     "raw": "7.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fenwick Facilities Corp.",
+    "instrument_type": "Common stock",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 13500000,
+     "raw": "13.5"
+    },
+    "fair_value": {
+     "value": 12500000,
+     "raw": "12.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fenwick Facilities Corp.",
+    "instrument_type": "Membership units",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 22100000,
+     "raw": "22.1"
+    },
+    "fair_value": {
+     "value": 17000000,
+     "raw": "17.0"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fenwick Facilities Corp.",
+    "instrument_type": "Warrants",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1600000,
+     "raw": "1.6"
+    },
+    "fair_value": {
+     "value": 2400000,
+     "raw": "2.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Jessop Outsourcing Group, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 21400000,
+     "raw": "21.4"
+    },
+    "fair_value": {
+     "value": 28200000,
+     "raw": "28.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Jessop Outsourcing Group, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 31100000,
+     "raw": "31.1"
+    },
+    "fair_value": {
+     "value": 41300000,
+     "raw": "41.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Mereton Advisory Holdings, LLC",
+    "instrument_type": "Membership units",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 21500000,
+     "raw": "21.5"
+    },
+    "fair_value": {
+     "value": 16900000,
+     "raw": "16.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Mereton Advisory Holdings, LLC",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 17800000,
+     "raw": "17.8"
+    },
+    "fair_value": {
+     "value": 17900000,
+     "raw": "17.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Mereton Advisory Holdings, LLC",
+    "instrument_type": "Warrants",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2100000,
+     "raw": "2.1"
+    },
+    "fair_value": {
+     "value": 1900000,
+     "raw": "1.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pellam Advisory Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 3800000,
+     "raw": "3.8"
+    },
+    "fair_value": {
+     "value": 5800000,
+     "raw": "5.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Pellam Advisory Technologies, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Business services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 8800000,
+     "raw": "8.8"
+    },
+    "fair_value": {
+     "value": 9200000,
+     "raw": "9.2"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Valdane Foods, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 36700000,
+     "raw": "36.7"
+    },
+    "fair_value": {
+     "value": 54600000,
+     "raw": "54.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Valdane Foods, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 33900000,
+     "raw": "33.9"
+    },
+    "fair_value": {
+     "value": 35800000,
+     "raw": "35.8"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Vantry Brands, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Consumer products",
+    "geography": "United States",
+    "total_cost": {
+     "value": 58300000,
+     "raw": "58.3"
+    },
+    "fair_value": {
+     "value": 53900000,
+     "raw": "53.9"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ulverton Pipeline Corp.",
+    "instrument_type": "Preferred stock",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 44400000,
+     "raw": "44.4"
+    },
+    "fair_value": {
+     "value": 56100000,
+     "raw": "56.1"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Ulverton Pipeline Corp.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Energy services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 50400000,
+     "raw": "50.4"
+    },
+    "fair_value": {
+     "value": 48300000,
+     "raw": "48.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Corvane Capital Holdings, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 73900000,
+     "raw": "73.9"
+    },
+    "fair_value": {
+     "value": 78300000,
+     "raw": "78.3"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rosewick Payments Corp.",
+    "instrument_type": "Common stock",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 48300000,
+     "raw": "48.3"
+    },
+    "fair_value": {
+     "value": 20700000,
+     "raw": "20.7"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Zephra Underwriters Corp.",
+    "instrument_type": "Common stock",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 15900000,
+     "raw": "15.9"
+    },
+    "fair_value": {
+     "value": 7400000,
+     "raw": "7.4"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Zephra Underwriters Corp.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Financial services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 24100000,
+     "raw": "24.1"
+    },
+    "fair_value": {
+     "value": 25500000,
+     "raw": "25.5"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Greywell Therapy Corp.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Healthcare services",
+    "geography": "United States",
+    "total_cost": {
+     "value": 23400000,
+     "raw": "23.4"
+    },
+    "fair_value": {
+     "value": 21600000,
+     "raw": "21.6"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Halvard Components, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 22900000,
+     "raw": "22.9"
+    },
+    "fair_value": {
+     "value": 18300000,
+     "raw": "18.3"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Components, Inc.",
+    "instrument_type": "Membership units",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 52700000,
+     "raw": "52.7"
+    },
+    "fair_value": {
+     "value": 69000000,
+     "raw": "69.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Halvard Components, Inc.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Industrial manufacturing",
+    "geography": "United States",
+    "total_cost": {
+     "value": 36100000,
+     "raw": "36.1"
+    },
+    "fair_value": {
+     "value": 34900000,
+     "raw": "34.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Tamsin Cloud Technologies, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 18900000,
+     "raw": "18.9"
+    },
+    "fair_value": {
+     "value": 12300000,
+     "raw": "12.3"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Tamsin Cloud Technologies, Inc.",
+    "instrument_type": "Membership units",
+    "sector": "Software and technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 25800000,
+     "raw": "25.8"
+    },
+    "fair_value": {
+     "value": 29000000,
+     "raw": "29.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Lindqvist Freight Technologies, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 9900000,
+     "raw": "9.9"
+    },
+    "fair_value": {
+     "value": 15800000,
+     "raw": "15.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Lindqvist Freight Technologies, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 800000,
+     "raw": "0.8"
+    },
+    "fair_value": {
+     "value": 1800000,
+     "raw": "1.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Wexford Freight Group, Inc.",
+    "instrument_type": "Common stock",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 31000000,
+     "raw": "31.0"
+    },
+    "fair_value": {
+     "value": 58900000,
+     "raw": "58.9"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Wexford Freight Group, Inc.",
+    "instrument_type": "Preferred stock",
+    "sector": "Transportation and logistics",
+    "geography": "United States",
+    "total_cost": {
+     "value": 25000000,
+     "raw": "25.0"
+    },
+    "fair_value": {
+     "value": 34000000,
+     "raw": "34.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Alder Brands Ltda.",
+    "instrument_type": "Common stock",
+    "sector": "Consumer products",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 16200000,
+     "raw": "16.2"
+    },
+    "fair_value": {
+     "value": 34800000,
+     "raw": "34.8"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Alder Brands Ltda.",
+    "instrument_type": "Preferred stock",
+    "sector": "Consumer products",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 35100000,
+     "raw": "35.1"
+    },
+    "fair_value": {
+     "value": 34100000,
+     "raw": "34.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Alder Brands Ltda.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Consumer products",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 40000000,
+     "raw": "40.0"
+    },
+    "fair_value": {
+     "value": 36400000,
+     "raw": "36.4"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Everly Grid Ltda.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Energy services",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 215800000,
+     "raw": "215.8"
+    },
+    "fair_value": {
+     "value": 201000000,
+     "raw": "201.0"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Penhallow Clinics Ltda.",
+    "instrument_type": "Common stock",
+    "sector": "Healthcare services",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 35000000,
+     "raw": "35.0"
+    },
+    "fair_value": {
+     "value": 51100000,
+     "raw": "51.1"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Wexford Logistics Ltda.",
+    "instrument_type": "Membership units",
+    "sector": "Transportation and logistics",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 90300000,
+     "raw": "90.3"
+    },
+    "fair_value": {
+     "value": 87500000,
+     "raw": "87.5"
+    },
+    "source": {
+     "page": 5
+    }
+   },
+   {
+    "company_name": "Bexley Underwriters ULC",
+    "instrument_type": "Preferred stock",
+    "sector": "Financial services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 22200000,
+     "raw": "22.2"
+    },
+    "fair_value": {
+     "value": 3300000,
+     "raw": "3.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bexley Underwriters ULC",
+    "instrument_type": "Membership units",
+    "sector": "Financial services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 32800000,
+     "raw": "32.8"
+    },
+    "fair_value": {
+     "value": 34500000,
+     "raw": "34.5"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Bexley Underwriters ULC",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Financial services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 33700000,
+     "raw": "33.7"
+    },
+    "fair_value": {
+     "value": 31000000,
+     "raw": "31.0"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Embry Clinics ULC",
+    "instrument_type": "Common stock",
+    "sector": "Healthcare services",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 42600000,
+     "raw": "42.6"
+    },
+    "fair_value": {
+     "value": 18800000,
+     "raw": "18.8"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Greywell Cloud S.A.S.",
+    "instrument_type": "Common stock",
+    "sector": "Software and technology",
+    "geography": "France",
+    "total_cost": {
+     "value": 13900000,
+     "raw": "13.9"
+    },
+    "fair_value": {
+     "value": 12300000,
+     "raw": "12.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Greywell Cloud S.A.S.",
+    "instrument_type": "Preferred stock",
+    "sector": "Software and technology",
+    "geography": "France",
+    "total_cost": {
+     "value": 41300000,
+     "raw": "41.3"
+    },
+    "fair_value": {
+     "value": 43900000,
+     "raw": "43.9"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Norcastle Analytics S.A.S.",
+    "instrument_type": "Membership units",
+    "sector": "Software and technology",
+    "geography": "France",
+    "total_cost": {
+     "value": 132100000,
+     "raw": "132.1"
+    },
+    "fair_value": {
+     "value": 191300000,
+     "raw": "191.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Marlowe Facilities GmbH",
+    "instrument_type": "Membership units",
+    "sector": "Business services",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 24000000,
+     "raw": "24.0"
+    },
+    "fair_value": {
+     "value": 40900000,
+     "raw": "40.9"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Greywell Foods GmbH",
+    "instrument_type": "Common stock",
+    "sector": "Consumer products",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 17600000,
+     "raw": "17.6"
+    },
+    "fair_value": {
+     "value": 24300000,
+     "raw": "24.3"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Fenwick Precision GmbH",
+    "instrument_type": "Common stock",
+    "sector": "Industrial manufacturing",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 22200000,
+     "raw": "22.2"
+    },
+    "fair_value": {
+     "value": 25100000,
+     "raw": "25.1"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Dellwood Lending Pvt. Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Financial services",
+    "geography": "India",
+    "total_cost": {
+     "value": 7100000,
+     "raw": "7.1"
+    },
+    "fair_value": {
+     "value": 5500000,
+     "raw": "5.5"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Dellwood Lending Pvt. Ltd.",
+    "instrument_type": "Preferred stock",
+    "sector": "Financial services",
+    "geography": "India",
+    "total_cost": {
+     "value": 12200000,
+     "raw": "12.2"
+    },
+    "fair_value": {
+     "value": 12400000,
+     "raw": "12.4"
+    },
+    "source": {
+     "page": 6
+    }
+   },
+   {
+    "company_name": "Alder Precision Pte. Ltd.",
+    "instrument_type": "Subordinated notes",
+    "sector": "Industrial manufacturing",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 91800000,
+     "raw": "91.8"
+    },
+    "fair_value": {
+     "value": 95600000,
+     "raw": "95.6"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Garrow Fabrication Pte. Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Industrial manufacturing",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 44500000,
+     "raw": "44.5"
+    },
+    "fair_value": {
+     "value": 44400000,
+     "raw": "44.4"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Garrow Fabrication Pte. Ltd.",
+    "instrument_type": "Senior secured term loan",
+    "sector": "Industrial manufacturing",
+    "geography": "Singapore",
+    "total_cost": {
+     "value": 43000000,
+     "raw": "43.0"
+    },
+    "fair_value": {
+     "value": 45600000,
+     "raw": "45.6"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Cullen Tooling Ltd.",
+    "instrument_type": "Preferred stock",
+    "sector": "Industrial manufacturing",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 95400000,
+     "raw": "95.4"
+    },
+    "fair_value": {
+     "value": 173100000,
+     "raw": "173.1"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Fabrication Ltd.",
+    "instrument_type": "Common stock",
+    "sector": "Industrial manufacturing",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 34300000,
+     "raw": "34.3"
+    },
+    "fair_value": {
+     "value": 34200000,
+     "raw": "34.2"
+    },
+    "source": {
+     "page": 7
+    }
+   },
+   {
+    "company_name": "Orrin Fabrication Ltd.",
+    "instrument_type": "Membership units",
+    "sector": "Industrial manufacturing",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 85300000,
+     "raw": "85.3"
+    },
+    "fair_value": {
+     "value": 75400000,
+     "raw": "75.4"
+    },
+    "source": {
+     "page": 7
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "totalCost": {
+    "value": 2050700000,
+    "raw": "2,050.7"
+   },
+   "totalFairValue": {
+    "value": 2258300000,
+    "raw": "2,258.3"
+   },
+   "totalPartnersCapital": {
+    "value": 2361300000,
+    "raw": "2,361.3"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Mossgate Capital Partners VII, L.P.",
+  "general_partner": "Mossgate Capital GP VII, LLC",
+  "audit_firm": "Askew, Rane & Co. LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Private Equity",
+  "period_end": "2025-09-30",
+  "total_partners_capital": 2361300000,
+  "total_investments_fair_value": 2258300000,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "synth-05-boxed-buyout-geo_sector",
+  "pdf": "synth-05-boxed-buyout-geo_sector.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 4,
+  "dimensions": {
+   "style": "boxed_grid",
+   "hierarchy": "geo_sector",
+   "numfmt": "millions",
+   "length": "medium",
+   "fund_type": "buyout",
+   "extras": "multicurrency",
+   "scanned": false,
+   "orientation_soi": "landscape",
+   "flags": [
+    "multicurrency"
+   ]
+  },
+  "edge_case": "",
+  "units": 1000000,
+  "units_label": "millions",
+  "text_layer": true,
+  "page_count": 11,
+  "soi_page_count": 4,
+  "expected_row_count": 55,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector",
+   "geography"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 2050700000,
+   "total_fv": 2258300000,
+   "cash": 98800000,
+   "assets": 2389900000,
+   "liab": 28600000,
+   "pc": 2361300000,
+   "income": 60800000,
+   "exp": 64300000,
+   "nii": -3500000,
+   "R": 80300000,
+   "U": 263200000,
+   "ops": 340000000
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Business services",
+    "cost": 213900000,
+    "fair_value": 266500000,
+    "pct_of_partners_capital": 0.112862
+   },
+   {
+    "sector": "Consumer products",
+    "cost": 237800000,
+    "fair_value": 273900000,
+    "pct_of_partners_capital": 0.115995
+   },
+   {
+    "sector": "Energy services",
+    "cost": 310600000,
+    "fair_value": 305400000,
+    "pct_of_partners_capital": 0.129336
+   },
+   {
+    "sector": "Financial services",
+    "cost": 270200000,
+    "fair_value": 218600000,
+    "pct_of_partners_capital": 0.092576
+   },
+   {
+    "sector": "Healthcare services",
+    "cost": 101000000,
+    "fair_value": 91500000,
+    "pct_of_partners_capital": 0.03875
+   },
+   {
+    "sector": "Industrial manufacturing",
+    "cost": 528200000,
+    "fair_value": 615600000,
+    "pct_of_partners_capital": 0.260704
+   },
+   {
+    "sector": "Software and technology",
+    "cost": 232000000,
+    "fair_value": 288800000,
+    "pct_of_partners_capital": 0.122306
+   },
+   {
+    "sector": "Transportation and logistics",
+    "cost": 157000000,
+    "fair_value": 198000000,
+    "pct_of_partners_capital": 0.083852
+   }
+  ],
+  "fx": {
+   "EUR": {
+    "rate": 1.085,
+    "usd": 337800000,
+    "local": 311336406
+   },
+   "GBP": {
+    "rate": 1.265,
+    "usd": 282700000,
+    "local": 223478261
+   },
+   "CAD": {
+    "rate": 0.741,
+    "usd": 87600000,
+    "local": 118218623
+   }
+  },
+  "fair_value_levels": {
+   "Equity": {
+    "1": 115400000,
+    "2": 0,
+    "3": 1394300000,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 13600000,
+    "NAV": 0
+   },
+   "Debt": {
+    "1": 0,
+    "2": 17900000,
+    "3": 717100000,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "1",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "1",
+   "1"
+  ]
+ }
+}

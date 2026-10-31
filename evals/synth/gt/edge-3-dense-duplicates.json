@@ -1,0 +1,580 @@
+{
+ "holdings": {
+  "holdings": [
+   {
+    "company_name": "Amberly Solar, Inc.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 2456055,
+     "raw": "2,456,055"
+    },
+    "fair_value": {
+     "value": 10124773,
+     "raw": "10,124,773"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Amberly Solar, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 232419,
+     "raw": "232,419"
+    },
+    "fair_value": {
+     "value": 524780,
+     "raw": "524,780"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Valdane Solar Technologies, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 35677113,
+     "raw": "35,677,113"
+    },
+    "fair_value": {
+     "value": 28694781,
+     "raw": "28,694,781"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Valdane Solar Technologies, Inc.",
+    "instrument_type": "Warrants",
+    "sector": "Climate technology",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1685389,
+     "raw": "1,685,389"
+    },
+    "fair_value": {
+     "value": 2591664,
+     "raw": "2,591,664"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Security Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 11342702,
+     "raw": "11,342,702"
+    },
+    "fair_value": {
+     "value": 32884137,
+     "raw": "32,884,137"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Security Holdings, LLC",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 12741556,
+     "raw": "12,741,556"
+    },
+    "fair_value": {
+     "value": 5387164,
+     "raw": "5,387,164"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Security Holdings, LLC",
+    "instrument_type": "Warrants",
+    "sector": "Cybersecurity",
+    "geography": "United States",
+    "total_cost": {
+     "value": 1113629,
+     "raw": "1,113,629"
+    },
+    "fair_value": {
+     "value": 1291557,
+     "raw": "1,291,557"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Penhallow Telecare, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Digital health",
+    "geography": "United States",
+    "total_cost": {
+     "value": 8342980,
+     "raw": "8,342,980"
+    },
+    "fair_value": {
+     "value": 11316488,
+     "raw": "11,316,488"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Penhallow Telecare, Inc.",
+    "instrument_type": "Convertible notes",
+    "sector": "Digital health",
+    "geography": "United States",
+    "total_cost": {
+     "value": 19410979,
+     "raw": "19,410,979"
+    },
+    "fair_value": {
+     "value": 17915156,
+     "raw": "17,915,156"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Radnor Photonics Holdings, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 34307907,
+     "raw": "34,307,907"
+    },
+    "fair_value": {
+     "value": 53340125,
+     "raw": "53,340,125"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Radnor Photonics Holdings, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 32651209,
+     "raw": "32,651,209"
+    },
+    "fair_value": {
+     "value": 21420147,
+     "raw": "21,420,147"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Vantry Devices, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United States",
+    "total_cost": {
+     "value": 30448797,
+     "raw": "30,448,797"
+    },
+    "fair_value": {
+     "value": 28339036,
+     "raw": "28,339,036"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kestrel Battery Ltda.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Climate technology",
+    "geography": "Brazil",
+    "total_cost": {
+     "value": 4092940,
+     "raw": "4,092,940"
+    },
+    "fair_value": {
+     "value": 8324970,
+     "raw": "8,324,970"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fenwick Carbon ULC",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Climate technology",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 3984195,
+     "raw": "3,984,195"
+    },
+    "fair_value": {
+     "value": 7156977,
+     "raw": "7,156,977"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Fenwick Carbon ULC",
+    "instrument_type": "Common stock",
+    "sector": "Climate technology",
+    "geography": "Canada",
+    "total_cost": {
+     "value": 6335188,
+     "raw": "6,335,188"
+    },
+    "fair_value": {
+     "value": 3706896,
+     "raw": "3,706,896"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Kingsmarsh Security Holdings, LLC",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Cybersecurity",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 4991149,
+     "raw": "4,991,149"
+    },
+    "fair_value": {
+     "value": 11656267,
+     "raw": "11,656,267"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Penhallow Telecare, Inc.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Digital health",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 3568459,
+     "raw": "3,568,459"
+    },
+    "fair_value": {
+     "value": 4852423,
+     "raw": "4,852,423"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Northfold Wallet GmbH",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Fintech",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 12337006,
+     "raw": "12,337,006"
+    },
+    "fair_value": {
+     "value": 11673135,
+     "raw": "11,673,135"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Northfold Wallet GmbH",
+    "instrument_type": "Convertible notes",
+    "sector": "Fintech",
+    "geography": "Germany",
+    "total_cost": {
+     "value": 23778303,
+     "raw": "23,778,303"
+    },
+    "fair_value": {
+     "value": 22579466,
+     "raw": "22,579,466"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Vantry Market Pvt. Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Consumer internet",
+    "geography": "India",
+    "total_cost": {
+     "value": 8546041,
+     "raw": "8,546,041"
+    },
+    "fair_value": {
+     "value": 5251224,
+     "raw": "5,251,224"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Vantry Market Pvt. Ltd.",
+    "instrument_type": "Convertible notes",
+    "sector": "Consumer internet",
+    "geography": "India",
+    "total_cost": {
+     "value": 9688496,
+     "raw": "9,688,496"
+    },
+    "fair_value": {
+     "value": 9423326,
+     "raw": "9,423,326"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rosewick Silicon Ltd.",
+    "instrument_type": "Series B preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 32120552,
+     "raw": "32,120,552"
+    },
+    "fair_value": {
+     "value": 31399915,
+     "raw": "31,399,915"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Rosewick Silicon Ltd.",
+    "instrument_type": "Series C preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 14646797,
+     "raw": "14,646,797"
+    },
+    "fair_value": {
+     "value": 55404125,
+     "raw": "55,404,125"
+    },
+    "source": {
+     "page": 4
+    }
+   },
+   {
+    "company_name": "Vantry Devices, Inc.",
+    "instrument_type": "Series A preferred stock",
+    "sector": "Semiconductors",
+    "geography": "United Kingdom",
+    "total_cost": {
+     "value": 17021870,
+     "raw": "17,021,870"
+    },
+    "fair_value": {
+     "value": 8614867,
+     "raw": "8,614,867"
+    },
+    "source": {
+     "page": 4
+    }
+   }
+  ],
+  "totals": {
+   "soiPages": [
+    4
+   ],
+   "totalCost": {
+    "value": 331521731,
+    "raw": "331,521,731"
+   },
+   "totalFairValue": {
+    "value": 393873399,
+    "raw": "393,873,399"
+   },
+   "totalPartnersCapital": {
+    "value": 439152777,
+    "raw": "439,152,777"
+   }
+  }
+ },
+ "fund_attrs": {
+  "fund_name": "Glenrock Ventures VII, L.P.",
+  "general_partner": "Glenrock Capital GP VII, LLC",
+  "audit_firm": "Harrow & Lyle LLP",
+  "accounting_method": "U.S. GAAP",
+  "fund_type": "Venture Capital",
+  "period_end": "2025-06-30",
+  "total_partners_capital": 439152777,
+  "total_investments_fair_value": 393873399,
+  "geography": "United States",
+  "fund_status": "active",
+  "valuation_logic": "FairValue"
+ },
+ "meta": {
+  "doc_id": "edge-3-dense-duplicates",
+  "pdf": "edge-3-dense-duplicates.pdf",
+  "generator": "autodoc_etl/evals/synth/generate.py",
+  "seed": 23,
+  "dimensions": {
+   "style": "modern_sans",
+   "hierarchy": "geo_sector",
+   "numfmt": "dollars_first",
+   "length": "short",
+   "fund_type": "venture",
+   "extras": "footnotes",
+   "scanned": false,
+   "orientation_soi": "portrait",
+   "flags": [
+    "dense",
+    "dup_names",
+    "footnotes"
+   ]
+  },
+  "edge_case": "A single crammed 6pt page SOI. The same company/instrument pair appears in several geography blocks with different amounts (identity must include context), with footnote markers on names and instruments.",
+  "units": 1,
+  "units_label": "dollars",
+  "text_layer": true,
+  "page_count": 8,
+  "soi_page_count": 1,
+  "expected_row_count": 24,
+  "visible_fields": [
+   "company_name",
+   "instrument_type",
+   "total_cost",
+   "fair_value",
+   "sector",
+   "geography"
+  ],
+  "page_numbering": "1-based physical page index",
+  "statements": {
+   "total_cost": 331521731,
+   "total_fv": 393873399,
+   "cash": 40103419,
+   "assets": 443107229,
+   "liab": 3954452,
+   "pc": 439152777,
+   "income": 8195442,
+   "exp": 9830851,
+   "nii": -1635409,
+   "R": -3373911,
+   "U": -12617385,
+   "ops": -17626705
+  },
+  "soi_sector_subtotals": [
+   {
+    "sector": "Climate technology",
+    "cost": 54463299,
+    "fair_value": 61124841,
+    "pct_of_partners_capital": 0.139188
+   },
+   {
+    "sector": "Consumer internet",
+    "cost": 18234537,
+    "fair_value": 14674550,
+    "pct_of_partners_capital": 0.033416
+   },
+   {
+    "sector": "Cybersecurity",
+    "cost": 30189036,
+    "fair_value": 51219125,
+    "pct_of_partners_capital": 0.116632
+   },
+   {
+    "sector": "Digital health",
+    "cost": 31322418,
+    "fair_value": 34084067,
+    "pct_of_partners_capital": 0.077613
+   },
+   {
+    "sector": "Fintech",
+    "cost": 36115309,
+    "fair_value": 34252601,
+    "pct_of_partners_capital": 0.077997
+   },
+   {
+    "sector": "Semiconductors",
+    "cost": 161197132,
+    "fair_value": 198518215,
+    "pct_of_partners_capital": 0.452048
+   }
+  ],
+  "fx": {},
+  "fair_value_levels": {
+   "Equity": {
+    "1": 0,
+    "2": 0,
+    "3": 339547450,
+    "NAV": 0
+   },
+   "Warrants": {
+    "1": 0,
+    "2": 0,
+    "3": 4408001,
+    "NAV": 0
+   },
+   "Debt": {
+    "1": 0,
+    "2": 40494622,
+    "3": 9423326,
+    "NAV": 0
+   }
+  },
+  "note_holding_levels": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "2",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ]
+ }
+}
