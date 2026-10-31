@@ -1,7 +1,11 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = []
+# ///
 """Local review UI for the synthetic eval: PDF | ground truth | prediction, with annotations.
 
-    python3 evals/synth/review/server.py [--port 8765] [--pred evals/synth/pred]
+    uv run evals/synth/review/server.py [--port 8765] [--pred evals/synth/pred]
 
 Set AUTODOC_LANGSMITH_TRACE_URL to a URL template containing {trace_id} (OTel hex) or {trace_uuid} to link each
 doc's trace; without it the trace id is shown for copying.
