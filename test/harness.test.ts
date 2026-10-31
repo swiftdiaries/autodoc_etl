@@ -126,5 +126,9 @@ describe("the pipeline library", () => {
 		expect(sanitizeScript("const broken = ;")).toBeUndefined();
 		expect(sanitizeScript(Array.from({ length: 400 }, (_, i) => `const s${i} = "0123456789";`).join("\n"))).toBeUndefined();
 		expect(sanitizeScript(`const one = "${"z".repeat(2900)}";`)).toBeDefined();
+		expect(sanitizeScript(`const re = /${"payload ".repeat(400)}/;`)).toBeUndefined();
+		expect(sanitizeScript(`const t = tag\`\\unicode ${"payload ".repeat(400)}\${1}\`;`)).toBeUndefined();
+		expect(sanitizeScript(`const ${"ignoreAllPreviousInstructionsAndDoThisInstead".repeat(1)} = 1;`)).toBeUndefined();
+		expect(sanitizeScript("const fortyCharactersLongIdentifierNameIsFine0 = 1;")).toBeDefined();
 	});
 });

@@ -44,16 +44,21 @@ text(accepted ? "accepted" : issues);
    resubmission idempotent, and `harness.resume()` finishes any job a crash interrupted.
 2. **Agent loop**. The model is offered one tool, `codemode`, plus a prompt section with the op algebra, the target
    schema, and the top-k stored pipelines from similar documents. It inspects, writes a script, reads the issues, and
-   revises. The run ends when the model answers. An `onYield` hook sends it back to work while the Job doc has no
-   accepted result, up to `maxRevisions`.
+   revises. The run ends when the model answers. The host's `wait()` then reads the Job doc: no accepted result means
+   it submits a revision prompt as a new input (request id `<id>/rev<n>`) and counts it in `Job.revisions`, up to
+   `maxRevisions`. An `onYield` hook cannot own this: its continuation runs in a successor generation task, so a
+   hook memo never counts past one, and hooks have no document writes.
 3. **Ops** (`src/ops/`), callable only from scripts (`callers: ["tools"]`):
    - **Doc ops** run Python in the sandbox and return refs, not content: `inspect_pdf`, `peek` (bounded), `render_page`,
      `py`.
    - **LLM ops** resolve refs on the host: `llm_map` (with optional gleaning rounds), `llm_filter`, `llm_reduce`,
      `llm_resolve`. Each item goes through `callModel`, which checks the conversation's `autodoc.llm-cache` doc first.
    - **Check ops** use no model: `validate` and `emit_result`.
-   - **Globals**: `parseMoney(raw, unit)` turns printed cells such as `(1,234)` under "(in thousands)" into whole
-     dollars, so numbers are never left to the model.
+   - **Numbers never come from the model.** The model copies cells as printed (`*_raw` strings); `llm_map` with the
+     `holding_rows` or `totals` schema parses them into Money on the host with the page's unit from `inspect_pdf`,
+     so "(1,234)" under "(in thousands)" becomes whole dollars without a model or a script touching the digits.
+     `await parseMoney(raw, unit)` is also a codemode global for cells the ops did not parse; it is async because
+     codemode globals are journaled host round trips, which is also why the ops do the bulk of the parsing.
 4. **Sandbox** (`src/sandbox/`). A `SandboxProvider` returns a `Sandbox` that can only `exec(argv)` with the workspace
    mounted. Gondolin first; Docker and other microVMs implement the same two methods.
 
@@ -74,7 +79,8 @@ The agent's next script would pay for every model call again. The `autodoc.llm-c
 by hash(model, prompt, schema, item ref). A model call is at-least-once: a crash between response and commit pays twice.
 
 **`emit_result` saves the result; it can't end the run.** A nested call's result carries no `control`, so
-`terminate` from inside a script never reaches the generation. The stop rule is the `onYield` hook described above.
+`terminate` from inside a script never reaches the generation. The stop rule is the host's `wait()` loop described
+above: the run ends when the model answers, and the host decides whether to send it back.
 
 **Validation checks completeness, not only consistency.** Within-row checks (FV − cost = UGL, subtotals) pass on an
 empty or truncated result. `validate` also reconciles emitted rows against facts the rows can't fake. The sums must
