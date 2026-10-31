@@ -235,6 +235,72 @@ export const Requests = defineDoc<{ byRequestId: { [requestId: string]: number }
  * examples it adapts, so a near miss still helps and an exact match is not required.
  */
 export function layoutSimilarity(a: DocProfile, b: DocProfile): number {
-	// TODO(you): which features of a financial PDF predict that one extraction script will work on the other?
-	throw new Error("not implemented");
+	let total = 0;
+	let weight = 0;
+	for (const feature of LAYOUT_FEATURES) {
+		const score = feature.score(a, b);
+		if (score === undefined) continue;
+		total += feature.weight * score;
+		weight += feature.weight;
+	}
+	return weight === 0 ? 0 : total / weight;
+}
+
+/**
+ * What a script depends on: whether pages need rendering (scans), which section headings it looks for, which table
+ * headers it maps to fields, and the table shapes it indexes into. A feature neither profile has is skipped, so two
+ * scans are not called alike just because both lack headings.
+ */
+const LAYOUT_FEATURES: { weight: number; score: (a: DocProfile, b: DocProfile) => number | undefined }[] = [
+	{ weight: 3, score: (a, b) => 1 - Math.abs(textLayerShare(a) - textLayerShare(b)) },
+	{ weight: 3, score: (a, b) => jaccard(headingLines(a), headingLines(b)) },
+	{ weight: 3, score: (a, b) => jaccard(headerWords(a), headerWords(b)) },
+	{ weight: 1, score: (a, b) => jaccard(tableShapes(a), tableShapes(b)) },
+	{ weight: 1, score: (a, b) => jaccard(units(a), units(b)) },
+	{ weight: 0.5, score: (a, b) => Math.min(a.pageCount, b.pageCount) / Math.max(a.pageCount, b.pageCount, 1) },
+	{ weight: 0.5, score: (a, b) => (a.producer === undefined || b.producer === undefined ? undefined : Number(a.producer === b.producer)) },
+];
+
+/** Digits and punctuation dropped, so dates, page numbers and amounts don't split one heading into many. */
+function normalize(text: string): string {
+	return text.toLowerCase().replace(/[^\p{L}]+/gu, " ").trim();
+}
+
+function textLayerShare(profile: DocProfile): number {
+	return profile.pages.length === 0 ? 0 : profile.pages.filter((page) => page.hasTextLayer).length / profile.pages.length;
+}
+
+function headingLines(profile: DocProfile): Set<string> {
+	return new Set(profile.pages.flatMap((page) => page.head.map(normalize)).filter((line) => line.length > 2));
+}
+
+/** Words, not cells: extraction splits a header cell at different points on different pages ("s Fund of Fund"). */
+function headerWords(profile: DocProfile): Set<string> {
+	return new Set(
+		profile.pages.flatMap((page) => page.tables.flatMap((table) => normalize(table.header.join(" ")).split(" "))).filter((word) => word.length > 1),
+	);
+}
+
+/** Column counts, counted so a document with five 6-column tables differs from one with a single 6-column table. */
+function tableShapes(profile: DocProfile): Set<string> {
+	const seen = new Map<number, number>();
+	const shapes = new Set<string>();
+	for (const table of profile.pages.flatMap((page) => page.tables)) {
+		const nth = (seen.get(table.header.length) ?? 0) + 1;
+		seen.set(table.header.length, nth);
+		shapes.add(`${table.header.length}#${nth}`);
+	}
+	return shapes;
+}
+
+function units(profile: DocProfile): Set<string> {
+	return new Set(profile.pages.flatMap((page) => (page.unit === undefined ? [] : [String(page.unit)])));
+}
+
+/** undefined when both sets are empty: absence on both sides is not evidence of a shared layout. */
+function jaccard(a: Set<string>, b: Set<string>): number | undefined {
+	if (a.size === 0 && b.size === 0) return undefined;
+	let shared = 0;
+	for (const item of a) if (b.has(item)) shared++;
+	return shared / (a.size + b.size - shared);
 }
