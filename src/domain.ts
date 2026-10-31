@@ -3,13 +3,28 @@ import type { JsonValue } from "@earendil-works/chord";
 import { defineDoc } from "@earendil-works/pi-durable";
 import type { SandboxSpec } from "./sandbox/provider.ts";
 
-export type Target = "holdings" | "fund_attrs";
+export type Target = "holdings" | "fund_attrs" | "fund_positions";
+
+/**
+ * What a job extracts. `fund` narrows a document that holds several funds to one; `lookThrough` asks for a feeder's
+ * master fund holdings. Canonical: an absent field and a `false` or blank one are the same task, so they are one job.
+ */
+export interface Task {
+	target: Target;
+	fund?: string;
+	lookThrough?: true;
+}
+
+export function makeTask(request: { target: Target; fund?: string | undefined; lookThrough?: boolean | undefined }): Task {
+	const fund = request.fund?.trim();
+	return { target: request.target, ...(fund ? { fund } : {}), ...(request.lookThrough ? { lookThrough: true as const } : {}) };
+}
 
 /**
  * Per-conversation job record. Written in the creating commit, read by every op to find its sandbox. `revisions`
  * counts the answers given without a result; the host's wait loop reads it to decide whether to send the agent back.
  */
-export const Job = defineDoc<{ pdfPath?: string; target?: Target; scope?: string; sandbox?: SandboxSpec; result?: JsonValue; revisions?: number }>({
+export const Job = defineDoc<{ pdfPath?: string; target?: Target; fund?: string; lookThrough?: boolean; scope?: string; sandbox?: SandboxSpec; result?: JsonValue; revisions?: number }>({
 	kind: "autodoc.job",
 	version: 1,
 	scope: "conversation",
@@ -63,6 +78,7 @@ export const Holding = Type.Object({
 	total_cost: Type.Optional(Money),
 	fair_value: Type.Optional(Money),
 	unrealized_gain_loss: Type.Optional(Money),
+	realized_gain_loss: Type.Optional(Money),
 	/** Denomination, ISO 4217, when the schedule mixes currencies. Money values stay in the reporting currency. */
 	currency: Type.Optional(Type.String()),
 	source: Source,
@@ -82,7 +98,41 @@ export const Totals = Type.Object({
 
 export const HoldingsResult = Type.Object({ holdings: Type.Array(Holding), totals: Totals });
 export type HoldingsResult = Static<typeof HoldingsResult>;
-export const TargetSchemas = { holdings: HoldingsResult, fund_attrs: Type.Record(Type.String(), Type.Unknown()) };
+
+/** A fund_positions cell. `value` is null when the schedule prints "NM" or "N/A", so an unknown cannot pass for zero. */
+export const Figure = Type.Object({ value: Type.Union([Type.Number(), Type.Null()]), raw: Type.String() });
+export type Figure = Static<typeof Figure>;
+
+/** One fund an investor holds, a row of its commitment or performance schedule. IRR is in percent points, MOIC a multiple. */
+export const FundPosition = Type.Object({
+	fund_name: Type.String(),
+	asset_class: Type.Optional(Type.String()),
+	vintage: Type.Optional(Type.Integer()),
+	commitment_date: Type.Optional(Type.String({ description: "ISO date." })),
+	commitment: Type.Optional(Figure),
+	contributed: Type.Optional(Figure),
+	distributions: Type.Optional(Figure),
+	nav: Type.Optional(Figure),
+	total_value: Type.Optional(Figure),
+	net_irr: Type.Optional(Figure),
+	moic: Type.Optional(Figure),
+	source: Source,
+});
+export type FundPosition = Static<typeof FundPosition>;
+
+/** The schedule's printed grand totals, recovered apart from the rows so a truncated row list cannot match them. */
+export const FundTotals = Type.Object({
+	schedulePages: Type.Array(Type.Number()),
+	commitment: Type.Optional(Figure),
+	contributed: Type.Optional(Figure),
+	distributions: Type.Optional(Figure),
+	nav: Type.Optional(Figure),
+	total_value: Type.Optional(Figure),
+});
+
+export const FundPositionsResult = Type.Object({ positions: Type.Array(FundPosition), totals: FundTotals });
+export type FundPositionsResult = Static<typeof FundPositionsResult>;
+export const TargetSchemas = { holdings: HoldingsResult, fund_attrs: Type.Record(Type.String(), Type.Unknown()), fund_positions: FundPositionsResult };
 
 /**
  * What the model returns for one table or page: printed cells as strings. The script turns `*_raw` into Money with
@@ -99,6 +149,7 @@ export const RawHoldingRow = Type.Object({
 	total_cost_raw: Type.Optional(Type.String({ description: "Cost cell exactly as printed, e.g. \"(1,234)\" or \"—\"." })),
 	fair_value_raw: Type.Optional(Type.String()),
 	unrealized_gain_loss_raw: Type.Optional(Type.String()),
+	realized_gain_loss_raw: Type.Optional(Type.String()),
 	currency: Type.Optional(Type.String({ description: "ISO 4217 when the row names one, e.g. a [EUR] tag or a Ccy column." })),
 });
 export type RawHoldingRow = Static<typeof RawHoldingRow>;
@@ -109,10 +160,37 @@ export const RawTotals = Type.Object({
 	total_partners_capital_raw: Type.Optional(Type.String()),
 });
 
+/** Fund schedule row as printed; the op turns each `*_raw` into a Figure with the page's unit. */
+export const RawFundRow = Type.Object({
+	row: Type.Optional(Type.Number({ description: "Index of the table row (the r<n> prefix) the values were read from." })),
+	fund_name: Type.String(),
+	asset_class: Type.Optional(Type.String()),
+	vintage: Type.Optional(Type.Integer()),
+	commitment_date: Type.Optional(Type.String({ description: "ISO date, converted from the printed date." })),
+	commitment_raw: Type.Optional(Type.String({ description: "Cell exactly as printed, e.g. \"12,050\" or \"-\"." })),
+	contributed_raw: Type.Optional(Type.String()),
+	distributions_raw: Type.Optional(Type.String()),
+	nav_raw: Type.Optional(Type.String()),
+	total_value_raw: Type.Optional(Type.String()),
+	net_irr_raw: Type.Optional(Type.String({ description: "As printed, e.g. \"13.3%\" or \"NM\"." })),
+	moic_raw: Type.Optional(Type.String({ description: "As printed, e.g. \"1.45x\"." })),
+});
+export type RawFundRow = Static<typeof RawFundRow>;
+
+export const RawFundTotals = Type.Object({
+	commitment_raw: Type.Optional(Type.String()),
+	contributed_raw: Type.Optional(Type.String()),
+	distributions_raw: Type.Optional(Type.String()),
+	nav_raw: Type.Optional(Type.String()),
+	total_value_raw: Type.Optional(Type.String()),
+});
+
 /** Named structured outputs LLM ops accept as `schema`; each is the forced tool's parameters. */
 export const OutputSchemas = {
 	holding_rows: Type.Object({ rows: Type.Array(RawHoldingRow) }),
 	totals: RawTotals,
+	fund_rows: Type.Object({ rows: Type.Array(RawFundRow) }),
+	fund_totals: RawFundTotals,
 	yes_no: Type.Object({ answer: Type.Boolean(), reason: Type.Optional(Type.String()) }),
 	same_entity: Type.Object({ same: Type.Boolean() }),
 	any: Type.Object({ result: Type.Unknown() }),

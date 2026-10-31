@@ -1,13 +1,13 @@
 import { createHash } from "node:crypto";
 import type { JsonValue } from "@earendil-works/chord";
 import type { Context } from "@earendil-works/chord/context";
-import { hasApi, type ImageContent, type Static, type TextContent, Type, type Usage } from "@earendil-works/pi-ai";
+import { hasApi, type ImageContent, type TextContent, Type, type Usage } from "@earendil-works/pi-ai";
 import { defineDoc, defineTool, type ModelRef, type ToolExecutionApi, type ToolRegistration } from "@earendil-works/pi-durable";
 import { Check, Errors } from "typebox/value";
-import { OutputSchemas, type OutputSchemaName, type RawHoldingRow, type RawTotals } from "../domain.ts";
+import { OutputSchemas, type OutputSchemaName } from "../domain.ts";
 import type { SandboxRegistry } from "../sandbox/provider.ts";
 import { jobSandbox } from "./doc-ops.ts";
-import { parseMoney } from "./money.ts";
+import { type CellKind, parseCell, parseMoney } from "./money.ts";
 import { parseRef, Workspace } from "./workspace.ts";
 
 /** A ref (resolved to content on the host) or a small JSON value built by the script. */
@@ -74,27 +74,69 @@ type UnitOf = (page: number) => number;
 const defined = (fields: Record<string, JsonValue | undefined>): Record<string, JsonValue> =>
 	Object.fromEntries(Object.entries(fields).filter((entry): entry is [string, JsonValue] => entry[1] !== undefined));
 
+type ParseCell = (raw: string, unit: number) => JsonValue | undefined;
+const asMoney: ParseCell = (raw, unit) => parseMoney(raw, unit);
+const asCell = (kind: CellKind): ParseCell => (raw, unit) => parseCell(raw, kind, unit);
+
+/** For each schema that carries printed cells: which `*_raw` field becomes which field, and how it is parsed. */
+const SCHEMA_CELLS: Partial<Record<OutputSchemaName, readonly (readonly [raw: string, field: string, parse: ParseCell])[]>> = {
+	holding_rows: [
+		["total_cost_raw", "total_cost", asMoney],
+		["fair_value_raw", "fair_value", asMoney],
+		["unrealized_gain_loss_raw", "unrealized_gain_loss", asMoney],
+		["realized_gain_loss_raw", "realized_gain_loss", asMoney],
+	],
+	totals: [
+		["total_cost_raw", "totalCost", asMoney],
+		["total_fair_value_raw", "totalFairValue", asMoney],
+		["total_partners_capital_raw", "totalPartnersCapital", asMoney],
+	],
+	fund_rows: [
+		["commitment_raw", "commitment", asCell("money")],
+		["contributed_raw", "contributed", asCell("money")],
+		["distributions_raw", "distributions", asCell("money")],
+		["nav_raw", "nav", asCell("money")],
+		["total_value_raw", "total_value", asCell("money")],
+		["net_irr_raw", "net_irr", asCell("percent")],
+		["moic_raw", "moic", asCell("multiple")],
+	],
+	fund_totals: [
+		["commitment_raw", "commitment", asCell("money")],
+		["contributed_raw", "contributed", asCell("money")],
+		["distributions_raw", "distributions", asCell("money")],
+		["nav_raw", "nav", asCell("money")],
+		["total_value_raw", "total_value", asCell("money")],
+	],
+};
+
+/** The parsed cells of one raw record, with the page's unit. A cell that is not a number is left out. */
+function parsedCells(schema: OutputSchemaName, raw: Record<string, unknown>, unit: number): Record<string, JsonValue> {
+	return defined(
+		Object.fromEntries((SCHEMA_CELLS[schema] ?? []).map(([rawField, field, parse]) => [field, typeof raw[rawField] === "string" ? parse(raw[rawField], unit) : undefined])),
+	);
+}
+
 /**
  * Provenance and numbers are the op's to fill, never the model's: the ref says which page and table, the model only
- * says which row, and the printed cells become Money here with the page's unit from `inspect_pdf`.
+ * says which row, and the printed cells become Money (or Figures) here with the page's unit from `inspect_pdf`.
  */
 function finish(schema: OutputSchemaName, output: JsonValue, item: unknown, unitOf: UnitOf): JsonValue {
 	const ref = parseRef(item);
 	const page = ref?.page ?? 0;
-	const money = (raw: string | undefined) => (raw === undefined ? undefined : parseMoney(raw, unitOf(page)));
+	const unit = unitOf(page);
 	switch (schema) {
 		case "any":
 			return (output as { result: JsonValue }).result ?? null;
 		case "holding_rows":
-			return (output as { rows: RawHoldingRow[] }).rows.map(({ row, ...rest }) => ({
+		case "fund_rows":
+			return (output as { rows: ({ row?: number } & Record<string, JsonValue>)[] }).rows.map(({ row, ...rest }) => ({
 				...rest,
-				...defined({ total_cost: money(rest.total_cost_raw), fair_value: money(rest.fair_value_raw), unrealized_gain_loss: money(rest.unrealized_gain_loss_raw) }),
+				...parsedCells(schema, rest, unit),
 				source: { page, ...(ref?.kind === "table" ? { table: item as string } : {}), ...(row === undefined ? {} : { row }) },
 			}));
-		case "totals": {
-			const raw = output as Static<typeof RawTotals>;
-			return { ...raw, ...defined({ totalCost: money(raw.total_cost_raw), totalFairValue: money(raw.total_fair_value_raw), totalPartnersCapital: money(raw.total_partners_capital_raw) }) };
-		}
+		case "totals":
+		case "fund_totals":
+			return { ...(output as Record<string, JsonValue>), ...parsedCells(schema, output as Record<string, unknown>, unit) };
 		default:
 			return output;
 	}
