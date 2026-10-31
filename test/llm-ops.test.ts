@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
+import { jobDirName } from "../src/harness.ts";
 import { context, DONE, doneAfter, emitFrom, openTestAutodoc, readRows, script, SYNTH_01, type TestAutodoc } from "./support.ts";
 
 let app: TestAutodoc;
@@ -25,7 +26,7 @@ describe("llm ops through the real harness", () => {
 		expect(app.faux.getPendingResponseCount()).toBe(0);
 		expect(app.faux.state.callCount).toBe(5);
 
-		const trace = (await readFile(join(app.workRoot, "cache", "artifacts", "trace.jsonl"), "utf8")).trim().split("\n").map((line) => JSON.parse(line) as { op: string; item: string; cached: boolean; usage?: { cost: { total: number } } });
+		const trace = (await readFile(join(app.workRoot, jobDirName("default", "cache"), "artifacts", "trace.jsonl"), "utf8")).trim().split("\n").map((line) => JSON.parse(line) as { op: string; item: string; cached: boolean; usage?: { cost: { total: number } } });
 		const paid = trace.filter((t) => !t.cached);
 		const free = trace.filter((t) => t.cached);
 		expect(paid.map((t) => `${t.op} ${t.item}`).sort()).toEqual(["llm_map table:4:0", "llm_map table:9:0"]);

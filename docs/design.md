@@ -29,11 +29,11 @@ const candidates = doc.pages.filter((p) => p.head.some((l) => /schedule of inves
 const soi = await tools.llm_filter({ items: candidates.map((p) => `page:${p.n}`), prompt: "Is this page part of the Schedule of Investments?" });
 const tableRefs = doc.pages.filter((p) => soi.includes(`page:${p.n}`)).flatMap((p) => p.tables.map((t) => t.ref));
 const rows = await tools.llm_map({ items: tableRefs, prompt: HOLDINGS_PROMPT, schema: "holding_rows", glean: 1 });
-const unit = (n) => doc.pages.find((p) => p.n === n)?.unit ?? 1;
-const holdings = rows.flat().map((r) => ({ ...r, fair_value: parseMoney(r.fair_value_raw, unit(r.source.page)) }));
+const holdings = rows.filter(Array.isArray).flat();   // each row carries source and Money parsed with the page's unit
 const merged = await tools.llm_resolve({ items: holdings, prompt: "Same holding split across pages?", blockBy: "company_name" });
-const totals = await tools.llm_map({ items: [tableRefs.at(-1)], prompt: TOTALS_PROMPT, schema: "totals" });
-const { accepted, issues } = await tools.emit_result({ target: "holdings", result: { holdings: merged, totals: totals[0] } });
+const [t] = await tools.llm_map({ items: [tableRefs.at(-1)], prompt: TOTALS_PROMPT, schema: "totals" });
+const totals = { soiPages: soi.map((p) => p.n), totalCost: t.totalCost, totalFairValue: t.totalFairValue };
+const { accepted, issues } = await tools.emit_result({ target: "holdings", result: { holdings: merged, totals } });
 text(accepted ? "accepted" : issues);
 ```
 
@@ -113,6 +113,11 @@ A script that `emit_result` accepts is stored with its document's profile. A new
 by `layoutSimilarity` (`src/domain.ts`) as examples in its prompt section. The agent adapts them instead of starting
 from nothing. An exact-match signature would miss the same fund's report next quarter when it gains a page. A learned
 router waits until the eval corpus can train and judge one.
+
+A stored script is text a PDF had a hand in, so the library is a prompt-injection surface. The boundaries that hold are
+the library's `scope` (a job only sees scripts from its own scope) and the fact that a script can only call our tools.
+Stripping comments, refusing scripts with more than a few thousand characters of string literals, and fencing each
+example with a per-render nonce only shrink the payload a document can carry; they are not the defence.
 
 ## Evals
 

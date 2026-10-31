@@ -1,6 +1,7 @@
+import { createHash } from "node:crypto";
 import { copyFile, mkdir } from "node:fs/promises";
 import { constants } from "node:fs";
-import { join, resolve } from "node:path";
+import { join, resolve, sep } from "node:path";
 import type { JsonValue } from "@earendil-works/chord";
 import type { Context } from "@earendil-works/chord/context";
 import type { Models } from "@earendil-works/pi-ai/models";
@@ -65,6 +66,10 @@ export interface Autodoc {
 
 const REVISION_PROMPT = "No result was accepted yet. Read the issues emit_result returned, fix the script, and call emit_result again.";
 
+/** A job's key in the Requests index and, hashed, its workspace directory: the id is caller input, never a path. */
+const requestKey = (scope: string, requestId: string) => `${scope}\0${requestId}`;
+export const jobDirName = (scope: string, requestId: string) => createHash("sha256").update(requestKey(scope, requestId)).digest("hex").slice(0, 32);
+
 function kickoff(target: Target): string {
 	return [
 		`Extract the \`${target}\` target from input.pdf.`,
@@ -99,10 +104,17 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 	const harness = await Harness.open(options.storage, { models: options.models, registry }, context);
 	harness.resume();
 
-	async function conversationFor(request: JobRequest, hostDir: string, openContext: Context) {
-		const known = (await harness.snapshot(Requests, openContext))?.byRequestId[request.requestId];
+	async function conversationFor(request: JobRequest, scope: string, hostDir: string, openContext: Context) {
+		const key = requestKey(scope, request.requestId);
+		const known = (await harness.snapshot(Requests, openContext))?.byRequestId[key];
 		const existing = known === undefined ? undefined : await harness.conversation(known as ConversationId, openContext);
-		if (existing !== undefined) return existing;
+		if (existing !== undefined) {
+			const job = await harness.snapshot(Job, existing.id, openContext);
+			if (job?.scope !== scope || job.pdfPath !== request.pdfPath || job.target !== request.target) {
+				throw new Error(`request ${request.requestId} in scope ${scope} already names ${job?.pdfPath} for ${job?.target}`);
+			}
+			return existing;
+		}
 		return harness.createConversation(
 			{
 				ownership: { kind: "ownerless" },
@@ -111,10 +123,10 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 					Object.assign(await tx.doc(Job, conversationId), {
 						pdfPath: request.pdfPath,
 						target: request.target,
-						scope: request.scope ?? DEFAULT_SCOPE,
+						scope,
 						sandbox: { provider: options.defaultSandbox, hostDir, allowedHosts: [] },
 					});
-					(await tx.doc(Requests)).byRequestId[request.requestId] = conversationId;
+					(await tx.doc(Requests)).byRequestId[key] = conversationId;
 				},
 			},
 			openContext,
@@ -123,12 +135,15 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 
 	return {
 		async submit(request, submitContext) {
-			const hostDir = resolve(options.workRoot, request.requestId);
+			const scope = request.scope ?? DEFAULT_SCOPE;
+			const workRoot = resolve(options.workRoot);
+			const hostDir = resolve(workRoot, jobDirName(scope, request.requestId));
+			if (!hostDir.startsWith(workRoot + sep)) throw new Error(`workspace ${hostDir} escapes ${workRoot}`);
 			await mkdir(join(hostDir, "artifacts"), { recursive: true });
 			await copyFile(request.pdfPath, join(hostDir, "input.pdf"), constants.COPYFILE_EXCL).catch((error: NodeJS.ErrnoException) => {
 				if (error.code !== "EEXIST") throw error;
 			});
-			const conversation = await conversationFor(request, hostDir, submitContext);
+			const conversation = await conversationFor(request, scope, hostDir, submitContext);
 			let submission = await conversation.submit({ type: "input", content: kickoff(request.target), requestId: request.requestId }, submitContext);
 
 			return {

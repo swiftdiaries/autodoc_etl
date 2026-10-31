@@ -176,11 +176,12 @@ export const emitResult = defineTool({
 		const accepted = issues.every((issue) => issue.severity !== "high");
 		if (accepted) {
 			const script = await scriptOf(api, context);
+			const stored = script === undefined ? undefined : sanitizeScript(script);
 			await api.commit(async (tx) => {
 				(await tx.doc(Job, api.conversationId)).result = result;
-				if (script !== undefined && profile !== undefined) {
+				if (stored !== undefined && profile !== undefined) {
 					const library = await tx.doc(Pipelines);
-					library.pipelines.push({ script: sanitizeScript(script), target, scope, profile });
+					library.pipelines.push({ script: stored, target, scope, profile });
 					if (library.pipelines.length > MAX_STORED_PIPELINES) library.pipelines.splice(0, library.pipelines.length - MAX_STORED_PIPELINES);
 				}
 			}, context);

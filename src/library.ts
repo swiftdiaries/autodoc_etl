@@ -1,40 +1,43 @@
+import { parse, type Token, tokTypes } from "acorn";
 import { type DocProfile, layoutSimilarity, type StoredPipeline, type Target } from "./domain.ts";
 
-export const MAX_STRING_LITERAL = 200;
+/** Characters allowed across every string and template literal of a stored script. */
+export const MAX_LITERAL_CHARS = 3000;
 
 /**
- * What survives of a script before it enters the shared library: code, not prose. Comments go, and a string literal
- * longer than MAX_STRING_LITERAL is cut, so a document that talked the agent into writing instructions into its
- * script cannot carry them into another document's prompt. Regex literals are left alone; a `/` inside one that looks
- * like a comment start costs at most the rest of that line.
+ * What survives of a script before it enters the shared library: code, not prose. The script is tokenized (codemode
+ * runs it as an async function body, so top-level `await` and `return` parse), every comment is cut by source range,
+ * and a script whose literals together exceed MAX_LITERAL_CHARS, or that does not parse, is not stored at all. A
+ * document that talked the agent into writing instructions into its script then has at most a few short strings to
+ * carry them in. The real boundaries are the library's scope and the fact that a script can only call our tools.
  */
-export function sanitizeScript(script: string): string {
-	let out = "";
-	let i = 0;
-	while (i < script.length) {
-		const ch = script[i]!;
-		const next = script[i + 1];
-		if (ch === "/" && next === "/") {
-			const end = script.indexOf("\n", i);
-			i = end === -1 ? script.length : end;
-			continue;
-		}
-		if (ch === "/" && next === "*") {
-			const end = script.indexOf("*/", i + 2);
-			i = end === -1 ? script.length : end + 2;
-			continue;
-		}
-		if (ch === '"' || ch === "'" || ch === "`") {
-			let j = i + 1;
-			while (j < script.length && script[j] !== ch) j += script[j] === "\\" ? 2 : 1;
-			const literal = script.slice(i + 1, j);
-			out += ch + (literal.length > MAX_STRING_LITERAL ? `${literal.slice(0, MAX_STRING_LITERAL)}…` : literal) + ch;
-			i = j + 1;
-			continue;
-		}
-		out += ch;
-		i++;
+export function sanitizeScript(script: string): string | undefined {
+	const comments: [number, number][] = [];
+	let literalChars = 0;
+	try {
+		parse(script, {
+			ecmaVersion: "latest",
+			sourceType: "module",
+			allowAwaitOutsideFunction: true,
+			allowReturnOutsideFunction: true,
+			onComment: (_block: boolean, _text: string, start: number, end: number) => {
+				comments.push([start, end]);
+			},
+			onToken: (token: Token) => {
+				if (token.type === tokTypes.string || token.type === tokTypes.template) literalChars += token.end - token.start;
+			},
+		});
+	} catch {
+		return undefined;
 	}
+	if (literalChars > MAX_LITERAL_CHARS) return undefined;
+	let out = "";
+	let cursor = 0;
+	for (const [start, end] of comments) {
+		out += script.slice(cursor, start);
+		cursor = end;
+	}
+	out += script.slice(cursor);
 	return out
 		.split("\n")
 		.map((line) => line.trimEnd())
