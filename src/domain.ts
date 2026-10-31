@@ -24,7 +24,7 @@ export function makeTask(request: { target: Target; fund?: string | undefined; l
  * Per-conversation job record. Written in the creating commit, read by every op to find its sandbox. `revisions`
  * counts the answers given without a result; the host's wait loop reads it to decide whether to send the agent back.
  */
-export const Job = defineDoc<{ pdfPath?: string; target?: Target; fund?: string; lookThrough?: boolean; scope?: string; sandbox?: SandboxSpec; result?: JsonValue; revisions?: number }>({
+export const Job = defineDoc<{ pdfPath?: string; target?: Target; fund?: string; lookThrough?: boolean; scope?: string; sandbox?: SandboxSpec; result?: JsonValue; revisions?: number; traceIds?: string[] }>({
 	kind: "autodoc.job",
 	version: 1,
 	scope: "conversation",

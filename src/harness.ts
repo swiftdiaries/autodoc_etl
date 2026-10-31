@@ -6,7 +6,7 @@ import type { JsonValue } from "@earendil-works/chord";
 import type { Context } from "@earendil-works/chord/context";
 import type { Models } from "@earendil-works/pi-ai/models";
 import { CodemodeSandbox } from "@earendil-works/pi-codemode";
-import { AssistantEntry, type ConversationId, createRegistry, defineExtension, Harness, type ModelRef, type Storage, UsageDoc } from "@earendil-works/pi-durable";
+import { AssistantEntry, type Conversation, type ConversationId, createRegistry, defineExtension, Harness, type ModelRef, type Storage, UsageDoc } from "@earendil-works/pi-durable";
 import { createCodemodeExtension } from "@earendil-works/pi-durable/codemode";
 import { DEFAULT_SCOPE, Job, makeTask, Requests, type Target, type Task } from "./domain.ts";
 import type { Similarity } from "./library.ts";
@@ -117,7 +117,6 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 	);
 
 	const harness = await Harness.open(options.storage, { models: options.models, registry }, context);
-	harness.resume();
 
 	async function conversationFor(request: JobRequest, task: Task, scope: string, hostDir: string, openContext: Context) {
 		const key = requestKey(scope, request.requestId, task);
@@ -128,9 +127,9 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 			if (job?.scope !== scope || job.pdfPath !== request.pdfPath || job.target !== request.target) {
 				throw new Error(`request ${request.requestId} in scope ${scope} already names ${job?.pdfPath} for ${job?.target}`);
 			}
-			return existing;
+			return { conversation: existing, resumed: true };
 		}
-		return harness.createConversation(
+		const conversation = await harness.createConversation(
 			{
 				ownership: { kind: "ownerless" },
 				agent: { model: options.agentModel },
@@ -148,6 +147,13 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 			},
 			openContext,
 		);
+		return { conversation, resumed: false };
+	}
+
+	/** Model answers a conversation already holds. */
+	async function answersIn(conversation: Conversation, readContext: Context): Promise<number> {
+		const page = await conversation.entries({ order: "ascending" }, 10_000, undefined, readContext);
+		return page.items.filter((entry) => AssistantEntry.is(entry)).length;
 	}
 
 	return {
@@ -161,7 +167,9 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 			await copyFile(request.pdfPath, join(hostDir, "input.pdf"), constants.COPYFILE_EXCL).catch((error: NodeJS.ErrnoException) => {
 				if (error.code !== "EEXIST") throw error;
 			});
-			const conversation = await conversationFor(request, task, scope, hostDir, submitContext);
+			const { conversation, resumed } = await conversationFor(request, task, scope, hostDir, submitContext);
+			const answered = resumed ? await answersIn(conversation, submitContext) : 0;
+			const priorTraceIds = resumed ? ((await harness.snapshot(Job, conversation.id, submitContext))?.traceIds ?? []) : [];
 			const jobSpan = startSpan(`job ${request.requestId}`, "chain", {
 				"autodoc.doc_id": basename(request.pdfPath, ".pdf"),
 				"autodoc.request_id": request.requestId,
@@ -174,9 +182,20 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 				ls_model_name: options.agentModel.modelId,
 				"autodoc.extract_model": `${extractModel.provider}/${extractModel.modelId}`,
 			});
+			if (resumed) jobSpan.setAttributes({ "autodoc.resumed": true, "autodoc.resumed_turns": answered, "autodoc.prior_trace_ids": priorTraceIds });
+			const traceId = traceIdOf(jobSpan);
+			if (traceId !== undefined) {
+				await conversation.commit(async (tx) => {
+					const doc = await tx.doc(Job, conversation.id);
+					doc.traceIds = [...(doc.traceIds ?? []), traceId];
+				}, submitContext);
+			}
 			jobSpan.label(request.labels);
 			jobSpan.content({ input: kickoff(task) });
-			const jobTrace = openJobTrace(conversation.id, jobSpan);
+			const jobTrace = openJobTrace(conversation.id, jobSpan, answered);
+			// Not at open: a pending generation resumed there would run before this job trace exists, and its model call and spend would go untraced.
+			harness.resume();
+			// Not at open: a pending generation resumed there would run before this job trace exists, and its model call and spend would go untraced.
 			let submission = await conversation.submit({ type: "input", content: kickoff(task), requestId: request.requestId }, submitContext);
 
 			const settle = async (waitContext: Context): Promise<JsonValue> => {

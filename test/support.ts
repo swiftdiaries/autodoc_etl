@@ -19,10 +19,12 @@ export interface TestAutodoc {
 }
 
 /** An Autodoc over memory storage, the local sandbox, and a scripted faux model for both the agent and the LLM ops. */
-export async function openTestAutodoc(options: Partial<AutodocOptions> = {}): Promise<TestAutodoc> {
+export async function openTestAutodoc(options: Partial<AutodocOptions> = {}, responses: FauxResponseStep[] = []): Promise<TestAutodoc> {
 	const faux = fauxProvider({ models: [{ id: "faux-1", input: ["text", "image"], cost: { input: 1, output: 2, cacheRead: 0, cacheWrite: 0 } }] });
 	const models = createModels();
 	models.setProvider(faux.provider);
+	// Queued before the open, because a Harness that finds pending work calls the model as it opens.
+	faux.setResponses(responses);
 	const workRoot = await mkdtemp(join(process.env.TMPDIR ?? tmpdir(), "autodoc-work-"));
 	const app = await openAutodoc(
 		{

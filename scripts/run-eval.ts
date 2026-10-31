@@ -19,8 +19,9 @@
  *   --concurrency <n>        model requests in flight per LLM op [4]
  *   --parallel <n>           documents in flight [1]
  *   --trace / --no-trace     Runs traced to LangSmith through its SDK. Default: on when LANGSMITH_API_KEY is set.
- *                            LANGSMITH_PROJECT [autodoc-etl-eval], LANGSMITH_ENDPOINT, and AUTODOC_TRACE_CONTENT=1
- *                            (record prompts, outputs and document text; off by default) tune it.
+ *                            LANGSMITH_PROJECT [autodoc-etl-eval], LANGSMITH_ENDPOINT, and AUTODOC_TRACE_CONTENT
+ *                            tune it: off [default] records no prompts or outputs, masked records structure with strings
+ *                            and numbers replaced by hashed placeholders, 1/full records document text (masked in production).
  *   --no-score               skip score.py
  *   --experiment <id>        experiment id tagged on every trace and written to each run.json [exp-<utc time>-<hex>]
  */
@@ -176,6 +177,9 @@ async function run(): Promise<void> {
 }
 
 main().catch((error: unknown) => {
-	console.error(error instanceof Error ? error.message : error);
+	// SessionFailed and friends carry the real failure in `cause`; print the chain, not just the wrapper.
+	for (let link: unknown = error; link !== undefined; link = link instanceof Error ? link.cause : undefined) {
+		console.error(link instanceof Error ? `${link.name}: ${link.message}` : link);
+	}
 	process.exit(1);
 });

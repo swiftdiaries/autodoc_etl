@@ -1,4 +1,4 @@
-import type { Usage } from "@earendil-works/pi-ai";
+import type { AssistantMessage, Message, Usage } from "@earendil-works/pi-ai";
 import { GenerationTask, hook, type HookRegistration, ToolTask, type ToolRegistration, type ToolTaskInput } from "@earendil-works/pi-durable";
 import { failSpan, jobTrace, setTaskSpan, type Span, sizeFields, startSpan, taskSpan, withSpan } from "./telemetry.ts";
 
@@ -6,6 +6,20 @@ import { failSpan, jobTrace, setTaskSpan, type Span, sizeFields, startSpan, task
  * The agent's own turns and its codemode scripts, from the durable Harness hooks. A turn runs from the request to the
  * last tool result of that round (or to the final answer); the model call and each script are its children.
  */
+const textOf = (message: AssistantMessage): string => message.content.flatMap((block) => (block.type === "text" ? [block.text] : [])).join("\n");
+const callsOf = (message: AssistantMessage): string[] => message.content.flatMap((block) => (block.type === "toolCall" ? [block.name] : []));
+
+/** Names of the tools the request declares: the leading system message adds them, later ones add or remove more. */
+function toolNames(messages: readonly Message[]): string[] {
+	const names = new Set<string>();
+	for (const message of messages) {
+		if (message.role !== "system") continue;
+		for (const tool of message.toolsAdded ?? []) names.add(tool.name);
+		for (const tool of message.toolsRemoved ?? []) names.delete(tool.name);
+	}
+	return [...names];
+}
+
 export function traceHooks(): HookRegistration[] {
 	return [
 		hook(GenerationTask, {
@@ -16,8 +30,10 @@ export function traceHooks(): HookRegistration[] {
 				if (entry.turn === undefined) {
 					entry.turns++;
 					entry.turn = startSpan(`agent turn ${entry.turns}`, "chain", { "autodoc.turn": entry.turns, "autodoc.revision": entry.revision }, entry.job);
+					entry.turn.content({ input: request.messages.at(-1) });
 				}
-				entry.chat = startSpan("agent model call", "llm", { "autodoc.revision": entry.revision }, entry.turn);
+				// The system prompt and its tool declarations ride in the request's system messages, so the messages list carries them.
+				entry.chat = startSpan("agent model call", "llm", { "autodoc.revision": entry.revision, "autodoc.tools": toolNames(request.messages) }, entry.turn);
 				entry.chat.content({ input: request.messages });
 				return undefined;
 			},
@@ -33,6 +49,7 @@ export function traceHooks(): HookRegistration[] {
 					if (message.stopReason === "error" || message.stopReason === "aborted") failSpan(chat, new Error(message.errorMessage ?? message.stopReason));
 					chat.end();
 				}
+				entry.turn?.content({ output: { text: textOf(message), toolCalls: callsOf(message) } });
 				if (!message.content.some((block) => block.type === "toolCall")) {
 					entry.turn?.end();
 					entry.turn = undefined;
@@ -50,7 +67,9 @@ export function traceHooks(): HookRegistration[] {
 				if (call.name !== "codemode" || call.parent !== undefined) return undefined;
 				const entry = jobTrace(api.conversationId);
 				if (entry === undefined) return undefined;
-				const script = startSpan("codemode script", "tool", { "autodoc.tool": "codemode", ...sizeFields("autodoc.script", call.arguments.code) }, entry.turn ?? entry.job);
+				// A script still running when the process came back has lost the turn that started it; a stand-in turn keeps the resume visible.
+				if (entry.turn === undefined) entry.turn = startSpan(`agent turn ${entry.turns} (resumed)`, "chain", { "autodoc.turn": entry.turns, "autodoc.resumed": true, "autodoc.revision": entry.revision }, entry.job);
+				const script = startSpan("codemode script", "tool", { "autodoc.tool": "codemode", ...sizeFields("autodoc.script", call.arguments.code) }, entry.turn);
 				script.content({ input: { code: call.arguments.code } });
 				setTaskSpan(api.taskId, script);
 				return undefined;

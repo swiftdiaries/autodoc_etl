@@ -193,6 +193,54 @@ describe("a traced job", () => {
 	}, 120_000);
 });
 
+describe("trace readability", () => {
+	it.each([undefined, "1"])("records each sandbox op's result only under the content gate (capture %s)", async (capture) => {
+		if (capture !== undefined) process.env.AUTODOC_TRACE_CONTENT = capture;
+		const exec = named(await runJob("trace-sb"), "sandbox inspect_pdf")[0]!;
+		if (capture === undefined) expect(exec.outputs?.output).toBeUndefined();
+		else expect(exec.outputs?.output).toMatchObject({ pageCount: expect.any(Number) });
+	}, 120_000);
+
+	it.each([undefined, "1"])("gives each agent turn an input and output only under the content gate (capture %s)", async (capture) => {
+		if (capture !== undefined) process.env.AUTODOC_TRACE_CONTENT = capture;
+		const turns = named(await runJob("trace-turn"), "agent turn");
+		if (capture === undefined) {
+			expect(turns.every((turn) => turn.inputs.input === undefined && turn.outputs?.output === undefined)).toBe(true);
+			return;
+		}
+		expect(turns.every((turn) => turn.inputs.input !== undefined && turn.outputs?.output !== undefined)).toBe(true);
+		expect(turns[0]!.outputs!.output.toolCalls).toContain("codemode");
+		expect(turns.some((turn) => turn.outputs!.output.text === "done")).toBe(true);
+	}, 120_000);
+
+	it("shows the system prompt and tool names on the agent model call", async () => {
+		process.env.AUTODOC_TRACE_CONTENT = "1";
+		const call = named(await runJob("trace-sys"), "agent model call")[0]!;
+		expect(call.inputs.input[0].role).toBe("system");
+		expect(call.meta["autodoc.tools"]).toEqual(expect.arrayContaining(["codemode"]));
+	}, 120_000);
+
+	it("marks a resubmitted request as resumed, links the earlier trace and continues turn numbering", async () => {
+		app = await openTestAutodoc({ maxRevisions: 0 });
+		app.faux.setResponses([script(MAP_TWO_TABLES), emitFrom(readRows), emitFrom(readRows), script(MAP_TWO_TABLES), DONE, DONE, DONE]);
+		const request = { pdfPath: SYNTH_01, target: "holdings" as const, requestId: "trace-resume" };
+		const first = await app.app.submit(request, context);
+		await expect(first.wait(context)).rejects.toThrow();
+		const answered = (await first.stats(context)).turns;
+		const second = await app.app.submit(request, context);
+		await expect(second.wait(context)).rejects.toThrow();
+		await tracing?.shutdown();
+		const jobs = named(fake.all(), "job ");
+		expect(jobs).toHaveLength(2);
+		const a = jobs.find((job) => job.trace_id === first.traceId)!;
+		const b = jobs.find((job) => job.trace_id !== first.traceId)!;
+		expect(a.meta["autodoc.resumed"]).toBeUndefined();
+		expect(b.meta).toMatchObject({ "autodoc.resumed": true, "autodoc.resumed_turns": answered, "autodoc.prior_trace_ids": [first.traceId] });
+		const later = named(fake.all(), "agent turn").filter((turn) => turn.trace_id === b.trace_id);
+		for (const turn of later) expect(turn.meta["autodoc.turn"]).toBeGreaterThan(answered);
+	}, 120_000);
+});
+
 describe("trace configuration", () => {
 	it("is off unless a key is configured, and --no-trace wins", () => {
 		expect(resolveTraceConfig({})).toBeUndefined();

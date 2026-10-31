@@ -172,8 +172,20 @@ tokens, cost), and `runOp` around `Sandbox.exec` (op, provider, exit code). Runs
 so a backend does not count them twice. A failed run sets `error`.
 
 Content is off by default: prompts, model output and scripts record only `*.size` and `*.sha` metadata.
-`AUTODOC_TRACE_CONTENT=1` fills each run's `inputs.input` and `outputs.output` (job request and result, model messages,
-script code, tool arguments and results). Credentials are never recorded.
+`AUTODOC_TRACE_CONTENT` picks how much more a run records in `inputs.input` and `outputs.output` (job request and result,
+model messages, script code, tool arguments and results) and in `error`:
+
+- unset, `0` or `off`: none. The error is its name only.
+- `masked`: structure without data. Object keys, array lengths, booleans and null stay; each string becomes
+  `«str:<length>:<sha8>»` and each number `«num»`, so equal values match across runs but nothing is readable. An error reads
+  `<ErrorName>: «str:<length>:<sha8>»`. Depth and node count are capped. Use this for production traces of private
+  documents.
+- `1` or `full`: raw values. When `AUTODOC_ENV` or `NODE_ENV` is `production`, `full` is downgraded to `masked` with a
+  one-time stderr warning.
+- anything else is treated as `masked`, with a one-time stderr warning.
+
+The mode is read on every call. Token usage (`usage_metadata`) and metadata are not content and are never masked.
+Credentials are never recorded.
 
 Configuration: `LANGSMITH_API_KEY` enables tracing; `LANGSMITH_PROJECT` (default `autodoc-etl-eval`) and
 `LANGSMITH_ENDPOINT` (the API base, for the EU or a self-hosted instance) tune it. `--trace` / `--no-trace` override.

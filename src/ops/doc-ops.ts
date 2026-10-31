@@ -21,18 +21,24 @@ export async function jobSandbox(api: ToolExecutionApi, sandboxes: SandboxRegist
 
 /** Run `/opt/autodoc/<op>.py <json args>` and parse its stdout JSON. A non-zero exit throws with the stderr tail. */
 export async function runOp(sandbox: Sandbox, op: string, args: JsonValue, context: Context, timeoutMs = 120_000): Promise<unknown> {
-	const run = await withSpan(`sandbox ${op}`, "tool", { "autodoc.op": op, "autodoc.sandbox.provider": sandbox.spec.provider }, async (span) => {
+	const run = await withSpan<unknown>(`sandbox ${op}`, "tool", { "autodoc.op": op, "autodoc.sandbox.provider": sandbox.spec.provider }, async (span) => {
 		span.content({ input: args });
 		const exec = await sandbox.exec([GUEST_PYTHON, `${GUEST_OPS_DIR}/${op}.py`, JSON.stringify(args)], { timeoutMs }, context);
 		span.setAttributes({ "autodoc.exit_code": exec.exitCode, "autodoc.stdout.size": exec.stdout.length, "autodoc.stderr.size": exec.stderr.length });
-		return exec;
+		if (exec.exitCode !== 0) {
+			span.content({ output: exec.stderr.trim().split("\n").slice(-8).join("\n") });
+			throw new Error(`${op} failed (exit ${exec.exitCode}): ${exec.stderr.trim().split("\n").slice(-8).join("\n")}`);
+		}
+		try {
+			const parsed = JSON.parse(exec.stdout) as unknown;
+			span.content({ output: parsed });
+			return parsed;
+		} catch {
+			span.content({ output: exec.stdout.slice(-400) });
+			throw new Error(`${op} printed no JSON: ${exec.stdout.slice(-400)}`);
+		}
 	});
-	if (run.exitCode !== 0) throw new Error(`${op} failed (exit ${run.exitCode}): ${run.stderr.trim().split("\n").slice(-8).join("\n")}`);
-	try {
-		return JSON.parse(run.stdout) as unknown;
-	} catch {
-		throw new Error(`${op} printed no JSON: ${run.stdout.slice(-400)}`);
-	}
+	return run;
 }
 
 export async function inspectPdf(sandbox: Sandbox, context: Context): Promise<DocProfile> {

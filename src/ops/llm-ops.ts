@@ -148,6 +148,17 @@ function finish(schema: OutputSchemaName, output: JsonValue, item: unknown, unit
  * the cache doc, not a nested task, is what makes a repeat free. At-least-once: a crash after the response and
  * before its commit pays twice.
  */
+/** A model call that spent tokens and still failed: the usage rides along so traces and op totals count it. */
+export class ModelCallError extends Error {
+	readonly usage: Usage;
+
+	constructor(message: string, usage: Usage) {
+		super(message);
+		this.name = "ModelCallError";
+		this.usage = usage;
+	}
+}
+
 export function callModel(api: ToolExecutionApi, workspace: Workspace, deps: LlmOpDeps, call: ModelCall, context: Context, unitOf: UnitOf = () => 1): Promise<ModelResult> {
 	const provider = deps.extractModel.provider;
 	const modelId = call.model ?? deps.extractModel.modelId;
@@ -155,7 +166,13 @@ export function callModel(api: ToolExecutionApi, workspace: Workspace, deps: Llm
 	const attributes = { ls_provider: provider, ls_model_name: modelId, "autodoc.op": call.op, "autodoc.schema": call.schema ?? "any", ...(ref === undefined ? {} : { "autodoc.item_ref": call.item as string }), ...sizeFields("autodoc.prompt", call.prompt) };
 	return withSpan(`llm ${call.op}`, "llm", attributes, async (span) => {
 		span.content({ input: { prompt: call.prompt, item: call.item } });
-		const result = await callModelUntraced(api, workspace, deps, call, context, unitOf);
+		let result: ModelResult;
+		try {
+			result = await callModelUntraced(api, workspace, deps, call, context, unitOf);
+		} catch (error) {
+			if (error instanceof ModelCallError) span.usage(error.usage);
+			throw error;
+		}
 		span.setAttributes({ "autodoc.cache.hit": result.cached, ...sizeFields("autodoc.output", result.output) });
 		span.usage(result.usage);
 		span.content({ output: result.output });
@@ -188,7 +205,7 @@ async function callModelUntraced(api: ToolExecutionApi, workspace: Workspace, de
 	const response = hasApi(model, "anthropic-messages")
 		? await api.models.complete(model, request, { toolChoice: { type: "tool", name: EMIT }, ...(signal === undefined ? {} : { signal }) })
 		: await api.models.complete(model, request, signal === undefined ? {} : { signal });
-	if (response.stopReason === "error" || response.stopReason === "aborted") throw new Error(response.errorMessage ?? `model ${response.stopReason}`);
+	if (response.stopReason === "error" || response.stopReason === "aborted") throw new ModelCallError(response.errorMessage ?? `model ${response.stopReason}`, response.usage);
 
 	const toolCall = response.content.find((block) => block.type === "toolCall");
 	let raw: unknown = toolCall?.arguments;
@@ -197,12 +214,12 @@ async function callModelUntraced(api: ToolExecutionApi, workspace: Workspace, de
 		try {
 			raw = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
 		} catch {
-			throw new Error(`model answered without calling ${EMIT}: ${text.slice(0, 200)}`);
+			throw new ModelCallError(`model answered without calling ${EMIT}: ${text.slice(0, 200)}`, response.usage);
 		}
 	}
 	if (!Check(schema, raw)) {
 		const problems = [...Errors(schema, raw)].slice(0, 3).map((error) => `${error.instancePath || "/"}: ${error.message}`);
-		throw new Error(`model output does not match schema ${schemaName}: ${problems.join("; ")}`);
+		throw new ModelCallError(`model output does not match schema ${schemaName}: ${problems.join("; ")}`, response.usage);
 	}
 	const output = finish(schemaName, raw as JsonValue, call.item, unitOf);
 
@@ -283,6 +300,7 @@ class Batch {
 			if (result.cached) this.cached++;
 			return { value: result.output };
 		} catch (error) {
+			if (error instanceof ModelCallError) this.usage = addUsage(this.usage, error.usage);
 			if (this.context.abortSignal?.aborted) throw error;
 			this.failed++;
 			return { error: error instanceof Error ? error.message : String(error) };

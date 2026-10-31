@@ -36,8 +36,36 @@ function track(work: Promise<unknown>): Promise<unknown> {
 	return guarded;
 }
 
-/** Prompts, model output and document text may be real PDF content; they leave the process only on request. */
-export const captureContent = (): boolean => process.env.AUTODOC_TRACE_CONTENT === "1";
+export type ContentMode = "none" | "masked" | "full";
+
+const warned = new Set<string>();
+function warnOnce(key: string, message: string): void {
+	if (warned.has(key)) return;
+	warned.add(key);
+	console.error(message);
+}
+
+/**
+ * How much run content leaves the process, read from AUTODOC_TRACE_CONTENT on every call. Unset, "0" and "off" record
+ * none; "1" and "full" record raw values; "masked" and any unrecognised value record structure only. Production
+ * (AUTODOC_ENV or NODE_ENV) never records raw values: "full" is downgraded to "masked".
+ */
+export function contentMode(): ContentMode {
+	const raw = process.env.AUTODOC_TRACE_CONTENT?.trim().toLowerCase();
+	if (raw === undefined || raw === "" || raw === "0" || raw === "off") return "none";
+	if (raw === "1" || raw === "full") {
+		if (process.env.AUTODOC_ENV === "production" || process.env.NODE_ENV === "production") {
+			warnOnce("production", "AUTODOC_TRACE_CONTENT=full is not allowed in production; tracing masked content instead");
+			return "masked";
+		}
+		return "full";
+	}
+	if (raw !== "masked") warnOnce(`unknown:${raw}`, `AUTODOC_TRACE_CONTENT=${raw} is not recognised; tracing masked content (use off, masked or full)`);
+	return "masked";
+}
+
+/** True when any content is recorded, masked or not. */
+export const captureContent = (): boolean => contentMode() !== "none";
 
 export const sha = (value: unknown): string =>
 	createHash("sha256")
@@ -49,6 +77,47 @@ export const sha = (value: unknown): string =>
 export function sizeFields(key: string, value: unknown): Fields {
 	const text = typeof value === "string" ? value : (JSON.stringify(value) ?? "");
 	return { [`${key}.size`]: text.length, [`${key}.sha`]: sha(text) };
+}
+
+const MASK_MAX_DEPTH = 12;
+const MASK_MAX_NODES = 2000;
+
+/** Placeholder for a string: its length and a short hash, so equal values match across runs without being readable. */
+export const maskString = (value: string): string => `«str:${value.length}:${sha(value).slice(0, 8)}»`;
+
+/**
+ * Keeps what helps debugging (object keys, array lengths, booleans, null) and replaces strings and numbers with
+ * placeholders. Depth and node count are capped, so a huge value cannot flood a trace.
+ */
+export function maskContent(value: unknown): unknown {
+	let budget = MASK_MAX_NODES;
+	const walk = (node: unknown, depth: number): unknown => {
+		if (node === null || typeof node === "boolean") return node;
+		if (node === undefined) return undefined;
+		if (typeof node === "string") return maskString(node);
+		if (typeof node === "number" || typeof node === "bigint") return "«num»";
+		if (typeof node !== "object") return `«${typeof node}»`;
+		if (depth >= MASK_MAX_DEPTH || budget <= 0) return "«truncated»";
+		if (Array.isArray(node)) {
+			const items: unknown[] = [];
+			for (const item of node) {
+				if (--budget <= 0) break;
+				items.push(walk(item, depth + 1));
+			}
+			if (items.length < node.length) items.push(`«+${node.length - items.length} more»`);
+			return items;
+		}
+		const out: Record<string, unknown> = {};
+		for (const [key, item] of Object.entries(node)) {
+			if (--budget <= 0) {
+				out["«truncated»"] = true;
+				break;
+			}
+			out[key] = walk(item, depth + 1);
+		}
+		return out;
+	};
+	return walk(value, 0);
 }
 
 export type SpanKind = "chain" | "tool" | "llm";
@@ -63,7 +132,10 @@ export class Span {
 	private ended = false;
 	private posted: Promise<unknown> = Promise.resolve();
 
-	constructor(private readonly run: RunTree | undefined) {
+	private readonly run: RunTree | undefined;
+
+	constructor(run: RunTree | undefined) {
+		this.run = run;
 		if (run !== undefined) this.posted = track(run.postRun());
 	}
 
@@ -96,11 +168,13 @@ export class Span {
 		}
 	}
 
-	/** What went in and came out, recorded only under AUTODOC_TRACE_CONTENT=1. */
+	/** What went in and came out: raw under AUTODOC_TRACE_CONTENT=full, masked under "masked", dropped otherwise. */
 	content(io: { input?: unknown; output?: unknown }): void {
-		if (!captureContent()) return;
-		if (io.input !== undefined) this.inputs.input = io.input;
-		if (io.output !== undefined) this.outputs.output = io.output;
+		const mode = contentMode();
+		if (mode === "none") return;
+		const shown = mode === "full" ? (value: unknown) => value : maskContent;
+		if (io.input !== undefined) this.inputs.input = shown(io.input);
+		if (io.output !== undefined) this.outputs.output = shown(io.output);
 	}
 
 	/** Token counts, which LangSmith prices from the model name in the metadata. Always recorded: they carry no content. */
@@ -120,7 +194,8 @@ export class Span {
 		const message = error instanceof Error ? error.message : String(error);
 		this.metadata["error.type"] = name;
 		Object.assign(this.metadata, sizeFields("autodoc.error", message));
-		this.error = captureContent() ? message : name;
+		const mode = contentMode();
+		this.error = mode === "full" ? message : mode === "masked" ? `${name}: ${maskString(message)}` : name;
 	}
 
 	end(): void {
@@ -183,8 +258,9 @@ const jobs = new Map<string, JobTrace>();
 const taskSpans = new Map<string, Span>();
 
 export const jobTrace = (conversationId: Id): JobTrace | undefined => jobs.get(String(conversationId));
-export const openJobTrace = (conversationId: Id, job: Span): JobTrace => {
-	const entry: JobTrace = { job, turns: 0, revision: 0 };
+/** `turns` is how many model answers the conversation already holds, so a resumed job numbers its turns on from there. */
+export const openJobTrace = (conversationId: Id, job: Span, turns = 0): JobTrace => {
+	const entry: JobTrace = { job, turns, revision: 0 };
 	jobs.set(String(conversationId), entry);
 	return entry;
 };
