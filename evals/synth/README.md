@@ -299,12 +299,12 @@ Anthropic workload identity federation: set `ANTHROPIC_FEDERATION_RULE_ID`, `ANT
 
 ### Tracing to LangSmith
 
-    AUTODOC_ANTHROPIC_API_KEY=... AUTODOC_LANGSMITH_API_KEY=... \
+    AUTODOC_ANTHROPIC_API_KEY=... LANGSMITH_API_KEY=... \
       node scripts/run-eval.ts --docs synth-01 --trace
 
 Each document is one trace (job, agent turns, codemode scripts, tools, sandbox execs, model calls) in the project
-`AUTODOC_LANGSMITH_PROJECT` (default `autodoc-etl-eval`). Tracing is on whenever `AUTODOC_LANGSMITH_API_KEY` is set;
-`--no-trace` turns it off. Add `AUTODOC_LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com/otel` for the EU region.
+`LANGSMITH_PROJECT` (default `autodoc-etl-eval`). Tracing is on whenever `LANGSMITH_API_KEY` is set;
+`--no-trace` turns it off. Add `LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com` for the EU region.
 Prompts, model output and scripts are recorded only with `AUTODOC_TRACE_CONTENT=1`. See "Tracing" in `docs/design.md`.
 
 Every run gets an experiment id (`--experiment <id>`, default `exp-<UTC time>-<hex>`), tagged on its traces and written

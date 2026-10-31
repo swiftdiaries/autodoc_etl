@@ -159,30 +159,28 @@ example with a per-render nonce only shrink the payload a document can carry; th
 ## Tracing
 
 Library code (`src/telemetry.ts`, `src/trace-hooks.ts`, and the spans in `harness.ts`, `ops/llm-ops.ts`, `ops/doc-ops.ts`)
-uses only `@opentelemetry/api`, so it does nothing until a provider is registered. `scripts/run-eval.ts` registers one
-through `src/telemetry-setup.ts` and flushes it before exit, on success and on error.
+builds LangSmith runs through the `langsmith` SDK's `RunTree`, and does nothing until `scripts/run-eval.ts` installs a
+client through `src/telemetry-setup.ts`. It waits for pending runs before exit, on success and on error. `Span` in
+`telemetry.ts` is the seam: callers start, annotate and end spans, and only that file touches `RunTree`.
 
 One trace per job: `job` > `agent turn n` > (`agent model call`, `codemode script` > `tool <op>` > (`llm <op>`,
 `sandbox <op>`)). The seams are `submit`/`wait` (job span, revision count, total cost), the Harness `GenerationTask` and
 `ToolTask` hooks (turns, model calls, scripts), a wrapper over each op's `execute`, `callModel` (cache hit or miss,
-tokens, cost), and `runOp` around `Sandbox.exec` (op, provider, exit code). Spans carry LangSmith's `langsmith.span.kind`
-and `gen_ai.*` attributes plus `autodoc.*` ones (`doc_id`, `request_id`, `scope_hash`, `target`, `revision`, `usd_cost`,
-`cache.hit`). Token counts sit only on model-call spans so a backend does not count them twice. Errors set the span status
-and record the exception.
+tokens, cost), and `runOp` around `Sandbox.exec` (op, provider, exit code). Runs carry LangSmith's run types (`chain`,
+`tool`, `llm`), `ls_provider` and `ls_model_name` so it prices tokens, and `autodoc.*` metadata (`doc_id`, `request_id`,
+`scope_hash`, `target`, `revision`, `usd_cost`, `cache.hit`). Token counts are `usage_metadata` on model-call runs only,
+so a backend does not count them twice. A failed run sets `error`.
 
-Content is off by default: prompts, model output and scripts record only `*.size` and `*.sha`. `AUTODOC_TRACE_CONTENT=1`
-adds the text (`gen_ai.prompt`, `gen_ai.completion`, `autodoc.script`). Credentials are never attributes.
+Content is off by default: prompts, model output and scripts record only `*.size` and `*.sha` metadata.
+`AUTODOC_TRACE_CONTENT=1` fills each run's `inputs.input` and `outputs.output` (job request and result, model messages,
+script code, tool arguments and results). Credentials are never recorded.
 
-Configuration: `AUTODOC_LANGSMITH_API_KEY` enables LangSmith export (OTLP/HTTP protobuf to
-`https://api.smith.langchain.com/otel/v1/traces` with `x-api-key` and `Langsmith-Project`);
-`AUTODOC_LANGSMITH_PROJECT` (default `autodoc-etl-eval`) and `AUTODOC_LANGSMITH_ENDPOINT` (the `/otel` base, for the EU or a
-self-hosted instance) tune it. Without a LangSmith key, the standard `OTEL_EXPORTER_OTLP_*` variables select another backend.
-`--trace` / `--no-trace` override. The LangSmith SDK exporter drops spans unless `LANGSMITH_TRACING=true`, so setup sets
-that for the process; the generic `LANGSMITH_*` variables are not read for the key or project.
+Configuration: `LANGSMITH_API_KEY` enables tracing; `LANGSMITH_PROJECT` (default `autodoc-etl-eval`) and
+`LANGSMITH_ENDPOINT` (the API base, for the EU or a self-hosted instance) tune it. `--trace` / `--no-trace` override.
 
 Each run-eval invocation has an experiment id (`--experiment`, default `exp-<UTC time>-<hex>`). `JobRequest.labels` puts it
-on the job span as `langsmith.metadata.experiment_id` and the tag `experiment_id:<id>`, so LangSmith filters a run's
-traces by it; labels are not part of job identity. `JobHandle.traceId` is the job span's trace id, written with the
+on the job run as metadata `experiment_id` and the tag `experiment_id:<id>`, so LangSmith filters a run's
+traces by it; labels are not part of job identity. `JobHandle.traceId` is the job run's trace id (a UUID), written with the
 experiment id to `<doc>.run.json`, copied by score.py into `report.json`, and shown in the review UI.
 
 ## Evals

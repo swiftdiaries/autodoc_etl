@@ -16,7 +16,7 @@ import { parseMoney } from "./ops/money.ts";
 import { checkOps } from "./ops/validate.ts";
 import { autodocSection, describeTask } from "./prompt.ts";
 import { SandboxRegistry, type SandboxProvider } from "./sandbox/provider.ts";
-import { closeJobTrace, failSpan, labelAttrs, openJobTrace, sha, startSpan, traceIdOf } from "./telemetry.ts";
+import { closeJobTrace, failSpan, openJobTrace, sha, startSpan, traceIdOf } from "./telemetry.ts";
 import { traceHooks, traceTools } from "./trace-hooks.ts";
 
 export interface AutodocOptions {
@@ -62,7 +62,7 @@ export interface JobStats {
 
 export interface JobHandle {
 	readonly conversationId: ConversationId;
-	/** OpenTelemetry trace id of this submission's job span; undefined when tracing is off. */
+	/** LangSmith trace id (a UUID) of this submission's job run; undefined when tracing is off. */
 	readonly traceId: string | undefined;
 	/** The result `emit_result` accepted. Rejects when the agent gives up before one is committed. */
 	wait(context: Context): Promise<JsonValue>;
@@ -170,11 +170,12 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 				...(task.fund === undefined ? {} : { "autodoc.fund": task.fund }),
 				...(task.lookThrough ? { "autodoc.look_through": true } : {}),
 				"autodoc.sandbox.provider": options.defaultSandbox,
-				"gen_ai.system": options.agentModel.provider,
-				"gen_ai.request.model": options.agentModel.modelId,
+				ls_provider: options.agentModel.provider,
+				ls_model_name: options.agentModel.modelId,
 				"autodoc.extract_model": `${extractModel.provider}/${extractModel.modelId}`,
-				...labelAttrs(request.labels),
 			});
+			jobSpan.label(request.labels);
+			jobSpan.content({ input: kickoff(task) });
 			const jobTrace = openJobTrace(conversation.id, jobSpan);
 			let submission = await conversation.submit({ type: "input", content: kickoff(task), requestId: request.requestId }, submitContext);
 
@@ -206,6 +207,7 @@ export async function openAutodoc(options: AutodocOptions, context: Context): Pr
 					try {
 						const result = await settle(waitContext);
 						jobSpan.setAttribute("autodoc.accepted", true);
+						jobSpan.content({ output: result });
 						return result;
 					} catch (error) {
 						jobSpan.setAttribute("autodoc.accepted", false);

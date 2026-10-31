@@ -1,6 +1,6 @@
-import type { Span } from "@opentelemetry/api";
+import type { Usage } from "@earendil-works/pi-ai";
 import { GenerationTask, hook, type HookRegistration, ToolTask, type ToolRegistration, type ToolTaskInput } from "@earendil-works/pi-durable";
-import { contentAttrs, failSpan, jobTrace, setTaskSpan, startSpan, taskSpan, usageAttrs, withSpan } from "./telemetry.ts";
+import { failSpan, jobTrace, setTaskSpan, type Span, sizeFields, startSpan, taskSpan, withSpan } from "./telemetry.ts";
 
 /**
  * The agent's own turns and its codemode scripts, from the durable Harness hooks. A turn runs from the request to the
@@ -9,7 +9,7 @@ import { contentAttrs, failSpan, jobTrace, setTaskSpan, startSpan, taskSpan, usa
 export function traceHooks(): HookRegistration[] {
 	return [
 		hook(GenerationTask, {
-			beforeRequest(_request, api) {
+			beforeRequest(request, api) {
 				const entry = jobTrace(api.conversationId);
 				if (entry === undefined) return undefined;
 				entry.chat?.end();
@@ -17,7 +17,8 @@ export function traceHooks(): HookRegistration[] {
 					entry.turns++;
 					entry.turn = startSpan(`agent turn ${entry.turns}`, "chain", { "autodoc.turn": entry.turns, "autodoc.revision": entry.revision }, entry.job);
 				}
-				entry.chat = startSpan("agent model call", "llm", { "gen_ai.operation.name": "chat", "autodoc.revision": entry.revision }, entry.turn);
+				entry.chat = startSpan("agent model call", "llm", { "autodoc.revision": entry.revision }, entry.turn);
+				entry.chat.content({ input: request.messages });
 				return undefined;
 			},
 			afterResponse(message, api) {
@@ -26,13 +27,9 @@ export function traceHooks(): HookRegistration[] {
 				const chat = entry.chat;
 				entry.chat = undefined;
 				if (chat !== undefined) {
-					chat.setAttributes({
-						"gen_ai.system": message.provider,
-						"gen_ai.request.model": message.model,
-						"gen_ai.response.model": message.responseModel ?? message.model,
-						"gen_ai.response.finish_reasons": [message.stopReason],
-						...usageAttrs(message.usage),
-					});
+					chat.setAttributes({ ls_provider: message.provider, ls_model_name: message.responseModel ?? message.model, "autodoc.finish_reason": message.stopReason });
+					chat.usage(message.usage);
+					chat.content({ output: message.content });
 					if (message.stopReason === "error" || message.stopReason === "aborted") failSpan(chat, new Error(message.errorMessage ?? message.stopReason));
 					chat.end();
 				}
@@ -53,13 +50,16 @@ export function traceHooks(): HookRegistration[] {
 				if (call.name !== "codemode" || call.parent !== undefined) return undefined;
 				const entry = jobTrace(api.conversationId);
 				if (entry === undefined) return undefined;
-				setTaskSpan(api.taskId, startSpan("codemode script", "tool", { "gen_ai.tool.name": "codemode", ...contentAttrs("autodoc.script", call.arguments.code) }, entry.turn ?? entry.job));
+				const script = startSpan("codemode script", "tool", { "autodoc.tool": "codemode", ...sizeFields("autodoc.script", call.arguments.code) }, entry.turn ?? entry.job);
+				script.content({ input: { code: call.arguments.code } });
+				setTaskSpan(api.taskId, script);
 				return undefined;
 			},
 			afterTool(call, result, api) {
 				const span = taskSpan(api.taskId);
 				if (span === undefined || call.name !== "codemode") return undefined;
 				setTaskSpan(api.taskId, undefined);
+				span.content({ output: result });
 				if (result.isError === true) failSpan(span, new Error("codemode script failed"));
 				span.end();
 				return undefined;
@@ -79,12 +79,14 @@ export function traceTools<T extends ToolRegistration>(tools: readonly T[]): T[]
 			return withSpan(
 				`tool ${tool.name}`,
 				"tool",
-				{ "gen_ai.operation.name": "execute_tool", "gen_ai.tool.name": tool.name, "autodoc.op": tool.name },
+				{ "autodoc.op": tool.name },
 				async (span) => {
+					span.content({ input: args });
 					setTaskSpan(api.taskId, span);
 					try {
 						const result = await inner(args, api, context);
-						const { isError, usage } = result as { isError?: boolean; usage?: Parameters<typeof usageAttrs>[0] };
+						const { isError, usage } = result as { isError?: boolean; usage?: Usage };
+						span.content({ output: result });
 						if (isError === true) failSpan(span, new Error(`${tool.name} returned an error`));
 						// Token counts live on the model-call spans; the tool span carries only its summed spend so a backend does not count tokens twice.
 						if (usage !== undefined) span.setAttribute("autodoc.usd_cost", usage.cost.total);

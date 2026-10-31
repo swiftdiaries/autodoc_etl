@@ -8,7 +8,7 @@ import { OutputSchemas, type OutputSchemaName } from "../domain.ts";
 import type { SandboxRegistry } from "../sandbox/provider.ts";
 import { jobSandbox } from "./doc-ops.ts";
 import { type CellKind, parseCell, parseMoney } from "./money.ts";
-import { contentAttrs, usageAttrs, withSpan } from "../telemetry.ts";
+import { sizeFields, withSpan } from "../telemetry.ts";
 import { parseRef, Workspace } from "./workspace.ts";
 
 /** A ref (resolved to content on the host) or a small JSON value built by the script. */
@@ -152,10 +152,13 @@ export function callModel(api: ToolExecutionApi, workspace: Workspace, deps: Llm
 	const provider = deps.extractModel.provider;
 	const modelId = call.model ?? deps.extractModel.modelId;
 	const ref = parseRef(call.item);
-	const attributes = { "gen_ai.operation.name": "chat", "gen_ai.system": provider, "gen_ai.request.model": modelId, "autodoc.op": call.op, "autodoc.schema": call.schema ?? "any", ...(ref === undefined ? {} : { "autodoc.item_ref": call.item as string }), ...contentAttrs("autodoc.prompt", call.prompt, "gen_ai.prompt") };
+	const attributes = { ls_provider: provider, ls_model_name: modelId, "autodoc.op": call.op, "autodoc.schema": call.schema ?? "any", ...(ref === undefined ? {} : { "autodoc.item_ref": call.item as string }), ...sizeFields("autodoc.prompt", call.prompt) };
 	return withSpan(`llm ${call.op}`, "llm", attributes, async (span) => {
+		span.content({ input: { prompt: call.prompt, item: call.item } });
 		const result = await callModelUntraced(api, workspace, deps, call, context, unitOf);
-		span.setAttributes({ "autodoc.cache.hit": result.cached, ...usageAttrs(result.usage), ...contentAttrs("autodoc.output", result.output, "gen_ai.completion") });
+		span.setAttributes({ "autodoc.cache.hit": result.cached, ...sizeFields("autodoc.output", result.output) });
+		span.usage(result.usage);
+		span.content({ output: result.output });
 		if (result.cached) span.setAttribute("autodoc.usd_cost", 0);
 		return result;
 	});

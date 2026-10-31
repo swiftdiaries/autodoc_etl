@@ -18,8 +18,8 @@
  *   --max-revisions <n>      [3]
  *   --concurrency <n>        model requests in flight per LLM op [4]
  *   --parallel <n>           documents in flight [1]
- *   --trace / --no-trace     OpenTelemetry spans to LangSmith. Default: on when AUTODOC_LANGSMITH_API_KEY (or OTEL_EXPORTER_OTLP_ENDPOINT) is set.
- *                            AUTODOC_LANGSMITH_PROJECT [autodoc-etl-eval], AUTODOC_LANGSMITH_ENDPOINT, and AUTODOC_TRACE_CONTENT=1
+ *   --trace / --no-trace     Runs traced to LangSmith through its SDK. Default: on when LANGSMITH_API_KEY is set.
+ *                            LANGSMITH_PROJECT [autodoc-etl-eval], LANGSMITH_ENDPOINT, and AUTODOC_TRACE_CONTENT=1
  *                            (record prompts, outputs and document text; off by default) tune it.
  *   --no-score               skip score.py
  *   --experiment <id>        experiment id tagged on every trace and written to each run.json [exp-<utc time>-<hex>]

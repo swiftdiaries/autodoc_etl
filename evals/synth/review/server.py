@@ -7,7 +7,7 @@
 
     uv run evals/synth/review/server.py [--port 8765] [--pred evals/synth/pred]
 
-Set AUTODOC_LANGSMITH_TRACE_URL to a URL template containing {trace_id} (OTel hex) or {trace_uuid} to link each
+Set AUTODOC_LANGSMITH_TRACE_URL to a URL template containing {trace_id} or {trace_uuid} (both the UUID) to link each
 doc's trace; without it the trace id is shown for copying.
 
 Stdlib only. Annotations are written to evals/synth/annotations/<doc_id>.json.

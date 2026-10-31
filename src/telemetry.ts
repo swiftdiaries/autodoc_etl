@@ -1,14 +1,40 @@
+import { AsyncLocalStorage } from "node:async_hooks";
 import { createHash } from "node:crypto";
-import { type Attributes, context as otel, type Span, SpanStatusCode, trace } from "@opentelemetry/api";
+import { type Client, RunTree } from "langsmith";
 import type { Usage } from "@earendil-works/pi-ai";
 
 type Id = { toString(): string };
+type Fields = Record<string, unknown>;
 
 /**
- * Library-side tracing: only `@opentelemetry/api`, so every call is a no-op until an SDK is registered
- * (see telemetry-setup.ts). Span attributes follow what LangSmith maps: `langsmith.span.kind`, `gen_ai.*`.
+ * Library-side tracing through the langsmith SDK. Every call is a no-op until `enableTracing` installs a client
+ * (see telemetry-setup.ts), so untraced runs pay nothing and expose no trace id.
  */
-const tracer = () => trace.getTracer("autodoc-etl");
+interface Sink {
+	client: Client;
+	project: string;
+}
+
+let sink: Sink | undefined;
+const inflight = new Set<Promise<unknown>>();
+const current = new AsyncLocalStorage<Span>();
+
+export function enableTracing(next: Sink | undefined): void {
+	sink = next;
+}
+
+/** Resolves once every run started so far has been created and patched; export failures are logged, never thrown into the job. */
+export async function settleTraces(): Promise<void> {
+	while (inflight.size > 0) await Promise.allSettled([...inflight]);
+	await sink?.client.awaitPendingTraceBatches?.();
+}
+
+function track(work: Promise<unknown>): Promise<unknown> {
+	const guarded = work.catch((error: unknown) => console.error(`trace export failed: ${error instanceof Error ? error.name : "error"}`));
+	inflight.add(guarded);
+	void guarded.finally(() => inflight.delete(guarded));
+	return guarded;
+}
 
 /** Prompts, model output and document text may be real PDF content; they leave the process only on request. */
 export const captureContent = (): boolean => process.env.AUTODOC_TRACE_CONTENT === "1";
@@ -19,75 +45,130 @@ export const sha = (value: unknown): string =>
 		.digest("hex")
 		.slice(0, 16);
 
-/** Size and hash always; the text itself only under AUTODOC_TRACE_CONTENT=1. */
-export function contentAttrs(key: string, value: unknown, contentKey = key): Attributes {
+/** Size and hash of a value that `Span.content` may withhold, so a trace still shows that it was there. */
+export function sizeFields(key: string, value: unknown): Fields {
 	const text = typeof value === "string" ? value : (JSON.stringify(value) ?? "");
-	return { [`${key}.size`]: text.length, [`${key}.sha`]: sha(text), ...(captureContent() ? { [contentKey]: text } : {}) };
+	return { [`${key}.size`]: text.length, [`${key}.sha`]: sha(text) };
 }
 
 export type SpanKind = "chain" | "tool" | "llm";
 
-export function startSpan(name: string, kind: SpanKind, attributes: Attributes, parent?: Span): Span {
-	const ctx = parent === undefined ? otel.active() : trace.setSpan(otel.active(), parent);
-	return tracer().startSpan(name, { attributes: { "langsmith.span.kind": kind, ...attributes } }, ctx);
+/** One LangSmith run. Metadata accumulates as the work goes; inputs, outputs and the error land when it ends. */
+export class Span {
+	private readonly metadata: Fields = {};
+	private readonly inputs: Fields = {};
+	private readonly outputs: Fields = {};
+	private readonly tags: string[] = [];
+	private error: string | undefined;
+	private ended = false;
+	private posted: Promise<unknown> = Promise.resolve();
+
+	constructor(private readonly run: RunTree | undefined) {
+		if (run !== undefined) this.posted = track(run.postRun());
+	}
+
+	get traceId(): string | undefined {
+		return this.run?.trace_id;
+	}
+
+	get runId(): string | undefined {
+		return this.run?.id;
+	}
+
+	/** Child runs hang off this one in the same trace. */
+	child(name: string, kind: SpanKind): Span {
+		return new Span(this.run?.createChild({ name, run_type: kind, inputs: {} }));
+	}
+
+	setAttribute(key: string, value: unknown): void {
+		this.metadata[key] = value;
+	}
+
+	setAttributes(fields: Fields): void {
+		Object.assign(this.metadata, fields);
+	}
+
+	/** Caller labels become run metadata and `key:value` tags, so LangSmith filters traces by them. */
+	label(labels: Readonly<Record<string, string>> | undefined): void {
+		for (const [key, value] of Object.entries(labels ?? {})) {
+			this.metadata[key] = value;
+			this.tags.push(`${key}:${value}`);
+		}
+	}
+
+	/** What went in and came out, recorded only under AUTODOC_TRACE_CONTENT=1. */
+	content(io: { input?: unknown; output?: unknown }): void {
+		if (!captureContent()) return;
+		if (io.input !== undefined) this.inputs.input = io.input;
+		if (io.output !== undefined) this.outputs.output = io.output;
+	}
+
+	/** Token counts, which LangSmith prices from the model name in the metadata. Always recorded: they carry no content. */
+	usage(usage: Usage | undefined): void {
+		if (usage === undefined) return;
+		this.outputs.usage_metadata = {
+			input_tokens: usage.input,
+			output_tokens: usage.output,
+			total_tokens: usage.totalTokens,
+			input_token_details: { cache_read: usage.cacheRead, cache_creation: usage.cacheWrite },
+		};
+		this.metadata["autodoc.usd_cost"] = usage.cost.total;
+	}
+
+	fail(error: unknown): void {
+		const name = error instanceof Error ? error.name : "Error";
+		const message = error instanceof Error ? error.message : String(error);
+		this.metadata["error.type"] = name;
+		Object.assign(this.metadata, sizeFields("autodoc.error", message));
+		this.error = captureContent() ? message : name;
+	}
+
+	end(): void {
+		if (this.ended || this.run === undefined) return;
+		this.ended = true;
+		const run = this.run;
+		Object.assign(run.inputs, this.inputs);
+		run.tags = [...(run.tags ?? []), ...this.tags];
+		void track(this.posted.then(async () => {
+			await run.end(this.outputs, this.error, undefined, this.metadata);
+			// Inputs are gated content filled in after postRun; the SDK drops patched inputs unless told otherwise.
+			await run.patchRun({ excludeInputs: false });
+		}));
+	}
 }
+
+export function startSpan(name: string, kind: SpanKind, attributes: Fields, parent?: Span): Span {
+	const owner = parent ?? current.getStore();
+	const span =
+		owner !== undefined
+			? owner.child(name, kind)
+			: sink === undefined
+				? new Span(undefined)
+				: new Span(new RunTree({ name, run_type: kind, inputs: {}, project_name: sink.project, client: sink.client, tracingEnabled: true }));
+	span.setAttributes(attributes);
+	return span;
+}
+
+/** The span's trace id, or undefined when tracing is off. */
+export const traceIdOf = (span: Span): string | undefined => span.traceId;
 
 /** Error messages can quote document cells or model output, so they follow the same content gate as prompts. */
-/** LangSmith reads `langsmith.metadata.<key>` as run metadata and `langsmith.span.tags` as comma-separated tags. */
-export function labelAttrs(labels: Readonly<Record<string, string>> | undefined): Attributes {
-	if (labels === undefined) return {};
-	const entries = Object.entries(labels);
-	if (entries.length === 0) return {};
-	return {
-		...Object.fromEntries(entries.map(([key, value]) => [`langsmith.metadata.${key}`, value])),
-		"langsmith.span.tags": entries.map(([key, value]) => `${key}:${value}`).join(","),
-	};
-}
+export const failSpan = (span: Span, error: unknown): void => span.fail(error);
 
-/** The span's trace id, or undefined when no tracer is registered (the no-op span's id is all zeros). */
-export function traceIdOf(span: Span): string | undefined {
-	const { traceId } = span.spanContext();
-	return /^0+$/.test(traceId) ? undefined : traceId;
-}
-
-export function failSpan(span: Span, error: unknown): void {
-	const name = error instanceof Error ? error.name : "Error";
-	const message = error instanceof Error ? error.message : String(error);
-	if (captureContent()) {
-		span.recordException(error instanceof Error ? error : new Error(message));
-		span.setStatus({ code: SpanStatusCode.ERROR, message });
-		return;
-	}
-	span.setAttributes({ "error.type": name, ...contentAttrs("autodoc.error", message) });
-	span.setStatus({ code: SpanStatusCode.ERROR, message: name });
-}
-
-/** Run `fn` with `span` active (so nested `inSpan` calls parent to it), end it, and mark failures. */
+/** Run `fn` with `span` active (so nested `withSpan` calls parent to it), end it, and mark failures. */
 export async function inSpan<T>(span: Span, fn: (span: Span) => Promise<T>): Promise<T> {
 	try {
-		return await otel.with(trace.setSpan(otel.active(), span), () => fn(span));
+		return await current.run(span, () => fn(span));
 	} catch (error) {
-		failSpan(span, error);
+		span.fail(error);
 		throw error;
 	} finally {
 		span.end();
 	}
 }
 
-export const withSpan = <T>(name: string, kind: SpanKind, attributes: Attributes, fn: (span: Span) => Promise<T>, parent?: Span): Promise<T> =>
+export const withSpan = <T>(name: string, kind: SpanKind, attributes: Fields, fn: (span: Span) => Promise<T>, parent?: Span): Promise<T> =>
 	inSpan(startSpan(name, kind, attributes, parent), fn);
-
-export function usageAttrs(usage: Usage | undefined): Attributes {
-	if (usage === undefined) return {};
-	return {
-		"gen_ai.usage.input_tokens": usage.input,
-		"gen_ai.usage.output_tokens": usage.output,
-		"gen_ai.usage.total_tokens": usage.totalTokens,
-		"gen_ai.usage.cache_read.input_tokens": usage.cacheRead,
-		"gen_ai.usage.cache_write.input_tokens": usage.cacheWrite,
-		"autodoc.usd_cost": usage.cost.total,
-	};
-}
 
 /** Live spans of one conversation: the job, the agent turn in progress, and tool tasks by id for nested parenting. */
 export interface JobTrace {

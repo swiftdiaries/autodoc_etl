@@ -116,8 +116,8 @@ function renderMetrics() {
 function traceInfo(r) {
 	if (!r) return "";
 	let out = r.experiment_id ? `<span>experiment <b>${esc(r.experiment_id)}</b></span>` : "";
-	if (!/^[0-9a-f]{32}$/.test(r.trace_id ?? "")) return out;
-	const id = r.trace_id, uuid = `${id.slice(0, 8)}-${id.slice(8, 12)}-${id.slice(12, 16)}-${id.slice(16, 20)}-${id.slice(20)}`;
+	if (!/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(r.trace_id ?? "")) return out;
+	const id = r.trace_id, uuid = id;
 	const t = cur.trace_url_template;
 	const label = t ? `<a href="${esc(t.replace("{trace_id}", id).replace("{trace_uuid}", uuid))}" target="_blank" rel="noopener">${esc(id)}</a>` : esc(id);
 	return out + `<span>trace <b>${label}</b> <button type="button" onclick="navigator.clipboard.writeText('${id}')" title="copy trace id">copy</button></span>`;
