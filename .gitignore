@@ -4,3 +4,7 @@ work/
 __pycache__/
 .venv/
 evals/synth/pred/
+
+.claude/settings.*.json
+.claude/worktrees/
+.env
