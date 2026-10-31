@@ -173,7 +173,7 @@ is exact after normalisation, so abbreviations ("Inc." vs "Incorporated") count 
 
     node scripts/run-eval.ts --docs synth-01 [--auth env|pi|wif]
 
-`--auth env` (default) uses `ANTHROPIC_API_KEY` or `ANTHROPIC_OAUTH_TOKEN`, `pi` uses pi's login, and `wif` uses
+`--auth env` (default) uses `AUTODOC_ANTHROPIC_API_KEY` and ignores the generic `ANTHROPIC_*` variables, `pi` uses pi's login, and `wif` uses
 Anthropic workload identity federation: set `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`,
 `ANTHROPIC_IDENTITY_TOKEN_FILE` (a file holding the issuer's JWT, re-read on each exchange), and optionally
 `ANTHROPIC_SERVICE_ACCOUNT_ID` and `ANTHROPIC_WORKSPACE_ID` (needed when the rule spans several workspaces).

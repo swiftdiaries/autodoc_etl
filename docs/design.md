@@ -101,6 +101,8 @@ execution: PDF parsers and agent-written Python, with no network unless the spec
 host, so API keys never enter the VM.
 
 **Credentials stay on the host, and WIF is a mode, not a store.** `--auth env|pi|wif` picks where pi-ai finds them.
+`env` reads `AUTODOC_ANTHROPIC_API_KEY` (`src/auth/env.ts`) and hides the generic `ANTHROPIC_*` variables, so autodoc's
+key is not the one every other Anthropic-aware tool on the machine picks up, and a global key is never billed instead.
 `wif` is Anthropic workload identity federation: an OIDC JWT from the CI or cluster issuer, in the file named by
 `ANTHROPIC_IDENTITY_TOKEN_FILE`, is exchanged at `/v1/oauth/token` for a short-lived access token. pi-ai already does
 the exchange through the Anthropic SDK (file re-read per exchange, refresh before expiry, in memory only), but ranks it
