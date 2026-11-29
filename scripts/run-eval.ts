@@ -36,9 +36,10 @@ import { openNodeSqliteStorage } from "@earendil-works/pi-durable/storage/sqlite
 import { autodocEnvAuthContext } from "../src/auth/env.ts";
 import { piAuthStore } from "../src/auth/pi-auth.ts";
 import { wifAuthContext } from "../src/auth/wif.ts";
-import type { Target } from "../src/domain.ts";
-import { type Autodoc, type JobStats, openAutodoc } from "../src/harness.ts";
+import { makeTask, type Target } from "../src/domain.ts";
+import { type Autodoc, type JobStats, jobDirName, openAutodoc } from "../src/harness.ts";
 import { pool } from "../src/ops/llm-ops.ts";
+import { traceCounts } from "../src/ops/workspace.ts";
 import { gondolinProvider } from "../src/sandbox/gondolin.ts";
 import { localProvider } from "../src/sandbox/local.ts";
 import { resolveTraceConfig, startTracing } from "../src/telemetry-setup.ts";
@@ -95,7 +96,7 @@ async function readCase(file: string): Promise<Case> {
 /** Tags every trace of this run and lands in each run.json, so predictions, scores and traces join on it. */
 const EXPERIMENT = values.experiment ?? `exp-${new Date().toISOString().replace(/[-:]/g, "").replace(/\..*/, "")}-${randomBytes(2).toString("hex")}`;
 
-async function runOne(app: Autodoc, doc: Case, pred: string, scope: string): Promise<RunRecord> {
+async function runOne(app: Autodoc, doc: Case, pred: string, work: string, scope: string): Promise<RunRecord> {
 	const { id } = doc;
 	const context = BACKGROUND_CONTEXT;
 	const started = Date.now();
@@ -108,9 +109,11 @@ async function runOne(app: Autodoc, doc: Case, pred: string, scope: string): Pro
 		error = caught instanceof Error ? caught.message : String(caught);
 	}
 	const stats = await job.stats(context);
+	const trace = await readFile(join(work, jobDirName(scope, id, makeTask(doc)), "artifacts", "trace.jsonl"), "utf8").catch(() => "");
+	const calls = traceCounts(trace.split("\n").filter((line) => line !== "").map((line) => JSON.parse(line) as { item: unknown; cached: boolean }));
 	const record: RunRecord = { ...stats, latencyMs: Date.now() - started, ...(error === undefined ? {} : { error }) };
-	await writeFile(join(pred, `${id}.run.json`), JSON.stringify({ experiment_id: EXPERIMENT, ...(job.traceId === undefined ? {} : { trace_id: job.traceId }), usd_cost: stats.usdCost, latency_ms: record.latencyMs, turns: stats.turns, scripts: stats.scripts, ...(error === undefined ? {} : { error }) }, null, 1));
-	console.log(`${id}: ${error === undefined ? "accepted" : `FAILED ${error}`} in ${(record.latencyMs / 1000).toFixed(0)}s, ${stats.turns} turns, ${stats.scripts} scripts, $${stats.usdCost.toFixed(4)}`);
+	await writeFile(join(pred, `${id}.run.json`), JSON.stringify({ experiment_id: EXPERIMENT, ...(job.traceId === undefined ? {} : { trace_id: job.traceId }), usd_cost: stats.usdCost, latency_ms: record.latencyMs, turns: stats.turns, scripts: stats.scripts, paid_calls: calls.paidCalls, cache_hits: calls.cacheHits, rereads: calls.rereads, ...(error === undefined ? {} : { error }) }, null, 1));
+	console.log(`${id}: ${error === undefined ? "accepted" : `FAILED ${error}`} in ${(record.latencyMs / 1000).toFixed(0)}s, ${stats.turns} turns, ${stats.scripts} scripts, ${calls.paidCalls} paid calls (${calls.rereads} rereads), $${stats.usdCost.toFixed(4)}`);
 	return record;
 }
 
@@ -163,7 +166,7 @@ async function run(): Promise<void> {
 		BACKGROUND_CONTEXT,
 	);
 	try {
-		const records = await pool(docs, Number(values.parallel), (doc) => runOne(app, doc, pred, "synth"));
+		const records = await pool(docs, Number(values.parallel), (doc) => runOne(app, doc, pred, work, "synth"));
 		const failed = records.filter((record) => record.error !== undefined).length;
 		console.log(`${EXPERIMENT}: ${docs.length} docs, ${failed} failed, $${records.reduce((sum, record) => sum + record.usdCost, 0).toFixed(4)} total`);
 	} finally {

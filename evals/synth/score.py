@@ -7,7 +7,8 @@ predictions/<doc_id>.<target>.json   the `result` committed by emit_result for t
                                      ("holdings": {holdings, totals}; "fund_positions": {positions, totals};
                                      see src/domain.ts). GT without `meta.task` is a holdings doc.
 predictions/<doc_id>.fund_attrs.json optional, flat dict like gt["fund_attrs"]
-predictions/<doc_id>.run.json        optional {usd_cost, latency_ms, turns, scripts, experiment_id, trace_id}
+predictions/<doc_id>.run.json        optional {usd_cost, latency_ms, turns, scripts, paid_calls, cache_hits, rereads,
+                                     experiment_id, trace_id}
 
 A doc with no holdings prediction scores zero on every row metric. Stdlib only.
 """
@@ -270,7 +271,8 @@ def load(p):
 ZERO = {"precision": 0.0, "recall": 0.0, "f1": 0.0, "field_accuracy": 0.0, "provenance_accuracy": 0.0,
         "numeric_exact": 0.0, "raw_exact": 0.0, "completeness": 0.0, "totals_ok": 0.0, "reconciled": False}
 METRICS = ["precision", "recall", "f1", "field_accuracy", "provenance_accuracy", "numeric_exact", "raw_exact",
-           "completeness", "totals_ok", "reconciled", "zh_name_accuracy", "currency_accuracy", "realized_accuracy", "fund_attrs_accuracy", "usd_cost", "latency_ms", "turns", "scripts"]
+           "completeness", "totals_ok", "reconciled", "zh_name_accuracy", "currency_accuracy", "realized_accuracy", "fund_attrs_accuracy", "usd_cost", "latency_ms", "turns", "scripts",
+           "paid_calls", "cache_hits", "rereads"]
 
 
 def mean(rows, k):
@@ -300,12 +302,15 @@ def main():
         pa = load(Path(a.pred) / f"{did}.fund_attrs.json")
         row["fund_attrs_accuracy"] = score_attrs(gt["fund_attrs"], pa) if pa is not None else None
         run = load(Path(a.pred) / f"{did}.run.json") or {}
-        for k in ("usd_cost", "latency_ms", "turns", "scripts", "experiment_id", "trace_id"):
+        for k in ("usd_cost", "latency_ms", "turns", "scripts", "paid_calls", "cache_hits", "rereads", "experiment_id", "trace_id"):
             row[k] = run.get(k)
         row["dims"] = dims_of(gt["meta"])
         docs[did] = row
     rows = list(docs.values())
     report = {"n_docs": len(rows), "aggregate": {k: mean(rows, k) for k in METRICS}, "by_dimension": {}, "docs": docs}
+    counted = [r for r in rows if r.get("paid_calls") is not None and r.get("rereads") is not None]
+    paid = sum(r["paid_calls"] for r in counted)
+    report["aggregate"]["reread_rate"] = sum(r["rereads"] for r in counted) / paid if paid else None
     for dim in DIM_KEYS:
         groups = defaultdict(list)
         for r in rows:

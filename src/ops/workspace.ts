@@ -21,6 +21,30 @@ export function parseRef(value: unknown): ParsedRef | undefined {
 	return { kind: match[1] as "page" | "image", page };
 }
 
+export interface TraceCounts {
+	paidCalls: number;
+	cacheHits: number;
+	/** Paid calls whose item an earlier paid call in the same trace already read. */
+	rereads: number;
+}
+
+/** Model calls from one job's trace.jsonl rows, in order. A reread is money spent on an item that was already paid for. */
+export function traceCounts(rows: readonly { item: unknown; cached: boolean }[]): TraceCounts {
+	const paid = new Set<string>();
+	const counts: TraceCounts = { paidCalls: 0, cacheHits: 0, rereads: 0 };
+	for (const { item, cached } of rows) {
+		if (cached) {
+			counts.cacheHits++;
+			continue;
+		}
+		counts.paidCalls++;
+		const key = JSON.stringify(item);
+		if (paid.has(key)) counts.rereads++;
+		paid.add(key);
+	}
+	return counts;
+}
+
 export function isRef(value: unknown): value is Ref {
 	return parseRef(value) !== undefined;
 }
