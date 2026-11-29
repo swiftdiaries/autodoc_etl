@@ -28,10 +28,10 @@ const doc = await tools.inspect_pdf({});
 const candidates = doc.pages.filter((p) => p.head.some((l) => /schedule of investments/i.test(l)));
 const soi = await tools.llm_filter({ items: candidates.map((p) => `page:${p.n}`), prompt: "Is this page part of the Schedule of Investments?" });
 const tableRefs = doc.pages.filter((p) => soi.includes(`page:${p.n}`)).flatMap((p) => p.tables.map((t) => t.ref));
-const rows = await tools.llm_map({ items: tableRefs, prompt: HOLDINGS_PROMPT, schema: "holding_rows", glean: 1 });
+const rows = await tools.llm_map({ items: tableRefs, schema: "holding_rows", hints: ["Column 3 is shares"], glean: 1 });
 const holdings = rows.filter(Array.isArray).flat();   // each row carries source and Money parsed with the page's unit
 const merged = await tools.llm_resolve({ items: holdings, prompt: "Same holding split across pages?", blockBy: "company_name" });
-const [t] = await tools.llm_map({ items: [tableRefs.at(-1)], prompt: TOTALS_PROMPT, schema: "totals" });
+const [t] = await tools.llm_map({ items: [tableRefs.at(-1)], schema: "totals" });
 const totals = { soiPages: soi.map((p) => p.n), totalCost: t.totalCost, totalFairValue: t.totalFairValue };
 const { accepted, issues } = await tools.emit_result({ target: "holdings", result: { holdings: merged, totals } });
 text(accepted ? "accepted" : issues);
@@ -54,6 +54,10 @@ text(accepted ? "accepted" : issues);
    - **LLM ops** resolve refs on the host: `llm_map` (with optional gleaning rounds), `llm_filter`, `llm_reduce`,
      `llm_resolve`. Each item goes through `callModel`, which checks the conversation's `autodoc.llm-cache` doc first.
    - **Check ops** use no model: `validate` and `emit_result`.
+   - **Extraction prompts belong to the host.** `llm_map` with `holding_rows`, `fund_rows`, `totals` or `fund_totals`
+     sends the fixed prompt in `EXTRACT_PROMPTS` plus the script's optional `hints` (column notes, trimmed, deduped and
+     sorted), and rejects a `prompt`. A script is select, extract, clean, emit: revisions change the pure-JS select and
+     clean code around an unchanging extract call, so they reread nothing. Other schemas take the script's `prompt`.
    - **Numbers never come from the model.** The model copies cells as printed (`*_raw` strings); `llm_map` with the
      `holding_rows` or `totals` schema parses them into Money on the host with the page's unit from `inspect_pdf`,
      so "(1,234)" under "(in thousands)" becomes whole dollars without a model or a script touching the digits.
@@ -76,7 +80,7 @@ content only through `peek`, which is capped.
 **Revisions are cheap because of our cache, not codemode's journal.** Codemode's journal and keyed nested calls make a
 script survive a crash, but their results are deleted when the script settles (`durable/src/codemode/codemode.ts`).
 The agent's next script would pay for every model call again. The `autodoc.llm-cache` doc outlives scripts and is keyed
-by hash(model, prompt, schema, item ref). A model call is at-least-once: a crash between response and commit pays twice.
+by hash(model, prompt, schema, item ref), where the prompt is the host prompt plus hints for extraction schemas. A model call is at-least-once: a crash between response and commit pays twice.
 
 **`emit_result` saves the result; it can't end the run.** A nested call's result carries no `control`, so
 `terminate` from inside a script never reaches the generation. The stop rule is the host's `wait()` loop described
