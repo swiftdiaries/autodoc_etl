@@ -34,6 +34,9 @@
 	input[type=text], textarea { border:1px solid var(--line); border-radius:4px; padding:3px 6px; font:inherit; }
 	textarea { width:100%; height:42px; }
 	#status { color:var(--mut); } kbd { background:#fff; border:1px solid var(--line); border-radius:3px; padding:0 3px; }
+	#tracespans td.nm { white-space:nowrap; font-family:ui-monospace,monospace; font-size:12px; }
+	#tracespans tr.err td { background:#ffebe9; color:var(--fail); }
+	#tracespans tr.hit td.ch { color:var(--pass); } #tracespans tr.reread td.ch { color:#bc4c00; font-weight:600; }
 	details { padding:2px 10px; } .none { padding:20px; color:var(--mut); }
 </style>
 <header>
@@ -52,6 +55,8 @@
 </header>
 <div id="metrics"></div>
 <details id="extra"><summary>Totals, run, fund attrs</summary><pre id="extrabody" style="margin:4px 0"></pre></details>
+<details id="trace" hidden><summary>Trace</summary><div id="tracesum" style="display:flex;gap:14px;flex-wrap:wrap;padding:4px 0"></div>
+	<div id="tracespans" style="max-height:240px;overflow:auto"></div></details>
 <main>
 	<div id="pdfpane"><iframe id="pdf"></iframe></div>
 	<div id="right">
@@ -110,7 +115,35 @@ function renderMetrics() {
 			(r ? `<span>cost <b>$${(r.usd_cost ?? 0).toFixed(3)}</b></span><span>latency <b>${((r.latency_ms ?? 0) / 1000).toFixed(1)}s</b></span><span>turns <b>${r.turns}</b></span>` : "");
 	} else $("#metrics").innerHTML = "<span>no score.py report entry</span>";
 	$("#metrics").insertAdjacentHTML("beforeend", traceInfo(r));
+	renderTrace(cur.trace);
 	$("#extrabody").textContent = JSON.stringify({ task: cur.task, gt_totals: cur.gt_totals, pred_totals: cur.pred_totals, run: cur.run, fund_attrs: cur.fund_attrs }, null, 2);
+}
+
+function renderTrace(t) {
+	$("#trace").hidden = !t;
+	if (!t) return;
+	const s = t.summary, n = (k, v, bad) => `<span>${k} <b class="${bad ? "bad" : ""}">${v}</b></span>`;
+	const ops = Object.entries(s.tool_calls_by_op).map(([o, c]) => `${esc(o)} ${c}`).join(", ");
+	$("#tracesum").innerHTML = n("turns", s.turns) + n("scripts", s.scripts) + n("tool calls", s.tool_calls) + (ops ? `<span>(${ops})</span>` : "") +
+		n("llm calls", s.llm_calls) + n("cache hits", s.cache_hits) + n("paid", s.paid_calls) + n("rereads", s.rereads, s.rereads > 0) +
+		n("cost", "$" + (s.usd_cost ?? 0).toFixed(3)) + n("tokens", `${s.input_tokens} in / ${s.output_tokens} out`) +
+		n("errors", s.errors, s.errors > 0) + n("latency", ((s.latency_ms ?? 0) / 1000).toFixed(1) + "s");
+	const seen = new Set();
+	const rows = t.spans.map(p => {
+		let ch = "", cls = p.error ? "err" : "";
+		if (p.run_type === "llm" && /^llm /.test(p.name)) {
+			if (p.cache_hit) { ch = "cache hit"; cls ||= "hit"; }
+			else {
+				ch = "paid";
+				if (p.item_ref && seen.has(p.item_ref)) { ch = "paid, reread"; cls ||= "reread"; }
+				if (p.item_ref) seen.add(p.item_ref);
+			}
+		}
+		const cost = p.usd_cost == null ? "" : "$" + p.usd_cost.toFixed(4);
+		const dur = p.duration_ms == null ? "" : (p.duration_ms / 1000).toFixed(2) + "s";
+		return `<tr class="${cls}"><td class="nm" style="padding-left:${6 + p.depth * 14}px">${esc(p.name)}</td><td>${esc(p.op)}</td><td>${esc(p.item_ref)}</td><td class="ch">${ch}</td><td class="num">${cost}</td><td class="num">${dur}</td><td>${esc(p.error)}</td></tr>`;
+	}).join("");
+	$("#tracespans").innerHTML = `<table><thead><tr><th>span</th><th>op</th><th>item</th><th>cache</th><th>cost</th><th>time</th><th>error</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 
 function traceInfo(r) {

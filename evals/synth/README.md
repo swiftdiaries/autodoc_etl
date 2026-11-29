@@ -315,6 +315,22 @@ with each doc's `trace_id` to `<doc>.run.json` and `report.json`. The review UI 
 
     uv run evals/synth/review/server.py [--port 8765] [--pred evals/synth/pred]
 
-Standard library only, with inline uv script metadata, so it needs no project or lockfile. Open http://127.0.0.1:8765/ to
+Inline uv script metadata (duckdb is its only dependency), so it needs no project or lockfile. Open http://127.0.0.1:8765/ to
 see each doc's PDF beside the GT and prediction rows, the score.py metrics, and the run's experiment and trace ids.
 Annotations are saved to `evals/synth/annotations/<doc_id>.json`.
+
+## Traces
+
+    LANGSMITH_API_KEY=... uv run evals/synth/traces.py fetch [--pred evals/synth/pred | --experiment <id>]
+
+Pulls every run of each trace into a local DuckDB file, `evals/synth/traces.duckdb` (git-ignored; `--db` moves it). With
+`--pred` it takes the `trace_id` from each `*.run.json`; with `--experiment` it takes every trace tagged
+`experiment_id:<id>`. It reads `LANGSMITH_PROJECT` (default `autodoc-etl-eval`) and `LANGSMITH_ENDPOINT`. Re-running it
+replaces runs by id. The views `trace_summary` (per trace) and `trace_spans` (flat ordered tree) are plain SQL, so
+`duckdb evals/synth/traces.duckdb` answers questions the panel does not.
+
+The review UI opens that file read-only (`--db` to point elsewhere) and adds a collapsible Trace panel per doc: turns,
+scripts, tool calls by op, llm calls, cache hits, paid calls, rereads (a paid call on an item already paid for earlier in the
+trace), cost, tokens, errors and latency, then each span indented by depth with op, item ref, cache hit or paid, cost,
+duration and error. Without the file the panel is hidden. `uv run evals/synth/traces.py selftest` checks the summary
+numbers against `evals/synth/fixtures/trace_runs.json`.
