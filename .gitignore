@@ -8,3 +8,4 @@ evals/synth/pred/
 .claude/settings.*.json
 .claude/worktrees/
 .env
+evals/synth/traces.duckdb

@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.11"
-# dependencies = []
+# dependencies = ["duckdb"]
 # ///
 """Local review UI for the synthetic eval: PDF | ground truth | prediction, with annotations.
 
@@ -10,7 +10,8 @@
 Set AUTODOC_LANGSMITH_TRACE_URL to a URL template containing {trace_id} or {trace_uuid} (both the UUID) to link each
 doc's trace; without it the trace id is shown for copying.
 
-Stdlib only. Annotations are written to evals/synth/annotations/<doc_id>.json.
+Pass --db (default evals/synth/traces.duckdb, built by `evals/synth/traces.py fetch`) to show each doc's trace summary and
+spans; without the file the trace panel is absent. Annotations are written to evals/synth/annotations/<doc_id>.json.
 """
 import argparse
 import json
@@ -26,6 +27,7 @@ from score import FP_FIELDS, match_rows, match_positions, norm_text, num  # noqa
 
 ID = re.compile(r"^[A-Za-z0-9_-]+$")
 PRED = SYNTH / "pred"
+DB = SYNTH / "traces.duckdb"
 ANN = SYNTH / "annotations"
 
 
@@ -92,6 +94,33 @@ def diff(g, p):
 	return d
 
 
+def trace_of(run):
+	"""Summary and ordered spans for the run's trace from the local DuckDB, or None when there is no db or no such trace."""
+	tid = (run or {}).get("trace_id")
+	if not tid or not DB.exists():
+		return None
+	import duckdb
+	try:
+		con = duckdb.connect(str(DB), read_only=True)
+	except duckdb.Error:
+		return None
+	try:
+		def rows(sql):
+			cur = con.execute(sql, [tid])
+			names = [d[0] for d in cur.description]
+			return [dict(zip(names, r)) for r in cur.fetchall()]
+		summary = rows("SELECT * FROM trace_summary WHERE trace_id = ?")
+		if not summary:
+			return None
+		s = summary[0]
+		s["tool_calls_by_op"] = json.loads(s["tool_calls_by_op"])
+		return {"summary": s, "spans": rows("SELECT * EXCLUDE (trace_id, id, parent_run_id) FROM trace_spans WHERE trace_id = ? ORDER BY seq")}
+	except duckdb.Error:
+		return None
+	finally:
+		con.close()
+
+
 def ids():
 	return sorted(f.stem for f in (SYNTH / "gt").glob("*.json"))
 
@@ -119,8 +148,10 @@ def doc(did):
 		if j not in used:
 			rows.append({"key": f"p{j}", "gt": None, "pred": h, "exact": False, "diff": [], "page": (h.get("source") or {}).get("page")})
 	rep = (read(PRED / "report.json") or {}).get("docs", {}).get(did)
+	run = read(PRED / f"{did}.run.json")
 	return {
-		"id": did, "target": target, "task": gt["meta"].get("task") or {"target": "holdings"}, "columns": cols, "rows": rows, "metrics": rep, "run": read(PRED / f"{did}.run.json"),
+		"trace": trace_of(run),
+		"id": did, "target": target, "task": gt["meta"].get("task") or {"target": "holdings"}, "columns": cols, "rows": rows, "metrics": rep, "run": run,
 		"has_pred": pred is not None, "gt_totals": gt[target].get("totals"), "pred_totals": (pred or {}).get("totals"),
 		"fund_attrs": gt.get("fund_attrs"), "pdf": (SYNTH / "corpus" / f"{did}.pdf").exists(),
 		"annotation": read(ANN / f"{did}.json") or {"verdict": None, "note": "", "rows": {}},
@@ -151,7 +182,7 @@ def tags():
 
 class H(BaseHTTPRequestHandler):
 	def send(self, code, body, ctype="application/json"):
-		b = body if isinstance(body, bytes) else json.dumps(body).encode()
+		b = body if isinstance(body, bytes) else json.dumps(body, default=str).encode()
 		self.send_response(code)
 		self.send_header("Content-Type", ctype)
 		self.send_header("Content-Length", str(len(b)))
@@ -197,7 +228,9 @@ if __name__ == "__main__":
 	ap = argparse.ArgumentParser()
 	ap.add_argument("--port", type=int, default=8765)
 	ap.add_argument("--pred", default=str(PRED))
+	ap.add_argument("--db", default=str(DB))
 	a = ap.parse_args()
 	PRED = Path(a.pred).resolve()
+	DB = Path(a.db).resolve()
 	print(f"review UI on http://127.0.0.1:{a.port}")
 	ThreadingHTTPServer(("127.0.0.1", a.port), H).serve_forever()

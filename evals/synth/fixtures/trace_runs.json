@@ -1,0 +1,289 @@
+[
+	{
+		"id": "j",
+		"trace_id": "t1",
+		"parent_run_id": null,
+		"name": "job",
+		"run_type": "chain",
+		"start_time": "2026-01-01T00:00:00Z",
+		"end_time": "2026-01-01T00:00:20Z",
+		"error": null,
+		"tags": [
+			"experiment_id:exp-x"
+		],
+		"extra": {
+			"metadata": {
+				"autodoc.doc_id": "synth-01",
+				"experiment_id": "exp-x",
+				"autodoc.usd_cost": 0.03
+			}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": null
+	},
+	{
+		"id": "a1",
+		"trace_id": "t1",
+		"parent_run_id": "j",
+		"name": "agent turn 1",
+		"run_type": "chain",
+		"start_time": "2026-01-01T00:00:01Z",
+		"end_time": "2026-01-01T00:00:08Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": null
+	},
+	{
+		"id": "m1",
+		"trace_id": "t1",
+		"parent_run_id": "a1",
+		"name": "agent model call",
+		"run_type": "llm",
+		"start_time": "2026-01-01T00:00:01Z",
+		"end_time": "2026-01-01T00:00:02Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": {
+			"usage_metadata": {
+				"input_tokens": 500,
+				"output_tokens": 50
+			}
+		}
+	},
+	{
+		"id": "s1",
+		"trace_id": "t1",
+		"parent_run_id": "a1",
+		"name": "codemode script",
+		"run_type": "tool",
+		"start_time": "2026-01-01T00:00:02Z",
+		"end_time": "2026-01-01T00:00:08Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": null
+	},
+	{
+		"id": "t1",
+		"trace_id": "t1",
+		"parent_run_id": "s1",
+		"name": "tool llm_map",
+		"run_type": "tool",
+		"start_time": "2026-01-01T00:00:03Z",
+		"end_time": "2026-01-01T00:00:05Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {
+				"autodoc.op": "llm_map"
+			}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": null
+	},
+	{
+		"id": "l1",
+		"trace_id": "t1",
+		"parent_run_id": "t1",
+		"name": "llm llm_map",
+		"run_type": "llm",
+		"start_time": "2026-01-01T00:00:03Z",
+		"end_time": "2026-01-01T00:00:05Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {
+				"autodoc.op": "llm_map",
+				"autodoc.schema": "cell",
+				"autodoc.item_ref": "table:4:0",
+				"autodoc.cache.hit": false,
+				"autodoc.usd_cost": 0.01
+			}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": {
+			"usage_metadata": {
+				"input_tokens": 100,
+				"output_tokens": 20
+			}
+		}
+	},
+	{
+		"id": "t2",
+		"trace_id": "t1",
+		"parent_run_id": "s1",
+		"name": "tool inspect_pdf",
+		"run_type": "tool",
+		"start_time": "2026-01-01T00:00:05Z",
+		"end_time": "2026-01-01T00:00:06Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {
+				"autodoc.op": "inspect_pdf"
+			}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": null
+	},
+	{
+		"id": "a2",
+		"trace_id": "t1",
+		"parent_run_id": "j",
+		"name": "agent turn 2",
+		"run_type": "chain",
+		"start_time": "2026-01-01T00:00:09Z",
+		"end_time": "2026-01-01T00:00:19Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": null
+	},
+	{
+		"id": "s2",
+		"trace_id": "t1",
+		"parent_run_id": "a2",
+		"name": "codemode script",
+		"run_type": "tool",
+		"start_time": "2026-01-01T00:00:10Z",
+		"end_time": "2026-01-01T00:00:19Z",
+		"error": "TimeoutError",
+		"tags": [],
+		"extra": {
+			"metadata": {}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": null
+	},
+	{
+		"id": "t3",
+		"trace_id": "t1",
+		"parent_run_id": "s2",
+		"name": "tool llm_map",
+		"run_type": "tool",
+		"start_time": "2026-01-01T00:00:11Z",
+		"end_time": "2026-01-01T00:00:18Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {
+				"autodoc.op": "llm_map"
+			}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": null
+	},
+	{
+		"id": "l2",
+		"trace_id": "t1",
+		"parent_run_id": "t3",
+		"name": "llm llm_map",
+		"run_type": "llm",
+		"start_time": "2026-01-01T00:00:11Z",
+		"end_time": "2026-01-01T00:00:13Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {
+				"autodoc.op": "llm_map",
+				"autodoc.item_ref": "table:4:0",
+				"autodoc.cache.hit": false,
+				"autodoc.usd_cost": 0.01
+			}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": {
+			"usage_metadata": {
+				"input_tokens": 100,
+				"output_tokens": 20
+			}
+		}
+	},
+	{
+		"id": "l3",
+		"trace_id": "t1",
+		"parent_run_id": "t3",
+		"name": "llm llm_map",
+		"run_type": "llm",
+		"start_time": "2026-01-01T00:00:13Z",
+		"end_time": "2026-01-01T00:00:14Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {
+				"autodoc.op": "llm_map",
+				"autodoc.item_ref": "table:4:0",
+				"autodoc.cache.hit": true,
+				"autodoc.usd_cost": 0.0
+			}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": null
+	},
+	{
+		"id": "l4",
+		"trace_id": "t1",
+		"parent_run_id": "t3",
+		"name": "llm llm_map",
+		"run_type": "llm",
+		"start_time": "2026-01-01T00:00:14Z",
+		"end_time": "2026-01-01T00:00:18Z",
+		"error": null,
+		"tags": [],
+		"extra": {
+			"metadata": {
+				"autodoc.op": "llm_map",
+				"autodoc.item_ref": "table:9:0",
+				"autodoc.cache.hit": false,
+				"autodoc.usd_cost": 0.01
+			}
+		},
+		"inputs": {
+			"input": "\u00abstr:12:abcd1234\u00bb"
+		},
+		"outputs": {
+			"usage_metadata": {
+				"input_tokens": 100,
+				"output_tokens": 20
+			}
+		}
+	}
+]
