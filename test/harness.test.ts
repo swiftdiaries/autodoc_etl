@@ -6,20 +6,23 @@ import { afterEach, describe, expect, it } from "vitest";
 import type { Holding, HoldingsResult } from "../src/domain.ts";
 import { jobDirName } from "../src/harness.ts";
 import { sanitizeScript } from "../src/library.ts";
-import { HOLDINGS_PROMPT, RECIPE_SCRIPT } from "../src/prompt.ts";
+import { EXTRACT_PROMPTS } from "../src/ops/llm-ops.ts";
+import { RECIPE_SCRIPT } from "../src/prompt.ts";
 import { context, DONE, doneSeeingSystem, emitFrom, openTestAutodoc, script, SYNTH_01, type TestAutodoc } from "./support.ts";
 
 const GT = new URL("../evals/synth/gt/synth-01-boxed-fof-asset_class.json", import.meta.url);
-const recipe = (extra = "") => `const HOLDINGS_PROMPT = ${JSON.stringify(HOLDINGS_PROMPT)};\n${extra}\n${RECIPE_SCRIPT}`;
+const recipe = (extra = "") => `${extra}\n${RECIPE_SCRIPT}`;
 
 /** A perfect extraction model: answers each prompt from the ground truth for the ref it was shown. */
 function oracle(truth: HoldingsResult) {
 	return emitFrom((text): JsonObject => {
-		const split = text.search(/\n\[(table|page):/);
-		const prompt = split === -1 ? text : text.slice(0, split);
-		const page = Number(/\n\[(?:table|page):(\d+)/.exec(text)?.[1] ?? 0);
-		if (/partners' capital/i.test(prompt)) return { total_partners_capital_raw: truth.totals.totalPartnersCapital!.raw };
-		if (/grand total/i.test(prompt)) return { total_cost_raw: truth.totals.totalCost!.raw, total_fair_value_raw: truth.totals.totalFairValue!.raw };
+		const shown = /\n\[(table|page):(\d+)/.exec(text);
+		const page = Number(shown?.[2] ?? 0);
+		if (text.startsWith(EXTRACT_PROMPTS.totals)) {
+			// One totals prompt serves both items; the ref says which: the SAL page carries the capital, the last SOI table the grand totals.
+			if (shown?.[1] === "page") return { total_partners_capital_raw: truth.totals.totalPartnersCapital!.raw };
+			return { total_cost_raw: truth.totals.totalCost!.raw, total_fair_value_raw: truth.totals.totalFairValue!.raw };
+		}
 		return {
 			rows: truth.holdings
 				.filter((h) => h.source.page === page)
