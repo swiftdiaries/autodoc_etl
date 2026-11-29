@@ -3,6 +3,7 @@ import { join } from "node:path";
 import type { JsonObject } from "@earendil-works/pi-durable";
 import { afterEach, describe, expect, it } from "vitest";
 import { jobDirName } from "../src/harness.ts";
+import { EXTRACT_PROMPTS } from "../src/ops/llm-ops.ts";
 import { context, DONE, doneAfter, emitFrom, openTestAutodoc, readRows, script, SYNTH_01, type TestAutodoc } from "./support.ts";
 
 let app: TestAutodoc;
@@ -12,7 +13,7 @@ afterEach(async () => {
 
 const MAP_TWO_TABLES = `
 const doc = await tools.inspect_pdf({});
-const rows = await tools.llm_map({ items: ["table:4:0", "table:9:0"], prompt: "Extract every holding row.", schema: "holding_rows" });
+const rows = await tools.llm_map({ items: ["table:4:0", "table:9:0"], schema: "holding_rows" });
 store("rows", rows.map((r) => r.length));
 store("first", rows[0][0]);
 text("mapped");`;
@@ -41,7 +42,7 @@ describe("llm ops through the real harness", () => {
 		app = await openTestAutodoc({ maxRevisions: 0 });
 		const code = `
 await tools.inspect_pdf({});
-const out = await tools.llm_map({ items: ["table:4:0", "table:9:0"], prompt: "rows", schema: "holding_rows" });
+const out = await tools.llm_map({ items: ["table:4:0", "table:9:0"], schema: "holding_rows" });
 text(JSON.stringify(out.map((r) => Array.isArray(r) ? r.length : r.error)));`;
 		const brokenForPage9 = emitFrom((text) => (text.includes("[table:9:0]") ? { rows: "not a list" } : readRows(text)));
 		const seen: { output?: string } = {};
@@ -58,7 +59,7 @@ text(JSON.stringify(out.map((r) => Array.isArray(r) ? r.length : r.error)));`;
 		app = await openTestAutodoc({ maxRevisions: 0 });
 		const code = `
 await tools.inspect_pdf({});
-const [rows] = await tools.llm_map({ items: ["table:4:0"], prompt: "rows", schema: "holding_rows" });
+const [rows] = await tools.llm_map({ items: ["table:4:0"], schema: "holding_rows" });
 text(JSON.stringify(Array.isArray(rows) ? rows.slice(0, 2) : rows));`;
 		const dashPercent = emitFrom((text) => ({ rows: (readRows(text).rows as JsonObject[]).map((row) => ({ ...row, pct_of_partners_capital: "—" })) }));
 		const seen: { output?: string } = {};
@@ -70,5 +71,53 @@ text(JSON.stringify(Array.isArray(rows) ? rows.slice(0, 2) : rows));`;
 		const rows = JSON.parse(printed![0]) as JsonObject[];
 		expect(rows).toHaveLength(2);
 		expect(rows.every((row) => !("pct_of_partners_capital" in row) && typeof row.company_name === "string" && row.fair_value !== undefined)).toBe(true);
+	}, 120_000);
+
+	const traceOf = async (requestId: string) =>
+		(await readFile(join(app.workRoot, jobDirName("default", requestId), "artifacts", "trace.jsonl"), "utf8")).trim().split("\n").map((line) => JSON.parse(line) as { cached: boolean });
+	const extract = (hints: string, clean: string) => `
+await tools.inspect_pdf({});
+const rows = await tools.llm_map({ items: ["table:4:0"], schema: "holding_rows", hints: ${hints} });
+${clean}
+text("mapped");`;
+
+	it("a script that changes only its clean code, with the same hints reordered, reads nothing again", async () => {
+		app = await openTestAutodoc({ maxRevisions: 0 });
+		const first = extract('["Shares column is quantity", "Chinese names are company_name_zh"]', "store('n', rows[0].length);");
+		const second = extract('["Chinese names are company_name_zh", " Shares column is quantity ", "Shares column is quantity"]', "store('n', rows[0].filter((r) => r.fair_value).length);");
+		app.faux.setResponses([script(first), emitFrom(readRows), script(second), DONE]);
+		const job = await app.app.submit({ pdfPath: SYNTH_01, target: "holdings", requestId: "stable" }, context);
+		await expect(job.wait(context)).rejects.toThrow(/no accepted result/);
+		expect(app.faux.getPendingResponseCount()).toBe(0);
+		const trace = await traceOf("stable");
+		expect(trace.map((t) => t.cached)).toEqual([false, true]);
+	}, 120_000);
+
+	it("a changed hint is a cache miss", async () => {
+		app = await openTestAutodoc({ maxRevisions: 0 });
+		app.faux.setResponses([script(extract('["Shares column is quantity"]', "")), emitFrom(readRows), script(extract('["Column 3 is principal"]', "")), emitFrom(readRows), DONE]);
+		const job = await app.app.submit({ pdfPath: SYNTH_01, target: "holdings", requestId: "hint" }, context);
+		await expect(job.wait(context)).rejects.toThrow(/no accepted result/);
+		expect(app.faux.getPendingResponseCount()).toBe(0);
+		expect((await traceOf("hint")).map((t) => t.cached)).toEqual([false, false]);
+	}, 120_000);
+
+	it("passing prompt with an extraction schema is an error the script sees, and it names hints", async () => {
+		app = await openTestAutodoc({ maxRevisions: 0 });
+		const code = `
+await tools.inspect_pdf({});
+try {
+	await tools.llm_map({ items: ["table:4:0"], prompt: "Extract every holding row.", schema: "holding_rows" });
+	text("no error");
+} catch (error) {
+	text(String(error.message ?? error));
+}`;
+		const seen: { output?: string } = {};
+		app.faux.setResponses([script(code), doneAfter(seen)]);
+		const job = await app.app.submit({ pdfPath: SYNTH_01, target: "holdings", requestId: "reject" }, context);
+		await expect(job.wait(context)).rejects.toThrow(/no accepted result/);
+		expect(seen.output).toMatch(/holding_rows/);
+		expect(seen.output).toMatch(/hints/);
+		expect(EXTRACT_PROMPTS.holding_rows).not.toContain("Column notes");
 	}, 120_000);
 });

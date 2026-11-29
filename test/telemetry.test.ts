@@ -1,5 +1,6 @@
 import type { Client } from "langsmith";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { EXTRACT_PROMPTS, extractPrompt } from "../src/ops/llm-ops.ts";
 import { resolveTraceConfig, startTracing, type Tracing } from "../src/telemetry-setup.ts";
 import { context, DONE, emitFrom, openTestAutodoc, readRows, script, SYNTH_01, type TestAutodoc } from "./support.ts";
 
@@ -8,7 +9,7 @@ const LS_SECRET = "lsv2_pt_TOPSECRETVALUE";
 
 const MAP_TWO_TABLES = `
 await tools.inspect_pdf({});
-const rows = await tools.llm_map({ items: ["table:4:0", "table:9:0"], prompt: "Extract every holding row.", schema: "holding_rows" });
+const rows = await tools.llm_map({ items: ["table:4:0", "table:9:0"], schema: "holding_rows" });
 text("mapped " + rows.length);`;
 
 interface Run {
@@ -167,7 +168,7 @@ describe("a traced job", () => {
 		const runs = await runJob("trace-4");
 		expect(runs.every((run) => run.inputs.input === undefined && run.outputs?.output === undefined)).toBe(true);
 		expect(named(runs, "llm llm_map")[0]!.meta).toMatchObject({ "autodoc.prompt.size": expect.any(Number), "autodoc.prompt.sha": expect.any(String) });
-		expect(JSON.stringify(runs)).not.toContain("Extract every holding row");
+		expect(JSON.stringify(runs)).not.toContain(EXTRACT_PROMPTS.holding_rows);
 		expect(named(runs, "codemode script")[0]!.meta["autodoc.script.size"]).toEqual(expect.any(Number));
 	}, 120_000);
 
@@ -175,7 +176,7 @@ describe("a traced job", () => {
 		process.env.AUTODOC_TRACE_CONTENT = "1";
 		const runs = await runJob("trace-5");
 		const paid = named(runs, "llm llm_map").find((run) => run.meta["autodoc.cache.hit"] === false)!;
-		expect(paid.inputs.input.prompt).toBe("Extract every holding row.");
+		expect(paid.inputs.input.prompt).toBe(extractPrompt("holding_rows", undefined, undefined));
 		expect(JSON.stringify(paid.outputs?.output)).toContain("source");
 		expect(named(runs, "codemode script")[0]!.inputs.input.code).toContain("llm_map");
 		expect(named(runs, "job ")[0]!.inputs.input).toEqual(expect.any(String));

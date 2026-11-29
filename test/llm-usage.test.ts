@@ -6,7 +6,7 @@ import { context, doneAfter, emitFrom, openTestAutodoc, script, SYNTH_01, type T
 
 const MAP_ONE_TABLE = `
 await tools.inspect_pdf({});
-const out = await tools.llm_map({ items: ["table:4:0"], prompt: "rows", schema: "holding_rows" });
+const out = await tools.llm_map({ items: ["table:4:0"], schema: "holding_rows" });
 text(JSON.stringify(out.map((r) => r.error ?? "ok")));`;
 
 interface Run {

@@ -21,6 +21,39 @@ const Common = {
 	model: Type.Optional(Type.String({ description: "Model id; defaults to the job's extraction model." })),
 };
 
+/**
+ * Host-owned prompts for the extraction schemas. The agent never rewrites them, so a script revision that only changes
+ * what it selects or how it cleans the rows hits the cache; column quirks go in `hints`.
+ */
+export const EXTRACT_PROMPTS = {
+	holding_rows:
+		"This is one table of a private fund's Schedule of Investments. Return every investment row: company_name (the full name as printed, legal suffixes such as \", L.P.\" or \", Inc.\" included, without footnote markers), instrument_type, sector and geography from the headings above the row when the schedule groups by them, pct_of_partners_capital as a number when printed, and the cost and fair value cells, matched to their column headers, copied exactly as printed into total_cost_raw and fair_value_raw. Skip subtotal, total, and heading rows. Cite the r<n> row index as row.",
+	fund_rows:
+		"This is one table of an investor's schedule of fund investments (commitments, contributions, distributions, NAV, performance). Return one row per fund: fund_name as printed, asset_class and vintage (a four-digit year) when printed, commitment_date as an ISO date when printed, and every amount, net IRR and multiple cell copied exactly as printed into its *_raw field (\"-\", \"NM\" and \"13.3%\" stay as they are). Leave a field out when the table has no such column. Skip subtotal, total, and group heading rows. Cite the r<n> row index as row.",
+	totals:
+		"This is the last table of a fund's Schedule of Investments, or its statement of assets and liabilities. Copy the grand total cost into total_cost_raw, the grand total fair value into total_fair_value_raw, and the total partners' capital (or total net assets) into total_partners_capital_raw, each exactly as printed. Leave out a field this item does not print.",
+	fund_totals:
+		"This is the last table of an investor's schedule of fund investments. Copy the amount cells of its grand total row exactly as printed into commitment_raw, contributed_raw, distributions_raw, nav_raw and total_value_raw. Leave out a field the table has no column for.",
+} satisfies Partial<Record<OutputSchemaName, string>>;
+export type ExtractSchema = keyof typeof EXTRACT_PROMPTS;
+
+const isExtractSchema = (schema: string): schema is ExtractSchema => schema in EXTRACT_PROMPTS;
+
+/**
+ * The prompt an llm_map call sends. An extraction schema takes the host prompt plus sorted, deduped hints (sorted so
+ * their order never busts the cache); any other schema takes the caller's prompt and no hints.
+ */
+export function extractPrompt(schema: OutputSchemaName | undefined, prompt: string | undefined, hints: readonly string[] | undefined): string {
+	if (schema !== undefined && isExtractSchema(schema)) {
+		if (prompt !== undefined) throw new Error(`llm_map with schema ${schema} uses a fixed prompt; drop \`prompt\` and pass \`hints\` for column notes instead`);
+		const notes = [...new Set((hints ?? []).map((hint) => hint.trim()).filter((hint) => hint !== ""))].sort();
+		return notes.length === 0 ? EXTRACT_PROMPTS[schema] : `${EXTRACT_PROMPTS[schema]}\n\nColumn notes:\n${notes.map((note) => `- ${note}`).join("\n")}`;
+	}
+	if (hints !== undefined) throw new Error(`llm_map with schema ${schema ?? "none"} takes no \`hints\`; write \`prompt\``);
+	if (prompt === undefined) throw new Error(`llm_map with schema ${schema ?? "none"} needs a \`prompt\``);
+	return prompt;
+}
+
 export interface LlmOpDeps {
 	sandboxes: SandboxRegistry;
 	extractModel: ModelRef;
@@ -400,18 +433,25 @@ export function createLlmOps(deps: LlmOpDeps): ToolRegistration[] {
 	const llmMap = defineTool({
 		name: "llm_map",
 		description:
-			"Apply a prompt to each item; one result per item, in order. `glean` rounds re-show the item with the first answer and ask for corrections and missed rows. With schema holding_rows each result is the row list with `source` filled from the ref.",
-		parameters: Type.Object({ ...Common, schema: Type.Optional(SchemaName), glean: Type.Optional(Type.Number({ maximum: 2 })) }),
+			"Apply a prompt to each item; one result per item, in order. `glean` rounds re-show the item with the first answer and ask for corrections and missed rows. With an extraction schema (holding_rows, fund_rows, totals, fund_totals) the prompt is fixed by the host: pass `hints`, not `prompt`. With holding_rows each result is the row list with `source` filled from the ref.",
+		parameters: Type.Object({
+			...Common,
+			prompt: Type.Optional(Type.String({ description: "Instructions for schema any, yes_no, same_entity or none. Extraction schemas use a fixed host prompt and reject this." })),
+			hints: Type.Optional(Type.Array(Type.String({ maxLength: 200 }), { maxItems: 4, description: "Column notes for an extraction schema, such as which column holds shares." })),
+			schema: Type.Optional(SchemaName),
+			glean: Type.Optional(Type.Number({ maximum: 2 })),
+		}),
 		structuredOutputSchema: Items,
 		replay: "safe",
 		callers: ["tools"],
 		execute: async (args, api, context) => {
-			const batch = await open(api, "llm_map", context);
 			const schema = args.schema as OutputSchemaName | undefined;
+			const prompt = extractPrompt(schema, args.prompt, args.hints);
+			const batch = await open(api, "llm_map", context);
 			const settled = await batch.map(args.items, async (item) => {
-				let result = await batch.one({ prompt: args.prompt, item, schema, model: args.model });
+				let result = await batch.one({ prompt, item, schema, model: args.model });
 				for (let round = 0; round < (args.glean ?? 0) && "value" in result; round++) {
-					result = await batch.one({ prompt: gleanPrompt(args.prompt, result.value), item, schema, model: args.model });
+					result = await batch.one({ prompt: gleanPrompt(prompt, result.value), item, schema, model: args.model });
 				}
 				return result;
 			});
