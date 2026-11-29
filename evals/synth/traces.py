@@ -186,7 +186,7 @@ def selftest():
 	for k, v in want.items():
 		assert s[k] == v, f"{k}: got {s[k]!r}, want {v!r}"
 	assert abs(s["usd_cost"] - 0.03) < 1e-9, s["usd_cost"]
-	assert json.loads(s["tool_calls_by_op"]) == {"extract_cells": 2, "read_page": 1}, s["tool_calls_by_op"]
+	assert json.loads(s["tool_calls_by_op"]) == {"llm_map": 2, "inspect_pdf": 1}, s["tool_calls_by_op"]
 	spans = con.execute("SELECT depth, name, item_ref, cache_hit FROM trace_spans WHERE trace_id = 't1' ORDER BY seq").fetchall()
 	assert spans[0][:2] == (0, "job"), spans[0]
 	assert [d for d, *_ in spans][:4] == [0, 1, 2, 2], spans[:4]

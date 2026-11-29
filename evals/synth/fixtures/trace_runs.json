@@ -86,7 +86,7 @@
 		"id": "t1",
 		"trace_id": "t1",
 		"parent_run_id": "s1",
-		"name": "tool extract_cells",
+		"name": "tool llm_map",
 		"run_type": "tool",
 		"start_time": "2026-01-01T00:00:03Z",
 		"end_time": "2026-01-01T00:00:05Z",
@@ -94,7 +94,7 @@
 		"tags": [],
 		"extra": {
 			"metadata": {
-				"autodoc.op": "extract_cells"
+				"autodoc.op": "llm_map"
 			}
 		},
 		"inputs": {
@@ -106,7 +106,7 @@
 		"id": "l1",
 		"trace_id": "t1",
 		"parent_run_id": "t1",
-		"name": "llm extract_cells",
+		"name": "llm llm_map",
 		"run_type": "llm",
 		"start_time": "2026-01-01T00:00:03Z",
 		"end_time": "2026-01-01T00:00:05Z",
@@ -114,9 +114,9 @@
 		"tags": [],
 		"extra": {
 			"metadata": {
-				"autodoc.op": "extract_cells",
+				"autodoc.op": "llm_map",
 				"autodoc.schema": "cell",
-				"autodoc.item_ref": "p1.c3",
+				"autodoc.item_ref": "table:4:0",
 				"autodoc.cache.hit": false,
 				"autodoc.usd_cost": 0.01
 			}
@@ -135,7 +135,7 @@
 		"id": "t2",
 		"trace_id": "t1",
 		"parent_run_id": "s1",
-		"name": "tool read_page",
+		"name": "tool inspect_pdf",
 		"run_type": "tool",
 		"start_time": "2026-01-01T00:00:05Z",
 		"end_time": "2026-01-01T00:00:06Z",
@@ -143,7 +143,7 @@
 		"tags": [],
 		"extra": {
 			"metadata": {
-				"autodoc.op": "read_page"
+				"autodoc.op": "inspect_pdf"
 			}
 		},
 		"inputs": {
@@ -191,7 +191,7 @@
 		"id": "t3",
 		"trace_id": "t1",
 		"parent_run_id": "s2",
-		"name": "tool extract_cells",
+		"name": "tool llm_map",
 		"run_type": "tool",
 		"start_time": "2026-01-01T00:00:11Z",
 		"end_time": "2026-01-01T00:00:18Z",
@@ -199,7 +199,7 @@
 		"tags": [],
 		"extra": {
 			"metadata": {
-				"autodoc.op": "extract_cells"
+				"autodoc.op": "llm_map"
 			}
 		},
 		"inputs": {
@@ -211,7 +211,7 @@
 		"id": "l2",
 		"trace_id": "t1",
 		"parent_run_id": "t3",
-		"name": "llm extract_cells",
+		"name": "llm llm_map",
 		"run_type": "llm",
 		"start_time": "2026-01-01T00:00:11Z",
 		"end_time": "2026-01-01T00:00:13Z",
@@ -219,8 +219,8 @@
 		"tags": [],
 		"extra": {
 			"metadata": {
-				"autodoc.op": "extract_cells",
-				"autodoc.item_ref": "p1.c3",
+				"autodoc.op": "llm_map",
+				"autodoc.item_ref": "table:4:0",
 				"autodoc.cache.hit": false,
 				"autodoc.usd_cost": 0.01
 			}
@@ -239,7 +239,7 @@
 		"id": "l3",
 		"trace_id": "t1",
 		"parent_run_id": "t3",
-		"name": "llm extract_cells",
+		"name": "llm llm_map",
 		"run_type": "llm",
 		"start_time": "2026-01-01T00:00:13Z",
 		"end_time": "2026-01-01T00:00:14Z",
@@ -247,8 +247,8 @@
 		"tags": [],
 		"extra": {
 			"metadata": {
-				"autodoc.op": "extract_cells",
-				"autodoc.item_ref": "p1.c3",
+				"autodoc.op": "llm_map",
+				"autodoc.item_ref": "table:4:0",
 				"autodoc.cache.hit": true,
 				"autodoc.usd_cost": 0.0
 			}
@@ -262,7 +262,7 @@
 		"id": "l4",
 		"trace_id": "t1",
 		"parent_run_id": "t3",
-		"name": "llm extract_cells",
+		"name": "llm llm_map",
 		"run_type": "llm",
 		"start_time": "2026-01-01T00:00:14Z",
 		"end_time": "2026-01-01T00:00:18Z",
@@ -270,8 +270,8 @@
 		"tags": [],
 		"extra": {
 			"metadata": {
-				"autodoc.op": "extract_cells",
-				"autodoc.item_ref": "p2.c1",
+				"autodoc.op": "llm_map",
+				"autodoc.item_ref": "table:9:0",
 				"autodoc.cache.hit": false,
 				"autodoc.usd_cost": 0.01
 			}
