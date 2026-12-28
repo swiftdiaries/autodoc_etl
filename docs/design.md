@@ -68,7 +68,7 @@ text(accepted ? "accepted" : issues);
 
 ## Decisions
 
-**Code ops are not tools.** DocETL needs `map`/`filter`/`reduce` operators because its pipelines are YAML. Here the
+**Code ops are not tools.** [DocETL](index.md#credits) needs `map`/`filter`/`reduce` operators because its pipelines are YAML. Here the
 pipeline is a JavaScript program, so `Array.map`, `filter`, and `reduce` are the code ops, at no tool-call or journal
 cost. Tools exist only for work QuickJS cannot do: native PDF libraries, the model, and Python.
 

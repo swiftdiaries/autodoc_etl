@@ -145,6 +145,22 @@ A `holdings` result looks like this:
 
 If no result is accepted after three revisions, `job.wait` throws an error.
 
+## Credits
+
+The LLM operators (`llm_map`, `llm_filter`, `llm_reduce`, `llm_resolve`) are modeled on
+[DocETL](https://github.com/ucbepic/docetl) from UC Berkeley's EPIC Data Lab. Gleaning, which asks the model again for
+what it missed, and entity resolution both come from there. autodoc_etl is a separate project and does not include or
+run DocETL. If you use these ideas in research, cite the DocETL paper ([arXiv](https://arxiv.org/abs/2410.12189)):
+
+```bibtex
+@article{shankar2025docetl,
+  title={DocETL: Agentic Query Rewriting and Evaluation for Complex Document Processing},
+  author={Shankar, Shreya and Chambers, Tristan and Shah, Tarak and Parameswaran, Aditya G and Wu, Eugene},
+  journal={Proceedings of the VLDB Endowment},
+  volume={18}, number={9}, pages={3035--3048}, year={2025}
+}
+```
+
 ## More
 
 - [Design](design.md): how it works and why
